@@ -161,7 +161,10 @@ func main() {
 
 	pool = workerpool.NewPool(threads, poolCapacity)
 
+	taskErrors := 0
+	errorsDone := make(chan struct{})
 	go func() {
+		defer close(errorsDone)
 		errorChan := pool.Errors()
 
 		for {
@@ -170,6 +173,7 @@ func main() {
 				break
 			}
 
+			taskErrors++
 			log.Printf("err: %s", err)
 		}
 	}()
@@ -235,6 +239,7 @@ func main() {
 	}
 
 	pool.Wait()
+	<-errorsDone
 
 	log.Printf("PeakMemory: %0.1fMb Duration: %s", float64(pr.GetPeakMemory())/1024/1024, pr.GetDuration().String())
 	if debug {
@@ -251,6 +256,10 @@ func main() {
 			log.Fatalf("storeDebug: %s", err)
 		}
 	}
+	if taskErrors > 0 {
+		log.Printf("Failed files: %d", taskErrors)
+		os.Exit(1)
+	}
 }
 
 func addTask(id int64, job Job) {
@@ -266,12 +275,12 @@ func addTask(id int64, job Job) {
 
 		stream, err := azcs.Parse(bufio.NewReaderSize(rc, 1024*1024))
 		if err != nil {
-			log.Fatalf("azcs.Parse: %s", err)
+			return fmt.Errorf("%s: azcs.Parse: %w", job.RelPath, err)
 		}
 
 		streamNode, err := azcs.ResolveStream(stream, resolveType, resolveHash, assetMap)
 		if err != nil {
-			log.Fatalf("azcs.ResolveStream: %s", err)
+			return fmt.Errorf("%s: azcs.ResolveStream: %w", job.RelPath, err)
 		}
 
 		if resolveHashValue {
