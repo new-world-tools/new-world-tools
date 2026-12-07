@@ -22,6 +22,7 @@ var blockBytes = map[uint32]int64{
 var pixelBytes = map[uint32]int64{28: 4, 29: 4, 41: 4, 65: 1}
 
 type texture struct {
+	faces                 int
 	path                  string
 	header                [headerSize]byte
 	width, height, format uint32
@@ -35,7 +36,7 @@ func readTexture(path string) (*texture, error) {
 		return nil, err
 	}
 	defer f.Close()
-	t := &texture{path: path}
+	t := &texture{path: path, faces: 1}
 	var raw bytes.Buffer
 	meta, err := ParseMeta(io.TeeReader(io.LimitReader(f, headerSize), &raw))
 	if err != nil {
@@ -63,8 +64,21 @@ func readTexture(path string) (*texture, error) {
 	if t.width == 0 || t.height == 0 || t.width > 16384 || t.height > 16384 || mips > 15 {
 		return nil, fmt.Errorf("unsupported dimensions or mip count")
 	}
-	if dx.ResourceDimension != 3 || h.Depth > 1 || dx.MiscFlag&4 != 0 || h.Caps2&0xFE00 != 0 || dx.ArraySize != 1 {
-		return nil, fmt.Errorf("only single 2D textures are supported")
+	if dx.ResourceDimension != 3 || h.Depth > 1 {
+		return nil, fmt.Errorf("only 2D textures and single cubemaps are supported")
+	}
+	if dx.MiscFlag&4 != 0 {
+		t.faces = 6
+	}
+	// CryEngine writes the face count into arraySize for a single cube.
+	if dx.ArraySize != 1 && !(cry && t.faces == 6 && dx.ArraySize == 6) {
+		return nil, fmt.Errorf("unsupported texture array size %d", dx.ArraySize)
+	}
+	if t.faces == 6 && (t.width != t.height || h.Caps2&0xFE00 != 0xFE00) {
+		return nil, fmt.Errorf("incomplete or nonsquare cubemap")
+	}
+	if t.faces == 1 && h.Caps2&0xFE00 != 0 {
+		return nil, fmt.Errorf("inconsistent cubemap flags")
 	}
 	if flags&0x80000 != 0 {
 		return nil, fmt.Errorf("tiled texture requires untiling")
@@ -91,7 +105,7 @@ func (t *texture) get(offset int) uint32 {
 	return binary.LittleEndian.Uint32(t.header[offset:])
 }
 
-func (t *texture) normalized(preview bool) []byte {
+func (t *texture) normalized(preview, singleFace bool) []byte {
 	header := t.header
 	clear(header[32:76])
 	clear(header[116:128])
@@ -105,6 +119,10 @@ func (t *texture) normalized(preview bool) []byte {
 	if preview && t.format == 65 {
 		put(128, 61)
 	} // A8 bytes viewed as R8 grayscale.
+	if singleFace {
+		put(112, 0)
+		put(136, 0)
+	}
 	return header[:]
 }
 

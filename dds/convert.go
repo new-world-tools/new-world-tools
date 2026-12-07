@@ -58,20 +58,31 @@ func Convert(source, format string, converter ImageConverter) (*Result, error) {
 		}
 	} else {
 		result.Sources = t.sources()
-		if err := t.write(full, !t.retain()); err != nil {
-			return nil, err
+		if t.retain() || t.faces == 1 {
+			if err := t.write(full, -1, !t.retain()); err != nil {
+				return nil, err
+			}
 		}
 		if t.retain() {
 			staged = append(staged, full)
 			result.Outputs = append(result.Outputs, source+".assembled.dds")
 		}
 	}
-	output, err := preview(full, format, t, converter)
-	if err != nil {
-		return nil, err
+	if !legacy && t.faces == 6 {
+		images, targets, err := t.cubePreviews(stage, source, format, converter)
+		if err != nil {
+			return nil, err
+		}
+		staged = append(staged, images...)
+		result.Outputs = append(result.Outputs, targets...)
+	} else {
+		output, err := preview(full, format, t, converter)
+		if err != nil {
+			return nil, err
+		}
+		staged = append(staged, output)
+		result.Outputs = append(result.Outputs, filepath.Join(filepath.Dir(source), stem+"."+format))
 	}
-	staged = append(staged, output)
-	result.Outputs = append(result.Outputs, filepath.Join(filepath.Dir(source), stem+"."+format))
 	for i, path := range staged {
 		if err := os.Rename(path, result.Outputs[i]); err != nil {
 			result.Outputs = result.Outputs[:i]

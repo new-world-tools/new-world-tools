@@ -31,11 +31,11 @@ func (t *texture) persistentSize() int64 {
 }
 
 func (t *texture) validate() error {
-	if err := exactSize(t.path, headerSize+t.persistentSize()); err != nil {
+	if err := exactSize(t.path, headerSize+t.persistentSize()*int64(t.faces)); err != nil {
 		return err
 	}
 	for mip, size := range t.sizes[:t.streamed] {
-		if err := exactSize(t.part(t.streamed-mip), size); err != nil {
+		if err := exactSize(t.part(t.streamed-mip), size*int64(t.faces)); err != nil {
 			return err
 		}
 	}
@@ -63,22 +63,29 @@ func copyRange(dst io.Writer, path string, offset, size int64) error {
 	return err
 }
 
-func (t *texture) write(path string, preview bool) error {
+func (t *texture) write(path string, face int, preview bool) error {
 	f, err := os.OpenFile(path, os.O_CREATE|os.O_EXCL|os.O_WRONLY, 0600)
 	if err != nil {
 		return err
 	}
 	defer f.Close()
-	if _, err := f.Write(t.normalized(preview)); err != nil {
+	if _, err := f.Write(t.normalized(preview, face >= 0)); err != nil {
 		return err
 	}
-	for mip, size := range t.sizes[:t.streamed] {
-		if err := copyRange(f, t.part(t.streamed-mip), 0, size); err != nil {
+	first, count := 0, t.faces
+	if face >= 0 {
+		first, count = face, 1
+	}
+	for current := first; current < first+count; current++ {
+		for mip, size := range t.sizes[:t.streamed] {
+			if err := copyRange(f, t.part(t.streamed-mip), int64(current)*size, size); err != nil {
+				return err
+			}
+		}
+		tail := t.persistentSize()
+		if err := copyRange(f, t.path, headerSize+int64(current)*tail, tail); err != nil {
 			return err
 		}
-	}
-	if err := copyRange(f, t.path, headerSize, t.persistentSize()); err != nil {
-		return err
 	}
 	return f.Close()
 }
