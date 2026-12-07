@@ -45,6 +45,11 @@ Optional regexp filters:
     -include-priority
 ```
 
+DDS conversion runs after all selected PAK entries have been extracted. Include
+the `.dds` / `.dds.a` headers and numbered mip parts when using filters.
+See [DDS conversion](cmd/pak-extracter/DDS.md) for supported layouts, output names
+and source cleanup behavior.
+
 ### Datasheet converter
 
 Supported formats are `csv` (default), `json` and `yaml`

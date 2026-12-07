@@ -1,30 +1,17 @@
 package main
 
 import (
-	"bufio"
-	"bytes"
-	"context"
-	"crypto/sha1"
 	"flag"
 	"fmt"
-	"io"
 	"log"
 	"os"
-	"path"
 	"path/filepath"
 	"regexp"
-	"runtime"
 	"sort"
-	"strings"
-	"time"
 
 	"github.com/new-world-tools/new-world-tools/hash"
 	"github.com/new-world-tools/new-world-tools/pak"
 	"github.com/new-world-tools/new-world-tools/profiler"
-	"github.com/new-world-tools/new-world-tools/reader"
-	"github.com/new-world-tools/new-world-tools/reader/azcs"
-	"github.com/xypwn/filediver/wwise"
-	"github.com/zelenin/go-texconv"
 	workerpool "github.com/zelenin/go-worker-pool"
 )
 
@@ -70,7 +57,7 @@ func main() {
 	threadsPtr := flag.Int64("threads", defaultThreads, fmt.Sprintf("1-%d", maxThreads))
 	hashSumFilePtr := flag.String("hash", "", "hash sum path")
 	decompressAzcsPtr := flag.Bool("decompress-azcs", false, "decompress AZCS (Amazon Object Stream)")
-	convertDdsToPtr := flag.String("convert-dds-to", "", "convert .dds to (supported formats: jpg, png, webp)")
+	convertDdsToPtr := flag.String("convert-dds-to", "", "convert .dds to (supported formats: jpg, png)")
 	extractWemPtr := flag.Bool("extract-wem", false, "extract WEM from BNK")
 	fixLuacPtr := flag.Bool("fix-luac", false, "fix .luac header for unluac")
 	excludePtr := flag.String("exclude", "", "regexp")
@@ -156,7 +143,10 @@ func main() {
 
 	pool = workerpool.NewPool(threads, 1000)
 
+	extractionErrors := 0
+	errorsDone := make(chan struct{})
 	go func() {
+		defer close(errorsDone)
 		errorChan := pool.Errors()
 
 		for {
@@ -165,6 +155,7 @@ func main() {
 				break
 			}
 
+			extractionErrors++
 			log.Printf("err: %s", err)
 		}
 	}()
@@ -189,6 +180,15 @@ func main() {
 	}
 
 	pool.Wait()
+	<-errorsDone
+	textureErrors := 0
+	if convertDdsTo != "" {
+		if extractionErrors == 0 {
+			textureErrors = convertTextures()
+		} else {
+			log.Printf("Skipping DDS conversion because extraction failed")
+		}
+	}
 
 	if hashSumFile != "" {
 		log.Printf("Writing %s", hashSumFile)
@@ -213,228 +213,10 @@ func main() {
 	}
 
 	log.Printf("PeakMemory: %0.1fMb Duration: %s", float64(pr.GetPeakMemory())/1024/1024, pr.GetDuration().String())
-}
-
-var luacSig = []byte{0x04, 0x00, 0x1b, 0x4c, 0x75, 0x61}
-
-type TaskError struct {
-	Pak  string
-	Path string
-	Err  error
-}
-
-func (err *TaskError) Error() string {
-	return fmt.Sprintf("[%s:/%s] %s", err.Pak, err.Path, err.Err)
-}
-
-func newTaskError(pak string, path string, err error) *TaskError {
-	return &TaskError{
-		Pak:  pak,
-		Path: path,
-		Err:  err,
+	if extractionErrors > 0 || textureErrors > 0 {
+		log.Printf("Failed extractions: %d; failed texture groups: %d", extractionErrors, textureErrors)
+		os.Exit(1)
 	}
-}
-
-var wemSig = []byte("RIFF")
-
-func addTask(id int64, pakFile *pak.Pak, file *pak.File) {
-	pool.AddTask(func(ctx context.Context) error {
-		var err error
-
-		basePath := inputPath
-		if rePak.MatchString(inputPath) {
-			basePath = filepath.Dir(inputPath)
-		}
-
-		relFilePath := filepath.ToSlash(filepath.Join(strings.ReplaceAll(filepath.Dir(pakFile.GetPath()), basePath, ""), file.Name))
-		fullFilePath := filepath.ToSlash(filepath.Clean(filepath.Join(outputDir, relFilePath)))
-		err = os.MkdirAll(filepath.Dir(fullFilePath), 0755)
-		if err != nil {
-			return newTaskError(pakFile.GetPath(), file.Name, err)
-		}
-
-		dest, err := os.Create(fullFilePath)
-		if err != nil {
-			return newTaskError(pakFile.GetPath(), file.Name, err)
-		}
-
-		decompressReader, err := file.Decompress()
-		if err != nil {
-			return newTaskError(pakFile.GetPath(), file.Name, err)
-		}
-		defer decompressReader.Close()
-
-		var r io.Reader
-
-		bufReader := bufio.NewReaderSize(decompressReader, 1024*1024)
-
-		sigData, err := bufReader.Peek(8)
-		if err != nil && err != io.EOF {
-			return newTaskError(pakFile.GetPath(), file.Name, err)
-		}
-
-		r = bufReader
-
-		if decompressAzcs {
-			if bytes.Equal(azcs.Signature, sigData[:len(azcs.Signature)]) {
-				r, err = azcs.NewReader(r)
-				if err != nil {
-					return newTaskError(pakFile.GetPath(), file.Name, err)
-				}
-			}
-		}
-
-		if fixLuac {
-			if bytes.Equal(luacSig, sigData[:len(luacSig)]) {
-				err = reader.SkipBytes(r, 2)
-				if err != nil {
-					return newTaskError(pakFile.GetPath(), file.Name, err)
-				}
-			}
-		}
-
-		if hashSumFile == "" {
-			_, err = io.Copy(dest, r)
-			if err != nil {
-				return newTaskError(pakFile.GetPath(), file.Name, err)
-			}
-		} else {
-			hasher := sha1.New()
-			reader := io.TeeReader(r, hasher)
-
-			_, err = io.Copy(dest, reader)
-			if err != nil {
-				return newTaskError(pakFile.GetPath(), file.Name, err)
-			}
-
-			hashRegistry.Add(relFilePath, hasher.Sum(nil))
-		}
-
-		dest.Close()
-
-		err = os.Chtimes(fullFilePath, time.Now(), file.GetModifiedTime())
-		if err != nil {
-			return err
-		}
-
-		if convertDdsTo != "" && filepath.Ext(file.Name) == ".dds" {
-			ddsPath := fullFilePath
-
-			// texconv does not accept absolute linux paths
-			if runtime.GOOS == "linux" {
-				curDir, err := os.Getwd()
-				if err != nil {
-					return err
-				}
-
-				relPath, err := filepath.Rel(curDir, fullFilePath)
-				if err != nil {
-					return err
-				}
-				ddsPath = relPath
-			}
-
-			args := []string{
-				"-ft",
-				convertDdsTo,
-				"-f",
-				"R8G8B8A8_UNORM_SRGB",
-				"-y",
-				"-o",
-				filepath.Dir(ddsPath),
-				ddsPath,
-			}
-
-			_, err := texconv.Texconv(args, false, true, true)
-			if err == nil {
-				os.Remove(fullFilePath)
-				if hashSumFile != "" {
-					hasher := sha1.New()
-					f, err := os.Open(strings.TrimSuffix(fullFilePath, ".dds") + "." + convertDdsTo)
-					if err != nil {
-						return err
-					}
-					_, err = io.Copy(hasher, f)
-					if err != nil {
-						return err
-					}
-
-					f.Close()
-
-					hashRegistry.Add(strings.TrimSuffix(relFilePath, ".dds")+"."+convertDdsTo, hasher.Sum(nil))
-					hashRegistry.Remove(relFilePath)
-				}
-			}
-		}
-
-		if extractWem && filepath.Ext(file.Name) == ".bnk" {
-			f, err := os.Open(fullFilePath)
-			if err != nil {
-				return err
-			}
-
-			bf, err := wwise.OpenBnk(f, nil)
-			if err != nil {
-				return err
-			}
-
-			wemCount := bf.NumFiles()
-			for i := range wemCount {
-				rs, err := bf.OpenFile(i)
-				if err != nil {
-					return err
-				}
-
-				buf := bufio.NewReaderSize(rs, 1024*1024)
-				sample, err := buf.Peek(4)
-				if err != nil {
-					return err
-				}
-
-				if !bytes.Equal(wemSig, sample) {
-					continue
-				}
-
-				fileName := filepath.ToSlash(path.Join(filepath.Dir(relFilePath), buildWemName(filepath.Base(relFilePath), i, wemCount, bf.FileID(i))))
-				wemPath := filepath.ToSlash(filepath.Clean(filepath.Join(outputDir, fileName)))
-
-				dest, err := os.Create(wemPath)
-				if err != nil {
-					return err
-				}
-
-				if hashSumFile == "" {
-					_, err = io.Copy(dest, buf)
-					if err != nil {
-						return newTaskError(pakFile.GetPath(), fileName, err)
-					}
-				} else {
-					hasher := sha1.New()
-					reader := io.TeeReader(buf, hasher)
-
-					_, err = io.Copy(dest, reader)
-					if err != nil {
-						return newTaskError(pakFile.GetPath(), fileName, err)
-					}
-
-					hashRegistry.Add(fileName, hasher.Sum(nil))
-				}
-
-				dest.Close()
-			}
-
-			f.Close()
-
-			if wemCount > 0 {
-				os.Remove(fullFilePath)
-				if hashSumFile != "" {
-					hashRegistry.Remove(relFilePath)
-				}
-			}
-		}
-
-		return nil
-	})
 }
 
 func match(fileName string) bool {
@@ -471,12 +253,4 @@ func match(fileName string) bool {
 	} else {
 		return !excludeRe.MatchString(fileName) && includeRe.MatchString(fileName)
 	}
-}
-
-func buildWemName(fileName string, index int, maxIndex int, wemId uint32) string {
-	width := len(fmt.Sprint(maxIndex))
-	if width < 2 {
-		width = 2
-	}
-	return fmt.Sprintf("%s-%0*d-%d.wem", strings.TrimSuffix(fileName, filepath.Ext(fileName)), width, index+1, wemId)
 }

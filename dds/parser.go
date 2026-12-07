@@ -109,13 +109,13 @@ func ParseMeta(r io.Reader) (*Meta, error) {
 	if err != nil {
 		return nil, fmt.Errorf("failed to read uint32: %w", err)
 	}
-	header.MipMapCount = u32
+	header.Depth = u32
 
 	u32, err = buf.ReadUint32()
 	if err != nil {
 		return nil, fmt.Errorf("failed to read uint32: %w", err)
 	}
-	header.Depth = u32
+	header.MipMapCount = u32
 
 	reserved1 := [11]uint32{}
 	for i := range reserved1 {
