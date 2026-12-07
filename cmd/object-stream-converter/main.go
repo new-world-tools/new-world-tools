@@ -126,37 +126,10 @@ func main() {
 	}
 
 	if assetCatalogInput != "" {
-		assetCatalogInput, err = filepath.Abs(filepath.Clean(assetCatalogInput))
+		assetMap, err = loadCatalog(assetCatalogInput)
 		if err != nil {
-			log.Fatalf("filepath.Abs: %s", err)
+			log.Fatalf("loadCatalog: %s", err)
 		}
-
-		_, err = os.Stat(assetCatalogInput)
-		if os.IsNotExist(err) {
-			log.Fatalf("'%s' does not exist", assetCatalogInput)
-		}
-
-		f, err := os.Open(assetCatalogInput)
-		if err != nil {
-			log.Fatalf("os.Open: %s", err)
-		}
-
-		log.Printf("Parsing the catalog...")
-		cat, err := asset.ParseAssetCatalog(f)
-		if err != nil {
-			log.Fatalf("asset.ParseAssetCatalog: %s", err)
-		}
-
-		assetMap = make(map[string]*asset.AssetInfo, cat.AssetIdToInfoNumEntries)
-		for _, ref := range cat.AssetIdToInfo {
-			assetInfo, err := ref.Load(f, cat)
-			if err != nil {
-				log.Fatalf("ref.Load: %s", err)
-			}
-			assetMap[assetInfo.AssetId.String()] = assetInfo
-		}
-
-		f.Close()
 	}
 
 	pool = workerpool.NewPool(threads, poolCapacity)
