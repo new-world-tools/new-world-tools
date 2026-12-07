@@ -141,6 +141,11 @@ func main() {
 		pakFiles = []*pak.Pak{pak.NewPak(inputPath)}
 	}
 
+	textureFamilies, err := selectTextureFamilies(pakFiles)
+	if err != nil {
+		log.Fatalf("Texture discovery: %s", err)
+	}
+
 	pool = workerpool.NewPool(threads, 1000)
 
 	extractionErrors := 0
@@ -171,7 +176,7 @@ func main() {
 		}
 
 		for _, file := range files {
-			if match(file.Name) {
+			if match(file.Name) || textureFamilies[textureFamily(relativeFilePath(pakFile.GetPath(), file.Name))] {
 				addTask(id, pakFile, file)
 			}
 		}
