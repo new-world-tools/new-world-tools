@@ -90,3 +90,9 @@ Powershell:
     -input ".\extract\assetcatalog.catalog" `
     -asset-info-output "./asset-info.csv"
 ```
+
+### Streamed texture recovery (Windows, optional)
+
+For DDS textures split across numbered mip files, run the optional
+[texture recovery utility](tools/texture-recovery/README.md) after extraction.
+It requires Python 3.10+ and preserves the extracted source files.

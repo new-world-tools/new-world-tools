@@ -1,0 +1,104 @@
+# Streamed texture recovery for Windows
+
+This optional utility reconstructs extracted DX10 DDS mip streams before PNG
+conversion. It is separate from the Go commands and does not change their
+dependencies or release binaries.
+
+## Requirements and usage
+
+Use 64-bit Windows, Python 3.10 or later, and the `texconv.dll` installed by
+`pak-extracter` through go-texconv v0.0.2. Run under the same Windows account,
+or provide the DLL explicitly with `--dll`. No Python packages are required.
+
+Wait for extraction to finish before starting recovery. Keep the input tree
+unchanged throughout a recovery run and any resumes of it.
+
+```powershell
+python .\tools\texture-recovery\recover.py `
+    --input .\extract `
+    --output .\recovered-textures `
+    --workers 3 `
+    --free-space-gib 30
+```
+
+An output directory beneath `input/_conversion` is also supported and excluded
+from input discovery. Other nested output directories, an output equal to the
+input, and an output containing the input are rejected.
+
+Source files are never modified or removed. Output paths mirror the input:
+`texture.dds` becomes `texture.png`; attached `texture.dds.a` becomes
+`texture.dds.a.png`. Add `--keep-dds` to retain normalized DDS derivatives too.
+BC6H HDR and R32_FLOAT depth derivatives retain their original precision in DDS
+regardless of that flag. HDR PNGs are tone-mapped previews. Float-depth previews
+are clamped without HDR tone mapping. A8 previews are grayscale masks.
+
+Source sRGB formats remain sRGB. Other PNG outputs use linear UNORM. DirectXTex
+converts signed normalized channels with `value * 0.5 + 0.5`, preserving their
+negative range with ordinary 8-bit quantization. Normal PNGs expose stored
+channels; the tool does not reconstruct Z, merge attached alpha, or reproduce
+the game's material/shader processing.
+
+## Supported layout
+
+The base DDS contains persistent low-resolution mip levels. Numbered streams
+contain the higher-resolution levels in reverse order: the largest part number
+is the full-resolution image. Attached alpha has its own `.dds.a` header and
+`.dds.1a`, `.dds.2a`, etc. Every payload size must match its declared layout.
+
+Supported DX10 formats are BC1 through BC7, RGBA8 UNORM/sRGB, A8 UNORM and
+R32_FLOAT, for linear 2D textures. Typeless, tiled, volume, texture-array and
+unknown formats are rejected. Missing headers or parts are reported without
+fabricating a DDS header from PNG dimensions or unrelated files.
+
+For example, `lyshineui/genericui/images/circle.dds` declares 128 x 128 BC3 and
+six mip levels but contains only 484 bytes. Its `.1`, `.2`, and `.3` files add
+1,024, 4,096, and 16,384 bytes, accounting for the complete declared mip chain.
+Passing only the base to texconv produces an end-of-file conversion failure.
+
+The assembly follows Lumberyard's
+[DDS loader](https://github.com/aws/lumberyard/blob/master/dev/Code/CryEngine/RenderDll/Common/Textures/Image/DDSImage.cpp)
+and [header definitions](https://github.com/aws/lumberyard/blob/master/dev/Code/CryEngine/CryCommon/ImageExtensionHelper.h).
+The native adapter uses the
+[go-texconv v0.0.2 ABI](https://github.com/zelenin/go-texconv/tree/v0.0.2).
+
+## Progress, resource limits and resuming
+
+`recovery.jsonl` records each completed source and its outputs, dimensions and
+format, plus failures. A repeat run skips completed entries whose outputs still
+exist. Unjournaled existing output is never overwritten. Changed source data
+requires a new output directory.
+
+Each of the 1-8 persistent worker processes owns its COM initialization and DLL
+instance. COM remains initialized between calls because DirectXTex caches its
+WIC factory. Native faults stop further batches; a faulted worker does not make
+another DLL call. Only the parent process writes the journal.
+
+Before a batch, the utility reserves the combined worst-case temporary DDS,
+retained DDS and PNG footprint above the free-space floor. External writers can
+still consume disk space; ordinary I/O failures remain explicit errors. A new
+batch starts only after all current results are journaled.
+
+Create `.stop-recovery` in the output directory to finish the current batch and
+stop. Remove it before resuming. An exclusive `.recovery.lock` prevents another
+writer from using that output. After an abrupt termination, confirm the prior
+processes have ended before removing a stale lock and `.texture-recovery-*`
+staging directories. Handled failures and normal completion remove staging.
+
+Exit codes: 0 means no failed sources in this pass; 1 means per-source failures;
+2 means the disk floor prevented further work; 3 means a native/worker failure;
+4 means a requested stop. Earlier failures remain in the append-only journal,
+so use the latest record for each source when reviewing resumed work.
+
+## Production evidence and limits
+
+The original combined implementation recovered 53,535 ordinary 2D sources in
+the 2026-12-07 New World extraction, in addition to the separate cubemap and
+malformed-alpha extensions. The utility was separated into these focused
+changes after that run. This source subset compiles but has not been rerun
+against the client. No automated or manual tests were run for submission.
+
+Two blunderbuss textures needed a manual source-layout repair: their headers
+were under `blunderbussvt3/texture`, while their uniquely matching numbered
+streams were under `blunderbussvt5/texture` in the same PAK. Exact names and all
+twelve part lengths established the correspondence before relocation. This
+utility deliberately does not guess alternate directories by basename.
