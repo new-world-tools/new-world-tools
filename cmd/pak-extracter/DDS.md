@@ -11,13 +11,15 @@ attached `.dds.a` and their numbered parts. An extraction error skips the
 conversion pass and makes the command exit nonzero. Missing selected headers,
 unsupported layouts and conversion failures are reported and also exit nonzero.
 
-Linear DX10 BC1 through BC7, RGBA8 UNORM/sRGB, A8 and R32_FLOAT 2D textures are
+Linear DX10 BC1 through BC7, RGBA8 UNORM/sRGB, A8 and R32_FLOAT 2D textures and single cubemaps are
 supported. CryEngine split flags and persistent mip counts determine the tail
 in the base file. Numbered streams are read in reverse order and their exact
-sizes are checked before assembly. Tiled, volume, array and cubemap textures
-are rejected. Unstreamed legacy 2D DDS files keep the existing texconv path.
+sizes are checked before assembly. Tiled, volume and other texture arrays
+are rejected. Incomplete or nonsquare cubes are also rejected. Unstreamed legacy 2D DDS files keep the existing texconv path.
 
 - `texture.dds` produces `texture.png` (or `.jpg`).
+- A cubemap produces six `texture.dds.face-px.png`, `-nx`, `-py`, `-ny`,
+  `-pz`, `-nz` images (or JPEGs). Every face retains its stored orientation.
 - `texture.dds.a` produces `texture.dds.a.png`, keeping alpha/data separate.
 - A8 bytes are previewed as grayscale without changing their values in PNG.
 - sRGB formats remain sRGB; other formats use linear UNORM previews.
@@ -53,3 +55,15 @@ The layout follows the CryEngine fields and stream ordering used by Lumberyard:
 and [ImageExtensionHelper.h](https://github.com/aws/lumberyard/blob/master/dev/Code/CryEngine/CryCommon/ImageExtensionHelper.h).
 Misplaced streams are not matched by basename or guessed; correct their source
 layout or extract the missing files before retrying.
+
+## CryEngine cubemaps
+
+CryEngine-marked single cubes can declare `arraySize=6` even though their
+payload contains only six faces. Standard DX10 DDS uses the number of cubes,
+so the assembled derivative normalizes this field to one. Each numbered mip
+part contains its six faces; the persistent base stores each face's mip tail.
+Assembly writes the full mip chain for each face in standard DDS order. HDR
+and depth cubes retain their complete original-precision DDS as well as all
+six previews. Other arrays are never treated as single cubes.
+
+See Microsoft's [DX10 header specification](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dds-header-dxt10).
