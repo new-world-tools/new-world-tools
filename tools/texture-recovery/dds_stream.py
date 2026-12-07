@@ -52,12 +52,12 @@ class Texture:
         flags = uint(header, 36) if cry else 0
         if flags & 0x80000:
             raise ValueError('Tiled textures require an untile implementation')
-        if uint(header, 136) & 4:
-            raise ValueError('Cubemap recovery is not supported')
-        faces = 1
+        faces = 6 if uint(header, 136) & 4 else 1
         array = uint(header, 140)
-        if array != 1:
+        if array != 1 and not (cry and faces == 6 and array == 6):
             raise ValueError(f'Unsupported texture array size {array}')
+        if faces == 6 and (width != height or uint(header, 112) & 0xFE00 != 0xFE00):
+            raise ValueError('Incomplete or nonsquare cubemap')
         persistent = min(mips, max(3, header[116]))
         streamed = mips - persistent if flags & SPLIT_FLAG else 0
         sizes = []
@@ -83,7 +83,7 @@ class Texture:
         retained = compressed if keep_dds or self.format in RETAINED_FORMATS else 0
         return compressed * 2 + png + retained
 
-    def normalized_header(self, for_png=False):
+    def normalized_header(self, single_face=False, for_png=False):
         header = bytearray(self.header)
         # Remove engine metadata from the standard DDS derivative only.
         header[32:76] = bytes(44)
@@ -97,6 +97,9 @@ class Texture:
             # A8 and R8 have identical byte layout. Preview the alpha as grayscale
             # without changing its values or the retained/source DDS format.
             struct.pack_into('<I', header, 128, 61)
+        if single_face:
+            struct.pack_into('<I', header, 112, 0)
+            struct.pack_into('<I', header, 136, 0)
         return bytes(header)
 
     def assemble(self):
@@ -117,8 +120,8 @@ class Texture:
             face_data[face].extend(raw[face * persistent_size:(face + 1) * persistent_size])
         return face_data
 
-    def write(self, destination, face_data, for_png=False):
+    def write(self, destination, face_data, single_face=False, for_png=False):
         with destination.open('xb') as stream:
-            stream.write(self.normalized_header(for_png))
+            stream.write(self.normalized_header(single_face, for_png))
             for data in face_data:
                 stream.write(data)

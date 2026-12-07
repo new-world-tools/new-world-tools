@@ -102,3 +102,25 @@ were under `blunderbussvt3/texture`, while their uniquely matching numbered
 streams were under `blunderbussvt5/texture` in the same PAK. Exact names and all
 twelve part lengths established the correspondence before relocation. This
 utility deliberately does not guess alternate directories by basename.
+
+## CryEngine cubemaps
+
+Single cubemaps are supported in addition to 2D textures. CryEngine-marked
+headers that encode one six-face cube with DX10 `arraySize=6` are normalized to
+one cube in derivatives. A genuine six-cube array without that engine marker
+is not collapsed. All six face bits and square dimensions are required.
+
+The [DX10 DDS specification](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dds-header-dxt10)
+defines cube array size as the number of cubes. For example,
+`environmentprobe_thinpine_b_cm_diff.dds` contains one 32 x 32 BC6H cube in 6,292
+bytes, but its source header declares six. Standard readers then expect 36 faces.
+
+Numbered mip streams are interleaved by face; the recovered standard DDS is
+written face-major, with each face's full mip chain contiguous. PNG previews
+are named `texture.dds.face-px.png`, `-nx`, `-py`, `-ny`, `-pz`, and `-nz`.
+Full-precision HDR and depth DDS data is retained. Depth PNG faces are clamped
+previews; HDR faces are tone-mapped.
+
+The production journal records 119 completed cubemap sources: 117 BC6H HDR and
+two R32_FLOAT depth cubes. No new conversion or visual inspection was performed
+when packaging this extension for submission.

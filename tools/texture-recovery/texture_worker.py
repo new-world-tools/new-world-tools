@@ -8,6 +8,7 @@ from dds_stream import RETAINED_FORMATS
 from texconv_adapter import ConverterFault, Texconv
 
 
+FACE_NAMES = ('px', 'nx', 'py', 'ny', 'pz', 'nz')
 _converter = None
 _fatal_error = None
 
@@ -44,7 +45,10 @@ def recover(texture, relative, output, converter, keep_dds):
     stem = relative.name if alpha else relative.stem
     retain = keep_dds or texture.format in RETAINED_FORMATS
     output_names = ([stem + '.dds'] if retain else [])
-    output_names.append(stem + '.png')
+    if texture.faces == 6:
+        output_names.extend(stem + '.dds.face-' + face + '.png' for face in FACE_NAMES)
+    else:
+        output_names.append(stem + '.png')
     targets = [destination_dir / name for name in output_names]
     if any(path.exists() for path in targets):
         raise FileExistsError('Output exists without a completed journal entry; use a fresh output directory')
@@ -53,16 +57,23 @@ def recover(texture, relative, output, converter, keep_dds):
         staging = Path(temp)
         full = staging / (stem + '.dds')
         staged = []
-        texture.write(full, face_data)
+        if retain or texture.faces == 1:
+            texture.write(full, face_data)
         if retain:
             staged.append(full)
-        preview = full
-        if texture.format == 65:
-            preview_dir = staging / 'preview'
-            preview_dir.mkdir()
-            preview = preview_dir / full.name
-            texture.write(preview, face_data, for_png=True)
-        staged.append(converter.png(preview, texture.format))
+        if texture.faces == 1:
+            preview = full
+            if texture.format == 65:
+                preview_dir = staging / 'preview'
+                preview_dir.mkdir()
+                preview = preview_dir / full.name
+                texture.write(preview, face_data, for_png=True)
+            staged.append(converter.png(preview, texture.format))
+        else:
+            for index, face in enumerate(FACE_NAMES):
+                single = staging / (stem + '.dds.face-' + face + '.dds')
+                texture.write(single, [face_data[index]], single_face=True, for_png=True)
+                staged.append(converter.png(single, texture.format))
         published = []
         try:
             for source, target in zip(staged, targets, strict=True):
