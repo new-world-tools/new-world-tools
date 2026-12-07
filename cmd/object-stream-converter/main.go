@@ -126,42 +126,18 @@ func main() {
 	}
 
 	if assetCatalogInput != "" {
-		assetCatalogInput, err = filepath.Abs(filepath.Clean(assetCatalogInput))
+		assetMap, err = loadCatalog(assetCatalogInput)
 		if err != nil {
-			log.Fatalf("filepath.Abs: %s", err)
+			log.Fatalf("loadCatalog: %s", err)
 		}
-
-		_, err = os.Stat(assetCatalogInput)
-		if os.IsNotExist(err) {
-			log.Fatalf("'%s' does not exist", assetCatalogInput)
-		}
-
-		f, err := os.Open(assetCatalogInput)
-		if err != nil {
-			log.Fatalf("os.Open: %s", err)
-		}
-
-		log.Printf("Parsing the catalog...")
-		cat, err := asset.ParseAssetCatalog(f)
-		if err != nil {
-			log.Fatalf("asset.ParseAssetCatalog: %s", err)
-		}
-
-		assetMap = make(map[string]*asset.AssetInfo, cat.AssetIdToInfoNumEntries)
-		for _, ref := range cat.AssetIdToInfo {
-			assetInfo, err := ref.Load(f, cat)
-			if err != nil {
-				log.Fatalf("ref.Load: %s", err)
-			}
-			assetMap[assetInfo.AssetId.String()] = assetInfo
-		}
-
-		f.Close()
 	}
 
 	pool = workerpool.NewPool(threads, poolCapacity)
 
+	taskErrors := 0
+	errorsDone := make(chan struct{})
 	go func() {
+		defer close(errorsDone)
 		errorChan := pool.Errors()
 
 		for {
@@ -170,13 +146,20 @@ func main() {
 				break
 			}
 
+			taskErrors++
 			log.Printf("err: %s", err)
 		}
 	}()
 
 	var id int64
 	err = filepath.Walk(inputDir, func(path string, info fs.FileInfo, err error) error {
+		if err != nil {
+			return err
+		}
 		if info.IsDir() {
+			if !match(path + string(os.PathSeparator)) {
+				return filepath.SkipDir
+			}
 			return nil
 		}
 
@@ -235,6 +218,7 @@ func main() {
 	}
 
 	pool.Wait()
+	<-errorsDone
 
 	log.Printf("PeakMemory: %0.1fMb Duration: %s", float64(pr.GetPeakMemory())/1024/1024, pr.GetDuration().String())
 	if debug {
@@ -251,6 +235,10 @@ func main() {
 			log.Fatalf("storeDebug: %s", err)
 		}
 	}
+	if taskErrors > 0 {
+		log.Printf("Failed files: %d", taskErrors)
+		os.Exit(1)
+	}
 }
 
 func addTask(id int64, job Job) {
@@ -266,12 +254,12 @@ func addTask(id int64, job Job) {
 
 		stream, err := azcs.Parse(bufio.NewReaderSize(rc, 1024*1024))
 		if err != nil {
-			log.Fatalf("azcs.Parse: %s", err)
+			return fmt.Errorf("%s: azcs.Parse: %w", job.RelPath, err)
 		}
 
 		streamNode, err := azcs.ResolveStream(stream, resolveType, resolveHash, assetMap)
 		if err != nil {
-			log.Fatalf("azcs.ResolveStream: %s", err)
+			return fmt.Errorf("%s: azcs.ResolveStream: %w", job.RelPath, err)
 		}
 
 		if resolveHashValue {

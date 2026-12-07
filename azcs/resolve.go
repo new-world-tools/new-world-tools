@@ -320,6 +320,12 @@ func resolveNode(element *Element, typeResolver TypeResolver, hashResolver HashR
 	_, v, _ := node.GetByPosition(0)
 
 	switch v {
+	case "char":
+		if len(element.Data) != 1 {
+			return nil, fmt.Errorf("unsupported char size: %d", len(element.Data))
+		}
+		return int8(element.Data[0]), nil
+
 	case "bool":
 		var b bool
 		l := len(element.Data)

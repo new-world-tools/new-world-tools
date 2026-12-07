@@ -45,6 +45,12 @@ Optional regexp filters:
     -include-priority
 ```
 
+DDS conversion runs after all selected PAK entries have been extracted. Filters select
+texture families: matching mip parts, attached alpha and its parent header are
+included automatically across the input PAKs.
+See [DDS conversion](cmd/pak-extracter/DDS.md) for supported layouts, output names
+and source cleanup behavior.
+
 ### Datasheet converter
 
 Supported formats are `csv` (default), `json` and `yaml`

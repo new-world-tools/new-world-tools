@@ -3,6 +3,7 @@ module github.com/new-world-tools/new-world-tools
 go 1.25.0
 
 require (
+	github.com/go-ole/go-ole v1.3.0
 	github.com/expr-lang/expr v1.16.3
 	github.com/goccy/go-json v0.10.2
 	github.com/goccy/go-yaml v1.11.0
@@ -18,7 +19,6 @@ require (
 require (
 	github.com/ebitengine/purego v0.8.4 // indirect
 	github.com/fatih/color v1.10.0 // indirect
-	github.com/go-ole/go-ole v1.3.0 // indirect
 	github.com/jfreymuth/vorbis v1.0.2 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/mattn/go-colorable v0.1.8 // indirect
