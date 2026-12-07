@@ -6,8 +6,11 @@ which the extractor already uses. PNG is recommended for masks and data maps;
 JPEG is lossy and cannot preserve transparency.
 
 Conversion waits until every extraction task finishes, so streamed mip files
-can come from later entries or PAKs. Filters must include the base `.dds`,
-attached `.dds.a` and their numbered parts. An extraction error skips the
+can come from later entries or PAKs. With conversion enabled, filters select texture
+families. Selecting any `.dds`, `.dds.a` or numbered part automatically includes
+its same-path parent, attached alpha and numbered parts across the input PAKs.
+Companion files are included even when the original filter matches only headers.
+Unrelated textures remain filtered out; raw extraction keeps its existing filters. An extraction error skips the
 conversion pass and makes the command exit nonzero. Missing selected headers,
 unsupported layouts and conversion failures are reported and also exit nonzero.
 
