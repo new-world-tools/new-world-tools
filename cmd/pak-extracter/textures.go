@@ -141,7 +141,8 @@ func convertTextureGroup(paths []string, keepSources bool) error {
 			return fmt.Errorf("remove source: %w", err)
 		}
 		if hashSumFile != "" {
-			hashRegistry.Remove(name)
+			for hashRegistry.Remove(name) {
+			}
 		}
 	}
 	return nil
@@ -161,6 +162,9 @@ func hashTextureOutput(source, output string) error {
 		return err
 	}
 	relative := filepath.Join(filepath.Dir(textureInputs.paths[source]), filepath.Base(output))
-	hashRegistry.Add(filepath.ToSlash(relative), hasher.Sum(nil))
+	name := filepath.ToSlash(relative)
+	for hashRegistry.Remove(name) {
+	}
+	hashRegistry.Add(name, hasher.Sum(nil))
 	return nil
 }
