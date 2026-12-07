@@ -2037,6 +2037,7 @@ var hashVitalsCategoryDataVitalsCategoriesVitalsCategoryID = map[uint32]string{
     0x3b94154e: "wolf_grey_0603_0201_waveeventeasy", // 999560526
     0x3ba2c858: "ck_drowned_sailor_1h_club_10ws02", // 1000523864
     0x3ba8a0af: "boar_62", // 1000906927
+    0x3bb3833c: "upyr_mindthief_named_17zqus1", // 1001620284
     0x3bb977ba: "skeleton_archer_48", // 1002010554
     0x3bbc9c36: "evil_knight_hound_catacombs", // 1002216502
     0x3bc22510: "dryad_soldier_31_elite", // 1002579216
@@ -3582,6 +3583,7 @@ var hashVitalsCategoryDataVitalsCategoriesVitalsCategoryID = map[uint32]string{
     0x698d6a46: "elk_stag_06sw06", // 1770875462
     0x698e2c1c: "ghost_starved_27", // 1770925084
     0x6991a3ec: "drowned_sailor_2h_axe_55", // 1771152364
+    0x6992bba3: "upyr_thrall_soul_hunter_named_17zquru3", // 1771223971
     0x6994ef0b: "dunwood_ghastly_villager_hatchet_towerjudge", // 1771368203
     0x699587ea: "fl_rat_hercynerat_09fl05", // 1771407338
     0x699e9ca2: "undead_grenadier_molotov_45", // 1772002466

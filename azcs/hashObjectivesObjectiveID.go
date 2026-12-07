@@ -71,6 +71,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x05d980ba: "fm_s_0566_objective", // 98140346
     0x05e3b369: "95_s01_01_crow_gracelessrequest", // 98808681
     0x05f23e16: "fm_1006_objective", // 99761686
+    0x06077f1c: "quest_16004", // 101154588
     0x062d4106: "ac_test_21_6", // 103629062
     0x06565310: "0831_0108_lastargument_barrels", // 106320656
     0x0657d2fd: "fm_12_pvp_spyspot_marauder_objective", // 106418941
@@ -158,6 +159,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x0fa02561: "fm_15_pvp_controlspot_marauder_objective", // 262153569
     0x0fa6f310: "fm_c_1563_objective", // 262599440
     0x0fb06191: "c10a_s3r_aeternumtriangle", // 263217553
+    0x0fb13337: "quest_16008", // 263271223
     0x0fb59ad9: "95_s01_x2_expd_empyreanrepeat_v2", // 263559897
     0x0fbbad1a: "quest_18002", // 263957786
     0x0fc09758: "1033_0202_trailofthemisanthrope", // 264279896
@@ -238,6 +240,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x166fe161: "bs_tour_2", // 376430945
     0x1680c431: "fm_s_1307_objective", // 377537585
     0x16a09c5b: "quest_18012", // 379624539
+    0x16aa0276: "quest_16018", // 380240502
     0x16ab7a9d: "fm_0667_objective", // 380336797
     0x16be0d71: "fm_1210_objective", // 381554033
     0x16c4e1ab: "1403a_0301_gkw_v2", // 382001579
@@ -258,6 +261,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x17c4b7a9: "0324_0101_fq12", // 398768041
     0x17dac958: "0424_0108_winterwarrior", // 400214360
     0x181230ec: "fm_c_1301_objective", // 403845356
+    0x18718a44: "quest_16010", // 410094148
     0x1877d181: "fm_s_0308_objective", // 410505601
     0x1881d60c: "12a_msq_25_crownregent_musketeer", // 411162124
     0x18b5d7ae: "1605_0901_finalseal", // 414570414
@@ -334,6 +338,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x1eca786c: "04a_side07_01_getmead", // 516585580
     0x1eff1f60: "factionintro_syndicate_vector", // 520036192
     0x1f1bbd67: "fm_c_1009_objective", // 521911655
+    0x1f1c4e5d: "quest_16014", // 521948765
     0x1f27e815: "0502_0101_ancientscholar", // 522709013
     0x1f68d588: "fm_0906_objective", // 526964104
     0x1f9a5f4f: "fm_c_1367_objective", // 530210639
@@ -439,6 +444,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x29dca45d: "fm_c_0204_objective", // 702325853
     0x29eeb13b: "pvp_fetch", // 703508795
     0x2a25732d: "fm_08_pvp_poach_marauder_objective", // 707097389
+    0x2a47e8c6: "quest_16030", // 709355718
     0x2a76f160: "fm_1466_objective", // 712438112
     0x2a776929: "12_pillageship_swordsman", // 712468777
     0x2a78282b: "98_c_02_soulsalvation", // 712517675
@@ -541,6 +547,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x32b716cc: "quest_03196", // 850859724
     0x32c2bc1c: "0325_0106_rl_05", // 851622940
     0x3349d9f5: "1004_0103_grindstone_quest", // 860477941
+    0x335cd987: "quest_16020", // 861723015
     0x335e4b5e: "06a_msq_21_defeatboss_destroyer", // 861817694
     0x336789ae: "12_crewmates_swordsman", // 862423470
     0x337b78ed: "fm_c_0762_objective", // 863729901
@@ -551,6 +558,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x3409c673: "16_side_19_helpwarden", // 873055859
     0x3417140b: "fm_s_1463_objective", // 873927691
     0x342a2325: "fm_s_0805_objective", // 875176741
+    0x34311d9e: "quest_16024", // 875634078
     0x34427d82: "12_pillageship_destroyer", // 876772738
     0x344b6bca: "1010_0102_eternal_mixes", // 877358026
     0x3481b238: "fm_14_pvp_control_marauder_objective", // 880915000
@@ -653,6 +661,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x3d30b85b: "fm_c_0865_objective", // 1026603099
     0x3d50de22: "0504_0401_thequeenisdead", // 1028709922
     0x3d6ca66e: "99e_msq_07_retrieveheadpiece", // 1030530670
+    0x3d8751b5: "quest_16028", // 1032278453
     0x3d88f931: "fm_12_exp_08_objective", // 1032386865
     0x3d8dcf98: "quest_18022", // 1032703896
     0x3da6f664: "08a05_08a09_studyingreen", // 1034352228
@@ -717,6 +726,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x4311ac37: "fm_10_exp_01_objective", // 1125231671
     0x431b61f9: "fm_c_0366_objective", // 1125868025
     0x432650b7: "99g_msq_sm_desertvector", // 1126584503
+    0x43362d08: "quest_16025", // 1127623944
     0x43907d23: "06_recoveritems_swordsman", // 1133542691
     0x43c0b973: "9401_befriendhorse", // 1136703859
     0x43cf22df: "0313_0101_descentfrostedslumber", // 1137648351
@@ -728,6 +738,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x44443c37: "06_demonstorm2_destroyer", // 1145322551
     0x4449c45f: "fm_1170_objective", // 1145685087
     0x4452865b: "12_recoveritems", // 1146259035
+    0x445be911: "quest_16021", // 1146874129
     0x445cb3b3: "fm_0507_objective", // 1146926003
     0x44627af3: "fm_s_0410_objective", // 1147304691
     0x44770d1f: "fm_s_1067_objective", // 1148652831
@@ -785,6 +796,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x49beabc1: "0828_0802_trinkets", // 1237232577
     0x4a01fa87: "fm_s_0306_objective", // 1241643655
     0x4a08e226: "95_s04_07_wrapfrost", // 1242096166
+    0x4a806123: "quest_16029", // 1249927459
     0x4a80fa53: "ac_test_37_d_d", // 1249966675
     0x4a8aff0e: "quest_18023", // 1250623246
     0x4aaba603: "fm_1508_objective", // 1252763139
@@ -976,6 +988,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x5cd4e7f1: "04a_side03_01_recovervase", // 1557456881
     0x5cdbd1a5: "7405_0101_devworldredgetfarmlootquest", // 1557909925
     0x5d010ae0: "1601_0101_cursedcenturies", // 1560349408
+    0x5d40d850: "quest_16031", // 1564530768
     0x5d6a88aa: "wf_tour_1", // 1567262890
     0x5d9e87d7: "fm_1004_objective", // 1570670551
     0x5da22bc5: "fm_13_h_01_objective", // 1570909125
@@ -1023,6 +1036,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x6192b468: "c10a_s14_heartofthemarsh", // 1637004392
     0x61a7accd: "quest_18013", // 1638378701
     0x61aa2550: "1403_0202_tincturequest", // 1638540624
+    0x61ad32e0: "quest_16019", // 1638740704
     0x61adeb8f: "04a_side09_01_lostalchemy", // 1638787983
     0x61b4bddd: "98_c_0304_rankup", // 1639235037
     0x61d2cada: "fm_pvp_loot_location", // 1641204442
@@ -1086,6 +1100,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x67fa4abe: "fm_killx_with_weapon_hatchet", // 1744456382
     0x67fcd6df: "fm_0662_objective", // 1744623327
     0x680ce9aa: "0625_0101_truffles", // 1745676714
+    0x681b7ecb: "quest_16015", // 1746632395
     0x6822a082: "06a_msq_21_defeatboss_ranger", // 1747099778
     0x6822a659: "12_survivors_ranger", // 1747101273
     0x682b8db6: "cm_explorer_aquire_x_items_kill_x_enemies_poitag", // 1747684790
@@ -1166,6 +1181,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x6f35fbb2: "fm_1164_objective", // 1865808818
     0x6f4dd3e8: "ew_tour_1", // 1867371496
     0x6f682054: "95_s04_06_stopdevice", // 1869094996
+    0x6f76bad2: "quest_16011", // 1870052050
     0x6f7d38ea: "95_s01_06_temp_supplychains", // 1870477546
     0x6fc3b2c0: "02a_side02_02_earthprovide", // 1875096256
     0x6fd440c2: "95a_s02_voicesofthedesert", // 1876181186
@@ -1183,6 +1199,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x7092df26: "fm_c_1270_objective", // 1888673574
     0x70c45370: "0829_0802_stringsoffate", // 1891914608
     0x70eb29d6: "fm_pvp_control_point_s", // 1894459862
+    0x71004f8a: "quest_16005", // 1895845770
     0x712e6fa0: "06_crewmates_occultist", // 1898868640
     0x7136b703: "fm_killx_with_weapon_firestaff", // 1899411203
     0x713fa6cc: "1129_0101_soulmusic", // 1899996876
@@ -1261,6 +1278,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x784e85a7: "fm_c_1101_objective", // 2018411943
     0x785c679b: "fm_09_pvp_area3_syndicate_objective", // 2019321755
     0x78aa86e2: "fm_s_0266_objective", // 2024441570
+    0x78b603a1: "quest_16009", // 2025194401
     0x78bc9d8c: "quest_18003", // 2025627020
     0x78f0fe72: "c91_fq_02_vector", // 2029059698
     0x78fc8d7d: "0320_0109_sonata", // 2029817213
@@ -1344,6 +1362,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x8143b2c4: "ew_tour_3", // 2168697540
     0x815cc4fa: "9404_rally", // 2170340602
     0x817245d3: "quest_18019", // 2171749843
+    0x8178dbfe: "quest_16013", // 2172181502
     0x818d43dc: "09a_m7_extractkim", // 2173518812
     0x8192d273: "0726_0106_possessionofrusso", // 2173882995
     0x819b6300: "1421_0208_torseven", // 2174444288
@@ -1395,6 +1414,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x85f9d2df: "fm_s_1066_objective", // 2247742175
     0x86001f00: "fm_09_pvp_area3_covenant_objective", // 2248154880
     0x8607cd7d: "fm_17_pvp_spyspot_marauder_objective", // 2248658301
+    0x86151fe7: "quest_16017", // 2249531367
     0x86438e41: "99d_msq_04_destroymines", // 2252574273
     0x8647dfd3: "12_survivors_soldier", // 2252857299
     0x8678394e: "fm_c_1364_objective", // 2256025934
@@ -1577,6 +1597,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x97d7ca00: "fm_07_h_02_objective", // 2547501568
     0x97f6cfdb: "0803_0811_tigertiger", // 2549534683
     0x98326289: "fm_c_0601_objective", // 2553438857
+    0x9863eabf: "quest_16003", // 2556684991
     0x98697492: "quest_18009", // 2557047954
     0x986fbcc3: "09a_m15_fightartemis", // 2557459651
     0x987c3d48: "fm_0368_objective", // 2558278984
@@ -1649,6 +1670,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0x9e49a329: "16_side_16_unlockteleporter", // 2655626025
     0x9e69bb39: "fm_s_1101_objective", // 2657729337
     0x9e8db87c: "fm_c_0266_objective", // 2660087932
+    0x9f0e2ea6: "quest_16007", // 2668506790
     0x9f3d7f70: "99g_msq_sm_freeprisoner", // 2671607664
     0x9f47ab1c: "fm_14_pvp_control_covenant_objective", // 2672274204
     0x9f633941: "fm_s_0966_objective", // 2674080065
@@ -1769,6 +1791,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xaa19d607: "98_m_04_bullseye", // 2853819911
     0xaa2a4b77: "fm_killx_with_weapon_warhammer", // 2854898551
     0xaa515975: "12a_side_14_collectwine", // 2857458037
+    0xaa55883d: "quest_16023", // 2857732157
     0xaa5f1610: "quest_18029", // 2858358288
     0xaa7d1da9: "fm_s_1406_objective", // 2860326313
     0xaa991eec: "fm_c_0761_objective", // 2862161644
@@ -1801,6 +1824,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xad11714f: "fm_c_0707_objective", // 2903601487
     0xad2a4099: "ac_test_50_d_s", // 2905227417
     0xad2a5dab: "08a02_08a08a_corruptedcritics", // 2905234859
+    0xad384c24: "quest_16027", // 2906147876
     0xad633af2: "1605_0201_immortalgems", // 2908961522
     0xad909367: "fm_c_0469_objective", // 2911933287
     0xad91cbd9: "fm_12_pvp_spyspot_covenant_objective", // 2912013273
@@ -2036,6 +2060,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xc43b8c52: "0511_0202_umbrasreach_inbrightestlight", // 3292236882
     0xc4404dc4: "fm_13_h_02_objective", // 3292548548
     0xc4422896: "fm_s_1110_objective", // 3292670102
+    0xc44989ea: "quest_16032", // 3293153770
     0xc4563ecc: "99e_msq_02_myrddinclues", // 3293986508
     0xc4567582: "9905_0042_shecameback", // 3294000514
     0xc4575f7a: "fm_s_0567_objective", // 3294060410
@@ -2257,6 +2282,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xda1438b9: "fm_timetrial_saircor_objective", // 3658758329
     0xda1d04bd: "fm_s_1002_objective", // 3659334845
     0xda36ba11: "fm_0562_objective", // 3661019665
+    0xda3f7cb2: "quest_16026", // 3661593778
     0xda4835cf: "c10a_q4r_spectralartifacts", // 3662165455
     0xda72ce4d: "74_basic_mission_1", // 3664957005
     0xda7ad498: "0203_0103_hopecatalyst_quest", // 3665482904
@@ -2290,6 +2316,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xdcd0d869: "12_boarfeast", // 3704674409
     0xdd1b0eb3: "0321_0107_azureravager_woodenheartsironheads", // 3709537971
     0xdd208b1f: "0320_0105_shanty", // 3709897503
+    0xdd52b8ab: "quest_16022", // 3713185963
     0xdd582686: "quest_18028", // 3713541766
     0xdd71685b: "fm_c_0303_objective", // 3715197019
     0xdd73bfeb: "1612_0201_personaldemons", // 3715350507
@@ -2384,6 +2411,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xe7dc84ba: "fm_1362_objective", // 3889988794
     0xe7f73a16: "fm_s_0602_objective", // 3891739158
     0xe80224cd: "1420_0501_clamorousvox", // 3892454605
+    0xe8091e30: "quest_16006", // 3892911664
     0xe8157450: "16_side_29_bathsalts", // 3893720144
     0xe834bad9: "12_crewmates", // 3895769817
     0xe83b4393: "99f_msq_er_fightliang_mystic", // 3896198035
@@ -2483,6 +2511,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xf0a7faaf: "fm_c_1307_objective", // 4037540527
     0xf0bf861d: "99g_msq_sm_bidfarewell_occultist", // 4039083549
     0xf111add1: "fm_c_1468_objective", // 4044467665
+    0xf1122f71: "quest_16016", // 4044500849
     0xf1146179: "fm_0935_objective", // 4044644729
     0xf13aec65: "99d_msq_09_outpost_mystic", // 4047170661
     0xf15ff210: "fm_1101_objective", // 4049596944
@@ -2538,6 +2567,7 @@ var hashObjectivesObjectiveID = map[uint32]string{
     0xf6567f9b: "fm_1209_objective", // 4132863899
     0xf65cf793: "09a_s20_defeatbeastlords", // 4133287827
     0xf6757545: "quest_18018", // 4134892869
+    0xf67feb68: "quest_16012", // 4135578472
     0xf6a4f55c: "fm_c_0868_objective", // 4138005852
     0xf6a63972: "9907_0053_blessingofearth_juice", // 4138088818
     0xf6d032a7: "wf_rally_1", // 4140839591

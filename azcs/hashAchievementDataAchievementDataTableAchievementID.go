@@ -220,6 +220,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x034a5877: "fc_shard_int_light_ele_hands_clotht5", // 55203959
     0x035042ec: "lionrock_30402_discovered", // 55591660
     0x0350664e: "fc_2hspear_hoplite_materia", // 55600718
+    0x03652cbb: "swapactive_17zq_statue3", // 56962235
     0x0367a6d7: "fishingvillage_30063_discovered", // 57124567
     0x036cf74e: "fc_lightfeet_spring_gs700", // 57472846
     0x0371665e: "fc_runedetonatet3b", // 57763422
@@ -263,6 +264,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x040799b1: "bear_den_40138_discovered", // 67606961
     0x0407da05: "17dw_underworld_gate_08", // 67623429
     0x04082141: "12_survivors_msq_isabellafirstwhisper_igc_preload", // 67641665
+    0x0408e8a2: "swapactive_17zq_statue7", // 67692706
     0x040be354: "swapactive_13a_monsterhunter_1", // 67887956
     0x040bf9d7: "abandoned_fishing_village_50207_discovered", // 67893719
     0x040fd49a: "ancientwall_solo_30431_discovered", // 68146330
@@ -321,6 +323,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x04ffaae1: "fc_procedural_longswordt4", // 83864289
     0x0500058e: "9403_t9_greatcleave", // 83887502
     0x05001516: "swapactive_01_gracemb_c", // 83891478
+    0x0502970a: "17_zqu_r2", // 84055818
     0x0510e5d3: "googlywreck_60218_discovered", // 84993491
     0x0511374a: "fc_shard_int_stafflifet52", // 85014346
     0x05115851: "99_msq_15", // 85022801
@@ -521,6 +524,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x083d91e9: "recipe_foodfocstrt3", // 138252777
     0x08509143: "lore_unlock_fivefarms_title_01_07", // 139497795
     0x0850b733: "swapactive_season2_rima_5", // 139507507
+    0x0853caf9: "lore_unlock_17_zqu_title_02_01", // 139709177
     0x085453fb: "fc_foodconfoct4", // 139744251
     0x085bc1c8: "fc_lighthead_crafteddungeon10t5", // 140231112
     0x0864ea4b: "recipe_fooddexintt4", // 140831307
@@ -829,6 +833,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x0ce7ece0: "fc_1hthrowingaxe_fireofbattlet5", // 216526048
     0x0ceae4e0: "99_msq_21_b", // 216720608
     0x0ced2aa1: "99e_bonesearthcinematic_unlock", // 216869537
+    0x0cefd925: "17_zqb_r5b", // 217045285
     0x0cf7a318: "swapactive_95_s04_skye_p06", // 217555736
     0x0cfff20c: "9401_01_wf_rally2_complete", // 218100236
     0x0d035df5: "05a_rsq_07", // 218324469
@@ -939,6 +944,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x0e82a344: "fc_mediumhead_jewelcraftingt4", // 243442500
     0x0e844fcd: "fc_heavychest_spring600t5_dex", // 243552205
     0x0e85fb48: "fc_2hstafflife_blackguardslifestafft5", // 243661640
+    0x0e8c0a09: "17_zqb_ru4pushreqtmp", // 244058633
     0x0e8cf0dd: "fc_lightlegs_winter600t5_con", // 244117725
     0x0e8fd08d: "fc_mediumhead_summert5_foc", // 244306061
     0x0e923e92: "fc_ringt5_privateersheirloom", // 244465298
@@ -1047,6 +1053,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x105a3528: "watched_igc_firstwhispermb", // 274347304
     0x105a88f7: "firstlight11_9090_charted", // 274368759
     0x105c36ec: "16_bs_whisper_08", // 274478828
+    0x1061459c: "17_zqu_ru5pushreqtmp", // 274810268
     0x10625eea: "fc_procedural_earringmalachitet4", // 274882282
     0x1064236c: "fc_lighthands_fallenmonksgloves", // 274998124
     0x1066dc54: "fc_shard_con_shieldtowert52", // 275176532
@@ -1182,6 +1189,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x12812d03: "myrkgardnorth_40411_discovered", // 310455555
     0x128157eb: "azure_fissure_40238_discovered", // 310466539
     0x128d2044: "azure_fissure_30211_discovered", // 311238724
+    0x1292d8f3: "swapactive_17zq_coffin03", // 311613683
     0x1294fd36: "fc_rapier_winter600t5_foc", // 311754038
     0x12a1d23e: "shipwreck_30222_discovered", // 312595006
     0x12a3e403: "fc_crx_recipe_pattern_lostraider_medium_head", // 312730627
@@ -1335,6 +1343,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x150af04a: "fc_honingstonet5", // 353038410
     0x150e40c4: "lore_unlock_topic_17_nighthaven_title_16_11", // 353255620
     0x1510b7eb: "06_quest_22", // 353417195
+    0x15198490: "17_zqu_ru2push_satisfy", // 353993872
     0x151a02e6: "95_s01_03_se_finished", // 354026214
     0x151ae418: "schematic_house_housingitem_statue_motherslove", // 354083864
     0x151caa0c: "questgiver_20409_charted", // 354200076
@@ -1405,6 +1414,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x15f7658e: "fc_ringt5_vivify", // 368534926
     0x15f9ce0e: "fc_prismaticscarab_int_lightlegs_clotht52", // 368692750
     0x15fa5ce9: "fc_heavyfeet_summert5_con", // 368729321
+    0x15ff1cea: "swapactive_17zq_coffin07", // 369040618
     0x15fffd00: "fc_prospect_preciousore_t2", // 369097984
     0x16006950: "fc_recipe_corruptedtotemt1", // 369125712
     0x1603022b: "artifact_set2_1hgauntletice", // 369295915
@@ -1753,6 +1763,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x1ad97f9d: "99a_msq_01b", // 450461597
     0x1adb8bee: "fc_artifact_set2_heavyfeet", // 450595822
     0x1adc47c7: "fc_heavyfeet_furlinedt5", // 450643911
+    0x1ae66517: "lore_unlock_17_zqu_title_01_01", // 451306775
     0x1ae75fbb: "lore_unlock_13_weaversfen_title_11_06", // 451370939
     0x1ae8c297: "fc_heavyhands_summert5_int", // 451461783
     0x1aebe440: "fc_skillcharmrefinement_flail_burst_high", // 451667008
@@ -1837,6 +1848,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x1c144032: "1038_0101_cleansingtreasure_done", // 471089202
     0x1c16c48f: "tradeskillachievement_lion_patterna6", // 471254159
     0x1c17b11a: "fc_procedural_clothchestt2", // 471314714
+    0x1c19a64b: "17_zqu_s2", // 471443019
     0x1c1d98fd: "lore_unlock_springtidebloom_title_01_05", // 471701757
     0x1c1e1c30: "fc_2hgreatsword_ironbloodedbladet4", // 471735344
     0x1c218b69: "fc_lightfeet_ds_boss_mutt5", // 471960425
@@ -2077,6 +2089,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x1fade892: "schematic_house_housingitem_legion_bookcase02_b", // 531490962
     0x1fb09946: "lore_unlock_topic_17_nighthaven_title_03_11", // 531667270
     0x1fb2d0c1: "weaponquest_clamorousvox_09", // 531812545
+    0x1fb5fd68: "17_zqb_ru5push", // 532020584
     0x1fb78c6c: "fc_shard_con_light_ele_hands_clotht5", // 532122732
     0x1fbe3708: "recipe_voidgauntlet_harvestdamage", // 532559624
     0x1fc02447: "spiritshrine_30163_charted", // 532685895
@@ -2200,6 +2213,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x21a20311: "fc_mediumhands_summer600t5_dex", // 564265745
     0x21a3c531: "fc_heavychest_summernewt5", // 564380977
     0x21add1a1: "06_gunter_firstlight_heard", // 565039521
+    0x21af5d19: "17_zqb_r4", // 565140761
     0x21b6fc79: "06a_msq_09", // 565640313
     0x21b9090b: "onetime_outpostfactionmissionvalidation", // 565774603
     0x21c0194b: "9405_t3_elysianwilds", // 566237515
@@ -2276,6 +2290,8 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x22d0b0f6: "lore_unlock_topic_17_nighthaven_title_13_11", // 584102134
     0x22d1703b: "fc_2hstafffire_sulfuroussharpnelt5", // 584151099
     0x22d2d7d8: "recipe_foodcondext5", // 584243160
+    0x22d5d4d8: "17_zqb_ru4push", // 584439000
+    0x22da61a6: "17_zqb_ru2push_satisfy", // 584737190
     0x22dd7879: "fc_scarab_dex_heavy_ele_handst5", // 584939641
     0x22e38b08: "95_s04_04_magicdoorvfx_unlock", // 585337608
     0x22e80b83: "ancientruins_cliff_30420_charted", // 585632643
@@ -2379,6 +2395,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x244cec16: "12a_msq_25_crownregent_igc_watched", // 609020950
     0x245688d3: "fc_skillcharmrefinement_greataxe_maelstrom_high", // 609650899
     0x245f2290: "fc_opalt4fuse", // 610214544
+    0x245f261e: "swapvisual_17zq_interactcoffin04", // 610215454
     0x2472ce7a: "swapactive_wardenelizasamir_onoff", // 611503738
     0x2474eadc: "ef_rally_1_complete", // 611642076
     0x2477253f: "fc_pattern_opr_blunderbuss", // 611788095
@@ -2543,6 +2560,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x2736bbff: "fc_mediumchest_summert5_int", // 657898495
     0x27384b8f: "9401_r3_everfall", // 658000783
     0x273884ba: "recipe_foodjewelcraftert4", // 658015418
+    0x27389680: "swapvisual_17zq_destroystatue4", // 658019968
     0x27436ab0: "legion_warcamp_20316_discovered", // 658729648
     0x274f7a54: "fc_mediumhands_summernewt5", // 659520084
     0x275f3468: "lore_unlock_04_everfall_title_08_01", // 660550760
@@ -2550,6 +2568,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x276b3724: "ancientwall_elite_30430_charted", // 661337892
     0x27754c86: "fc_pvpreplica_rapiert4", // 661998726
     0x27754e30: "95_s04_teldoorpuzzle_stage1_unlock", // 661999152
+    0x2775c544: "17_zqu_spush_pushedonce", // 662029636
     0x277ee87b: "14_quest_30", // 662628475
     0x278433a6: "09a_s0_sm_unlock", // 662975398
     0x2788c597: "9401_01_ef_rally2_complete", // 663274903
@@ -2567,6 +2586,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x27a8cf32: "fc_shards_dex_gauntletvoidt5", // 665374514
     0x27ab0885: "incomplete_lastargument_03", // 665520261
     0x27b5ea5f: "fc_foodfocstrt2", // 666233439
+    0x27b71f8a: "17_zqb_ru3pushreqtmp", // 666312586
     0x27b89a32: "fc_procedural_earring_sockets", // 666409522
     0x27bc61ab: "16_side_07", // 666657195
     0x27c25017: "fc_recipe_pattern_lieutenants_helm", // 667045911
@@ -2602,6 +2622,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x283af83e: "crater_feyruins_50347_charted", // 674953278
     0x283f36d7: "99e_isabella_whisper_eg_05", // 675231447
     0x284250ca: "animalden_60210_discovered", // 675434698
+    0x2844cf4e: "lore_unlock_17_zqb_title_02_07", // 675598158
     0x284591c3: "lost_elite_city_50130_charted", // 675647939
     0x284655cd: "fc_loom_tannint5", // 675698125
     0x2848d8e3: "abandoned_farm_village_40298_discovered", // 675862755
@@ -2724,6 +2745,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x29e14096: "9401_befriendhorse_complete", // 702627990
     0x29e44b5d: "fc_runeglass_gem_malachite_stamina", // 702827357
     0x29e61e9d: "swapactive_95_marty_s01_01", // 702946973
+    0x29e6fc26: "lore_unlock_17_zqu_title_03_02", // 703003686
     0x29e994f4: "fc_procedural_coatingaeterniant5", // 703173876
     0x29ee83b1: "fc_shard_con_light_phy_hands_clotht5", // 703497137
     0x29f1fdc9: "fc_procedural_amuletaquamarinet3", // 703725001
@@ -2940,6 +2962,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x2ca65bc5: "fc_doubloonantique03", // 749099973
     0x2ca68317: "lostmemory_68", // 749110039
     0x2ca9e74b: "fc_scarab_dex_amuletsapphiret5", // 749332299
+    0x2cac9573: "17_zqu_spush_satisfy", // 749507955
     0x2caeb33c: "fc_house_housingitem_bed_single_t2", // 749646652
     0x2cafb483: "romanruins_sm_30428_charted", // 749712515
     0x2cb400bb: "spiritshrine_04_50153_charted", // 749994171
@@ -2978,10 +3001,12 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x2d2edd9c: "fc_pvpreplica_longswordt4", // 758046108
     0x2d326daa: "fc_fooddexcont3", // 758279594
     0x2d334573: "swapactive_99f_yash_p02a", // 758334835
+    0x2d389525: "lore_unlock_17_zqu_title_04_01", // 758682917
     0x2d3ba7bd: "map_unlock_4", // 758884285
     0x2d47a40f: "lore_unlock_alchemist_title_01_03", // 759669775
     0x2d48de68: "fc_scarab_miningpickt5", // 759750248
     0x2d4c8b61: "fc_scarab_dex_heavy_phy_feett5", // 759991137
+    0x2d4d2239: "17zq_statuepuzzle_started", // 760029753
     0x2d4d782b: "fc_house_housingitem_settler_dresser01_b", // 760051755
     0x2d50b074: "16_quest_38", // 760262772
     0x2d519ab5: "9401_t4_everfall", // 760322741
@@ -3021,6 +3046,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x2dd8a55a: "mp_wayfaring_mandolin_part1_page1", // 769172826
     0x2de2d311: "drowned_shipwreck_2_30125_charted", // 769839889
     0x2de3f18a: "weaponquest_executioner_00_v2", // 769913226
+    0x2de96a35: "swapvisual_17zq_interactcoffin08", // 770271797
     0x2debba94: "fc_procedural_potionfocust5", // 770423444
     0x2df0baa3: "fc_runeglass_gem_carnelian_void", // 770751139
     0x2df20402: "fc_recipe_pattern_soaked_roundshield", // 770835458
@@ -3069,6 +3095,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x2e7e3917: "fc_heavyhead_crafteddungeon4t4", // 780024087
     0x2e7e56c7: "abandoned_village_30205_charted", // 780031687
     0x2e7e6a10: "deprecated_2929", // 780036624
+    0x2e8edaab: "swapvisual_17zq_destroystatue8", // 781114027
     0x2e90ee52: "fc_lighthands_summert5_con", // 781250130
     0x2e954801: "10_quest_30", // 781535233
     0x2e95b053: "lore_unlock_07_shatteredmountain_title_02_03", // 781561939
@@ -3120,6 +3147,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x2f20fbcf: "fc_procedural_warhammert5_nh", // 790690767
     0x2f260e22: "ancient_ruins_40154_discovered", // 791023138
     0x2f28b1e4: "fc_cinnabart1", // 791196132
+    0x2f290b57: "lore_unlock_17_zqb_title_02_03", // 791219031
     0x2f2ad909: "mp_perfect_trusteasy", // 791337225
     0x2f2bacd4: "artifact_set1_1hkiteshield", // 791391444
     0x2f3bda2e: "fc_2hstafflife_shamaninitiatesstafft2", // 792451630
@@ -3235,6 +3263,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x30f1f307: "lore_unlock_tales_of_brimstone_sands_title_24_01", // 821162759
     0x30f51c62: "ancient_ruins_sm_30410_charted", // 821369954
     0x30f5c7e7: "fc_scarabs_foc_stafffiret5", // 821413863
+    0x30fe1fbc: "lore_unlock_17_zqb_title_08_06", // 821960636
     0x30feea64: "swapactive_01_reeseww_b", // 822012516
     0x31061a88: "factionarea_60411_charted", // 822483592
     0x310cd516: "sulfurpool_20315_charted", // 822924566
@@ -3577,6 +3606,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x35ffeb3d: "lore_unlock_anonymousmanuscripts_title_03_07", // 905964349
     0x360a1304: "fc_pattern_war_mediumhandst5", // 906629892
     0x360c5059: "10_quest_armor_14_hat", // 906776665
+    0x3610abc5: "17_zqb_ru4push_pushedonce", // 907062213
     0x361578ac: "fc_ethereal_loggingaxet5", // 907376812
     0x3616b025: "fc_skillcharmrefinement_lifestaff_beacon_low", // 907456549
     0x36189c2c: "lore_unlock_topic_17_nighthaven_title_06_05", // 907582508
@@ -3685,6 +3715,8 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x378e000f: "fc_lightfeet_summer600t5_str", // 932053007
     0x378e7940: "10_quest_20", // 932084032
     0x378e8ab3: "achievement_objective_artifact_set2_lighthands", // 932088499
+    0x3792a673: "17_zqu_ru4push_pushedonce", // 932357747
+    0x3793dba5: "lore_unlock_17_zqb_title_08_02", // 932436901
     0x3796d31d: "crater_prowlerhole_50319_discovered", // 932631325
     0x3797a829: "fc_2hgreataxe_eternalduskt5", // 932685865
     0x3798a9c6: "fc_artifact_set1_2hgreataxe", // 932751814
@@ -3763,6 +3795,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x38ab03a1: "fc_procedural_ringt3", // 950731681
     0x38adcd38: "06a_msq_19", // 950914360
     0x38b1f55b: "99e_msq_06_prisonportal_viz_on", // 951186779
+    0x38b46c58: "17_zqb_s4", // 951348312
     0x38b4a18a: "fc_1hthrowingaxecrafteddungeon3t4", // 951361930
     0x38b53787: "fc_ai_earring_mythril_t52", // 951400327
     0x38b69889: "myrkgardsouth_40409_charted", // 951490697
@@ -3813,6 +3846,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x39502031: "06_quest_16", // 961552433
     0x3953e5d5: "brightwood1_9041_charted", // 961799637
     0x3955f172: "10_quest_28", // 961933682
+    0x395a501f: "17_zqu_ru2pushreqtmp", // 962220063
     0x395a5d8f: "lore_unlock_malleusmortuis_title_01_08", // 962223503
     0x395c6037: "fc_scarab_str_mediumhead_leathert52", // 962355255
     0x395d4456: "fc_procedural_stafflifet5_nhnew", // 962413654
@@ -3863,6 +3897,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x3a0d9fe7: "fc_1hgauntleticecrafteddungeon1t3", // 973971431
     0x3a235b34: "lore_unlock_10_cutlasskeys_title_04_01", // 975395636
     0x3a2854fd: "swapactive_99b_yonas_p4_on", // 975721725
+    0x3a29d346: "swapvisual_17zq_interactcoffin10", // 975819590
     0x3a2c358c: "fc_shard_int_lightlegs_clotht52", // 975975820
     0x3a2f6cd3: "fc_procedural_earringmoonstonet5", // 976186579
     0x3a422e49: "lore_unlock_13_weaversfen_title_06_15", // 977415753
@@ -3973,6 +4008,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x3bcb81b7: "lore_unlock_topic_17_nighthaven_title_13_01", // 1003192759
     0x3bcd141d: "fc_scarab_str_amuletamethystt5", // 1003295773
     0x3bdc23cf: "12_survivors_msq_graceoutrothanks_igc_watched", // 1004282831
+    0x3be4f1d2: "17_zqu_spush", // 1004859858
     0x3be76579: "ebonscalereach3_9183_charted", // 1005020537
     0x3beacde6: "fc_2hblunderbuss_dangerzonet4", // 1005243878
     0x3bf4b1ae: "lore_unlock_08_ebonscalereach_title_01_02", // 1005892014
@@ -3994,6 +4030,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x3c201fbd: "lore_unlock_07_shatteredmountain_title_01_03", // 1008738237
     0x3c210f4f: "fc_shard_str_earringmoonstonet5", // 1008799567
     0x3c236251: "fc_artifact_set1_mediumlegs_gs725", // 1008951889
+    0x3c25eaaa: "da_17zq_lynetteracedonce", // 1009117866
     0x3c27fefb: "fc_shott4", // 1009254139
     0x3c2e1fb3: "12a_side_10", // 1009655731
     0x3c2f7808: "fc_procedural_amuletpearlt2", // 1009743880
@@ -4235,6 +4272,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x3f7e2453: "fc_trinket_chaint2", // 1065231443
     0x3f8b7f4c: "mp_howtoday_drums_part1_page1", // 1066106700
     0x3f8d3003: "swapactive_9926_abigailrosea_off", // 1066217475
+    0x3f8d3acb: "lore_unlock_17_zqu_title_07_01", // 1066220235
     0x3f90b301: "fc_shard_con_mediumfeet_leathert52", // 1066447617
     0x3f914b8f: "ancient_temple_lg_40105_discovered", // 1066486671
     0x3f96193a: "weaponquest_frozenlament_07", // 1066801466
@@ -4299,6 +4337,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x408949d6: "10_quest_21", // 1082739158
     0x408dea8e: "fc_mediumhead_chitint5", // 1083042446
     0x408f79e5: "lore_unlock_tales_of_brimstone_sands_title_11_01", // 1083144677
+    0x4094eb33: "lore_unlock_17_zqb_title_08_03", // 1083501363
     0x409be398: "fc_heavylegs_crafteddungeon10t5", // 1083958168
     0x40a54d27: "lore_unlock_00_aeternum_title_24_04", // 1084575015
     0x40a8e1ac: "achievement_objective_artifact_set1_lighthead", // 1084809644
@@ -4855,6 +4894,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x48d6d600: "mp_sword_guitar_part1_page1", // 1222039040
     0x48dc18b2: "fc_scarab_dex_light_bal_head_clotht5", // 1222383794
     0x48de2e11: "swapactive_09a_murrow_wc_on", // 1222520337
+    0x48de98d7: "17_zqb_s1", // 1222547671
     0x48e1187e: "fc_house_housingitem_bed_dynasty_bed02_d", // 1222711422
     0x48e2d40c: "lore_unlock_04_everfall_title_02_01", // 1222824972
     0x48ef88cb: "fc_shard_int_heavy_bal_headt5", // 1223657675
@@ -4906,6 +4946,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x4996466e: "99_msq_38", // 1234585198
     0x4998e4b1: "fc_foodfoct2", // 1234756785
     0x49a0607c: "16_side_16", // 1235247228
+    0x49a67f25: "17zq_coffinpuzzle_solved", // 1235648293
     0x49a8316a: "tutorial_equippingupgrades", // 1235759466
     0x49aaf712: "mp_perfect_pyreeasy", // 1235941138
     0x49b148a9: "fc_house_housingitem_lighting_legion_lightwall01_d", // 1236355241
@@ -5079,6 +5120,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x4c5b92d3: "fc_shard_con_mediumlegs_leathert52", // 1281069779
     0x4c610af2: "lostmemory_71", // 1281428210
     0x4c67c217: "fc_2hbowcrafteddungeon8t5", // 1281868311
+    0x4c6efa74: "17zq_statuepuzzle_failed", // 1282341492
     0x4c710535: "fc_2hwarhammer_ribshattert5", // 1282475317
     0x4c72eeaf: "fc_skillcharmrefinement_voidgauntlet_voidblade_lifesteal_high", // 1282600623
     0x4c78b71a: "fc_mediumhands_winter700t5", // 1282979610
@@ -5134,6 +5176,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x4d275ff8: "06a_w_01", // 1294426104
     0x4d285c45: "fc_procedural_earringmoonstonet4", // 1294490693
     0x4d2bcc0e: "swapactive_99g_mei_p01", // 1294715918
+    0x4d2ee3d0: "swapvisual_17zq_interactcoffin11", // 1294918608
     0x4d32c1e7: "17_msq_upyrdracula_success", // 1295172071
     0x4d32cb1a: "fc_2hbow_longsightt5", // 1295174426
     0x4d34251e: "crater_blightedvillage_50358_discovered", // 1295263006
@@ -5209,6 +5252,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x4e3f1118: "fc_mediumlegs_winter600t5_foc", // 1312755992
     0x4e3f9abb: "fc_mediumlegs_so_boss_mutt5", // 1312791227
     0x4e42e9b4: "learn_schematichercyne_mediumhead", // 1313008052
+    0x4e45fd2c: "lore_unlock_17_zqb_title_06_01", // 1313209644
     0x4e49462b: "fc_procedural_gauntletice_sockets", // 1313424939
     0x4e49f3e7: "dungeon_shattermtn_40428_discovered", // 1313469415
     0x4e4a646a: "drowned_shipwreck_1_30215_charted", // 1313498218
@@ -5309,6 +5353,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x4fac3337: "fc_procedural_ringt2", // 1336685367
     0x4fac8eca: "fish_hotspot_60230_charted", // 1336708810
     0x4fb0b407: "fc_ethereal_clothchestt4", // 1336980487
+    0x4fb35cce: "17_zqb_s5", // 1337154766
     0x4fb3c0da: "swapactive_season2_malek_1", // 1337180378
     0x4fb90aaa: "swapactive_1624_imhotep_v1p1_on", // 1337526954
     0x4fba1d88: "learn_schematichercyne_amulet", // 1337597320
@@ -5341,6 +5386,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5038e528: "fc_warhammer_wintert5_str", // 1345905960
     0x50394126: "fc_shard_foc_shieldkitet5", // 1345929510
     0x503d6551: "fc_2htowershieldcrafteddungeon6t5", // 1346200913
+    0x503fa616: "swapvisual_17zq_destroystatue5", // 1346348566
     0x503fb42c: "recipe_foodjewelcraftert5", // 1346352172
     0x504d1aba: "fc_recipe_pattern_ta-setis_hat", // 1347230394
     0x5056514c: "drowned_shipwreck_1_40119_discovered", // 1347834188
@@ -5546,6 +5592,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x534d456a: "mp_perfect_soundsmedium", // 1397572970
     0x535152e2: "fc_recipe_pattern_fembardm_chest_t3", // 1397838562
     0x5356cb72: "fc_mediumfeet_spring600t5_dex", // 1398197106
+    0x53581688: "swapvisual_17zq_interactcoffin05", // 1398281864
     0x535d5fa5: "fc_shard_int_heavyfeet_platet52", // 1398628261
     0x535d6e2d: "hauntedcrypt_40338_discovered", // 1398631981
     0x535f2ea9: "bw_push", // 1398746793
@@ -5606,6 +5653,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x543305ef: "fc_skillcharmrefinement_blunderbuss_mortarcharge_low", // 1412629999
     0x5434f778: "s4_mordredresolvecinematic_unlock", // 1412757368
     0x54355d69: "lore_unlock_12_monarchsbluffs_title_01_07", // 1412783465
+    0x5435d291: "swapvisual_17zq_interactcoffin01", // 1412813457
     0x543f9ea3: "fc_procedural_amuletonyxt3", // 1413455523
     0x5444b3ea: "fc_artisan_rapiert5", // 1413788650
     0x544b65d7: "99g_msq_sm_attackmentally_altar_c_whisper", // 1414227415
@@ -5796,6 +5844,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x57466c74: "fc_scarabs_con_gauntletvoidt5", // 1464233076
     0x574c21e6: "06_quest_07", // 1464607206
     0x574ef3e0: "swapactive_01_graceww_b", // 1464792032
+    0x5752620f: "swapvisual_17zq_destroystatue1", // 1465016847
     0x575d2ef0: "bear_den_30106_charted", // 1465724656
     0x57604b08: "fc_defensivecharmrefinement_durcc_low", // 1465928456
     0x57607c17: "ancient_beach_30058_charted", // 1465941015
@@ -5843,6 +5892,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5822802c: "fc_mediumfeet_spring600t5_con", // 1478656044
     0x58241106: "lore_unlock_09_firstlight_title_15_01", // 1478758662
     0x582426cb: "fc_mediumhands_springt5_foc", // 1478764235
+    0x582e3bc1: "lore_unlock_17_zqb_title_02_02", // 1479424961
     0x5831c36f: "fc_shard_str_bowt5", // 1479656303
     0x583270c9: "starterbeach_9080_charted", // 1479700681
     0x58390ff6: "fc_hatchet_winter600t5_foc", // 1480134646
@@ -5851,6 +5901,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x584173bc: "fc_shard_str_lightchest_clotht52", // 1480684476
     0x5852047e: "fc_1hgauntletice_adeptcryomancersgauntlett2", // 1481770110
     0x5853c765: "fc_1hlongsword_enduringwill", // 1481885541
+    0x58542770: "17_zqu_ru3push", // 1481910128
     0x58550aae: "fc_ethereal_leatherheadt4", // 1481968302
     0x585570d6: "swapactive_01_aelstromww_03", // 1481994454
     0x58618089: "fc_ethereal_bowt4", // 1482784905
@@ -5944,6 +5995,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x597ef287: "fc_perfectsalvage_light_ele_legs_clotht5", // 1501491847
     0x597ff1cf: "fc_house_housingitem_legion_decor_wallwaves03", // 1501557199
     0x598859f8: "fc_ai_amulet_mythril_t52", // 1502108152
+    0x5989ea3d: "swapvisual_17zq_destroystatue9", // 1502210621
     0x59911fb9: "fc_scarab_miningpickt52", // 1502683065
     0x59927897: "10_quest_31", // 1502771351
     0x599280c5: "lore_unlock_07_shatteredmountain_title_02_02", // 1502773445
@@ -6011,6 +6063,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5aa85343: "fc_scarab_con_longswordt5", // 1520980803
     0x5aabca50: "mp_perfect_thekidmedium", // 1521207888
     0x5aacc42e: "ancient_ruins_40223_discovered", // 1521271854
+    0x5ab57ea3: "17_zqb_r3b", // 1521843875
     0x5ac37bc5: "swapactive_95_s04_lore_jehan_01", // 1522760645
     0x5aca8701: "99_msq_27f", // 1523222273
     0x5acb4d2f: "fc_apexdoubloonshop_spear_named", // 1523273007
@@ -6022,6 +6075,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5ae874f9: "fc_perfectsalvage_ringamethystt5", // 1525183737
     0x5aec8a02: "fc_procedural_potionfocust4", // 1525451266
     0x5aeca685: "mp_perfect_aeternummedium", // 1525458565
+    0x5aee5aa3: "swapvisual_17zq_interactcoffin09", // 1525570211
     0x5afbf089: "fc_procedural_stafffiret52", // 1526460553
     0x5afd228f: "learn_schematichercyne_gauntletvoid", // 1526538895
     0x5afdddef: "fc_heavyhead_crafteddungeon6t5", // 1526586863
@@ -6150,6 +6204,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5ce99656: "12a_side_09", // 1558812246
     0x5ce9d9a7: "achievement_objective_artifact_set2_1hgauntletvoid", // 1558829479
     0x5cea7276: "fc_heavyhead_spring_gs715", // 1558868598
+    0x5cf052c2: "lore_unlock_17_zqb_title_05_01", // 1559253698
     0x5cf0f35c: "greatcleave5_9055_charted", // 1559294812
     0x5cfa7805: "lore_unlock_09_firstlight_title_12_02", // 1559918597
     0x5cfdefb4: "watched_ely_introcinematic", // 1560145844
@@ -6296,6 +6351,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5ed2ca77: "fc_procedural_rapiert5", // 1590872695
     0x5ed34336: "fc_runefirestormt4b", // 1590903606
     0x5edfa28a: "dryadgate_50419_discovered", // 1591714442
+    0x5ee1ccb0: "lore_unlock_17_zqu_title_03_03", // 1591856304
     0x5ee83662: "abandoned_village_40256_discovered", // 1592276578
     0x5ee94332: "msq_tutorial_autorun", // 1592345394
     0x5eeea462: "fc_procedural_coatingaeterniant4", // 1592697954
@@ -6320,6 +6376,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5f3667df: "07_quest_09", // 1597401055
     0x5f380641: "99e_isabella_whisper_eg_04", // 1597507137
     0x5f3acdd1: "boss_tower_10306_charted", // 1597689297
+    0x5f43ffd8: "lore_unlock_17_zqb_title_02_06", // 1598291928
     0x5f4648b7: "fc_scarab_con_earring_mythril_t52", // 1598441655
     0x5f4e8fc9: "withered_farm_40104_discovered", // 1598984137
     0x5f583832: "06a_msq_13_returnmiradorjewel_igc_unlock", // 1599617074
@@ -6349,6 +6406,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x5fa04484: "fc_lightchest_nightveil2025_gs750", // 1604338820
     0x5fa4a987: "mp_chases_drums_part1_page3", // 1604626823
     0x5fa696eb: "swapactive_95_dog_s01_03", // 1604753131
+    0x5fa967fe: "17_zqb_ru5push_satisfy", // 1604937726
     0x5faf0bdb: "fc_crx_recipe_pattern_sprigganbane_medium_head", // 1605307355
     0x5fb806df: "lore_unlock_topic_17_iq_title_01_02", // 1605895903
     0x5fbbac25: "firstlight5_9084_charted", // 1606134821
@@ -6557,6 +6615,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x62e9031f: "ancient_lighthouse_40008_charted", // 1659437855
     0x62ead47a: "17_iq_04", // 1659556986
     0x62f0357c: "fc_scarab_str_shieldroundt52", // 1659909500
+    0x62f82c7c: "swapactive_17zq_coffin06", // 1660431484
     0x62f8cd96: "fc_prospect_preciousore_t3", // 1660472726
     0x63068ccf: "artifact_set1_heavychest", // 1661373647
     0x630e4f12: "99a_msq_02_rumors_igc_watched", // 1661882130
@@ -6620,6 +6679,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x63fb4811: "fc_procedural_ringambert2", // 1677412369
     0x63fe7c5d: "fc_offensivecharmrefinement_perkcharm_dmgbasic_low", // 1677622365
     0x63ffd2b8: "hauntedcrypt_40338_charted", // 1677710008
+    0x6403cf97: "17_zqu_ru2push_pushedonce", // 1677971351
     0x640f8bc4: "fc_lightfeet_springt5_foc", // 1678740420
     0x64110e00: "95_s04_q3_door_1", // 1678839296
     0x64119f32: "fc_offensivecharmrefinement_perkcharm_critchance_low", // 1678876466
@@ -6701,6 +6761,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x652504b4: "fc_house_housingitem_legion_shelf01_d", // 1696924852
     0x652a5a1c: "fc_defensivecharmrefinement_healing_high", // 1697274396
     0x652f561a: "spiritshrine_07_30050_charted", // 1697601050
+    0x65340ec0: "17_zqu_ru2push", // 1697910464
     0x65342479: "fc_house_housingitem_cairn_d", // 1697916025
     0x65396022: "fc_2hbow_snowcoatedshortbow", // 1698258978
     0x653bc516: "fc_2hgreatsword_duskteart5", // 1698415894
@@ -6724,6 +6785,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x657dd88d: "fc_mediumlegs_crafteddungeon1t3", // 1702746253
     0x657e6fe6: "fc_lighthands_crafteddungeon6t5", // 1702784998
     0x657f9227: "10_quest_19", // 1702859303
+    0x6581c221: "17_zqb_ru2push_pushedonce", // 1703002657
     0x65856afc: "fc_shard_dex_mediumlegs_leathert52", // 1703242492
     0x6585d9a5: "fc_recipe_pattern_lostraider_heavy_chest", // 1703270821
     0x65871063: "17_iq_00", // 1703350371
@@ -6732,6 +6794,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x6591284f: "fc_procedural_heavylegs_oakkingt5", // 1704011855
     0x6592ae56: "fc_perfectsalvage_heavy_ele_legst5", // 1704111702
     0x6595d35e: "fc_mediumchest_crafteddungeon12t5", // 1704317790
+    0x6595e865: "swapactive_17zq_coffin02", // 1704323173
     0x659a01cd: "fc_heavyhands_guardiansgauntletst5", // 1704591821
     0x659b0d26: "camp_40174_discovered", // 1704660262
     0x659f54d9: "fc_artifact_set1_lighthands_gs725", // 1704940761
@@ -6902,6 +6965,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x67dc3214: "wolf_den_30111_discovered", // 1742483988
     0x67dfbb2f: "swapactive_06_medea_a", // 1742715695
     0x67e6698f: "fc_amulett5_prosperouspromise", // 1743153551
+    0x67ee2a9d: "lore_unlock_17_zqu_title_08_01", // 1743661725
     0x67f31e6a: "beastlands_40064_discovered", // 1743986282
     0x67f66bc0: "brimstonesands11_9189_charted", // 1744202688
     0x67f78268: "lore_unlock_02_brightwood_title_08_01", // 1744274024
@@ -6924,6 +6988,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x685af0b3: "95_s01_02", // 1750790323
     0x6861e260: "16_quest_19", // 1751245408
     0x6866bc3f: "fc_amulett5_emptyhearth", // 1751563327
+    0x686a82c8: "17_zqu_ru5push_satisfy", // 1751810760
     0x686bb00f: "fc_clothingchest_smeltert5", // 1751887887
     0x6870beab: "swapactive_1225_0601_lorea_on", // 1752219307
     0x687b69cd: "16_quest_labor_03", // 1752918477
@@ -7108,6 +7173,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x6b12825b: "fc_lightlegs_summernew675t5", // 1796375131
     0x6b1aa86b: "lore_unlock_springtidebloom_title_01_04", // 1796909163
     0x6b1cb4a1: "fc_procedural_lightchest_weddingt5", // 1797043361
+    0x6b1e96dd: "17_zqu_s3", // 1797166813
     0x6b20ec90: "fc_ringt5_redhotslag", // 1797319824
     0x6b23dbeb: "mp_blacksmitharm_guitar_part1_page2", // 1797512171
     0x6b24acb8: "fc_house_housingitem_elysianwilds_statue_anubianbrute", // 1797565624
@@ -7555,6 +7621,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x71eb8c75: "fc_house_housingitem_dynasty_decor_wall_fans01", // 1911262325
     0x71f8429a: "lore_unlock_anonymousmanuscripts_title_01_05", // 1912095386
     0x720152dd: "fish_hotspot_40268_charted", // 1912689373
+    0x7205a79c: "17_zqu_r3", // 1912973212
     0x72072580: "swapactive_01_gracemb_b", // 1913070976
     0x7208f896: "fc_pattern_war_lightheadt5", // 1913190550
     0x721425fb: "fc_doublooncraterefinedresourcest1", // 1913923067
@@ -7634,6 +7701,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x7306269a: "fc_shard_str_longswordt52", // 1929782938
     0x7308e02f: "ancient_lookout_40111_charted", // 1929961519
     0x730d01c7: "fc_gauntletice_wintert5_dex", // 1930232263
+    0x730fd834: "swapactive_17zq_statue6", // 1930418228
     0x73103a02: "95_s01_aidynbrooch_visual", // 1930443266
     0x7313cf52: "12_quest_housing_5", // 1930678098
     0x73172ba4: "fc_house_housingitem_buff_damage_vs_varangian_t3", // 1930898340
@@ -7737,6 +7805,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x745eeacd: "fc_recipe_pattern_lostraider_medium_head", // 1952377549
     0x745fe351: "achievement_objective_artifact_set1_mediumfeet", // 1952441169
     0x746117db: "swapactive_13a_monsterhunter_4", // 1952520155
+    0x74621c2d: "swapactive_17zq_statue2", // 1952586797
     0x746a49cf: "fc_prismaticscarab_foc_2hgreataxet52", // 1953122767
     0x7470f3e1: "greywolf_den_30132_charted", // 1953559521
     0x7473b122: "swapactive_season2_sharif_8", // 1953739042
@@ -8068,6 +8137,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x799127d9: "lore_unlock_09_firstlight_title_14_02", // 2039556057
     0x7991a9cd: "rewardclaim_highwayman_prime", // 2039589325
     0x79923166: "catacombs_powerupchestkey_tracking_tutorial", // 2039624038
+    0x799b0d1e: "lore_unlock_17_zqb_title_03_01", // 2040204574
     0x79a3e6f3: "ancient_ruins_seacliff_60312_discovered", // 2040784627
     0x79ab763d: "swapactive_lucacovenantnpc_on", // 2041280061
     0x79b0fd48: "fc_skillcharmrefinement_icegauntlet_pylonburst_high", // 2041642312
@@ -8258,6 +8328,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x7c84193e: "s_grace_cutscene", // 2089031998
     0x7c882e58: "fc_skillcharmrefinement_rapier_evade_low", // 2089299544
     0x7c88a427: "fc_prismaticscarab_int_heavyfeet_platet52", // 2089329703
+    0x7c8ed924: "swapactive_17zq_coffin12", // 2089736484
     0x7c910915: "swapactive_02a_ranger_2", // 2089879829
     0x7c922930: "fc_onyxt4fuse", // 2089953584
     0x7c93774b: "fc_spear_winter600t5_int", // 2090039115
@@ -8647,6 +8718,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x82323bb2: "fc_perfectsalvage_earringaquamarinet5", // 2184330162
     0x82361e58: "fc_runeglass_case_empty_ranged", // 2184584792
     0x8238bae2: "s_covenantquest2", // 2184755938
+    0x823fbe7b: "17_zqb_ru4push_satisfy", // 2185215611
     0x823fd811: "fc_mediumchest_winter600t5_str", // 2185222161
     0x8248ca43: "unlock_animation_coffincshake", // 2185808451
     0x82494a41: "fc_mediumchest_crafteddungeon8t5", // 2185841217
@@ -8665,6 +8737,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x827324b9: "fc_procedural_clothchestt5", // 2188584121
     0x827588f6: "fc_lightlegs_nightveil2024_gs700", // 2188740854
     0x82790d5e: "lore_unlock_springtidebloom_title_01_02", // 2188971358
+    0x827d33e8: "17_zqu_s5", // 2189243368
     0x827f6baf: "fc_1hflailcrafteddungeon4t4", // 2189388719
     0x827f7acc: "fc_procedural_2hgreataxet5_nh", // 2189392588
     0x828bc956: "swapcannon_onoff", // 2190199126
@@ -8767,10 +8840,12 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x83dc4e9e: "lore_unlock_winterconvergence_title_01_05", // 2212253342
     0x83e115ca: "fc_2hbow_bowoftheenchantresst5", // 2212566474
     0x83e19144: "fc_scarab_str_ringmoonstonet5", // 2212598084
+    0x83e284f8: "17zq_coffinpuzzle_failed", // 2212660472
     0x83e37f72: "fc_skillcharmrefinement_hatchet_berserk_high", // 2212724594
     0x83e699ad: "fc_scarab_dex_medium_ele_feett5", // 2212927917
     0x83eda41c: "spiritshrine_03_53004_charted", // 2213389340
     0x83ee0e01: "lore_unlock_13_weaversfen_title_11_05", // 2213416449
+    0x83ef34ad: "lore_unlock_17_zqu_title_01_02", // 2213491885
     0x83f51d64: "swapactive_1602_statuerubble_on", // 2213879140
     0x83f542fe: "1403a_0301_gkw_done", // 2213888766
     0x83f76615: "achievement_objective_artifact_set1_2hblunderbuss", // 2214028821
@@ -8844,6 +8919,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x85051ba5: "lore_unlock_00_aeternum_title_19_01", // 2231704485
     0x850a65e6: "lore_unlock_topic_17_nighthaven_title_04_15", // 2232051174
     0x850cccbf: "fc_2hgreatsword_livelinesst5", // 2232208575
+    0x8510f7f1: "17_zqu_s1", // 2232481777
     0x8514c947: "lore_unlock_springtidebloom_title_01_06", // 2232731975
     0x8518a235: "ss2_quest_01a_started", // 2232984117
     0x851a03fb: "fc_pvpreplica_shieldroundt5", // 2233074683
@@ -8865,6 +8941,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x853de093: "fc_procedural_coatingcorruptedt5", // 2235424915
     0x853e80e4: "schematic_house_housingitem_table_dynasty_table01_c", // 2235465956
     0x853e818d: "fc_skillcharmrefinement_rapier_tondo_high", // 2235466125
+    0x8540017b: "swapactive_17zq_coffin08", // 2235564411
     0x85404777: "99f_sun_greet_deliverpoem_00", // 2235582327
     0x8544352a: "swapactive_95_s04_daichi_p01a", // 2235839786
     0x85501afa: "fc_procedural_lightchest_dresst2", // 2236619514
@@ -8917,6 +8994,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x8621d536: "fc_mediumhead_soggyhat", // 2250364214
     0x86224246: "spiritshrine_30263_charted", // 2250392134
     0x8623c406: "fc_perfectsalvage_medium_phy_chestt5", // 2250490886
+    0x862a01a9: "17zq_statuepuzzle_solved", // 2250899881
     0x86311f90: "14_quest_42", // 2251366288
     0x86326f1d: "12_quest_17", // 2251452189
     0x86415552: "lore_unlock_10_cutlasskeys_title_02_02", // 2252428626
@@ -8994,6 +9072,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x8728f55b: "lore_unlock_02_brightwood_title_06_01", // 2267608411
     0x872a0943: "fc_shard_str_speart5", // 2267679043
     0x87307d2a: "fc_1hflailcrafteddungeon3t4", // 2268101930
+    0x87315dae: "lore_unlock_17_zqu_title_06_01", // 2268159406
     0x873383b2: "fc_crx_recipe_pattern_mossborne_heavy_chest", // 2268300210
     0x87350152: "fc_scarab_con_heavyhead_platet52", // 2268397906
     0x873a1553: "fc_procedural_gauntleticet52", // 2268730707
@@ -9187,6 +9266,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x8a136e53: "s_hadthedyetalk", // 2316529235
     0x8a1418ae: "spectrum_purchase_achievement", // 2316572846
     0x8a1bbd9d: "fc_house_housingitem_chair_settler_chair01_b", // 2317073821
+    0x8a1bd326: "swapactive_17_zqb_lyceon_13", // 2317079334
     0x8a1f0f26: "achievement_objective_artifact_set2_2hstafflife", // 2317291302
     0x8a1f6519: "fc_artifact_set3_2hgreatsword", // 2317313305
     0x8a1f6f2c: "95_s04_q3_door_3", // 2317315884
@@ -9360,6 +9440,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x8ce0300d: "fc_shard_con_earringambert5", // 2363502605
     0x8ce4b556: "17_iq_06", // 2363798870
     0x8cf632ee: "monarchsbluff1_9001_charted", // 2364945134
+    0x8cf64d50: "swapactive_17zq_coffin04", // 2364951888
     0x8d010410: "vikingshipwreck_40039_charted", // 2365654032
     0x8d03f693: "fc_procedural_amuletambert2", // 2365847187
     0x8d0e57e7: "learn_schematichercyne_blunderbuss", // 2366527463
@@ -9598,6 +9679,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x90e4f956: "fc_pvpreplica_leatherfeett4", // 2430925142
     0x90e909cf: "99f_qi_greet_meetwiseman_00", // 2431191503
     0x90ed5538: "fc_schematichercyne_lightfeet", // 2431472952
+    0x90f508c8: "17_zqb_ru3push", // 2431977672
     0x90f6fee2: "swapactive_09a_riches_on", // 2432106210
     0x91045e2d: "fc_scarab_str_ringaquamarinet5", // 2432982573
     0x91049da0: "95_s04_03_round1_movepawn_h5", // 2432998816
@@ -9698,6 +9780,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x927182a0: "lore_unlock_deathandrebirthlore1a", // 2456912544
     0x9271e426: "lore_unlock_topic_17_nighthaven_title_16_06", // 2456937510
     0x92740448: "lore_unlock_00_aeternum_title_05_18", // 2457076808
+    0x9280b808: "swapactive_17zq_coffin10", // 2457909256
     0x9281e05b: "deprecated_2912", // 2457985115
     0x92837e02: "lore_unlock_12_monarchsbluffs_title_12_01", // 2458091010
     0x928a0c6c: "achievement_objective_artifact_set2_2hblunderbuss", // 2458520684
@@ -9860,6 +9943,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x94aecd6b: "fc_stafffire_wintert5_foc", // 2494483819
     0x94b17343: "fc_runeglass_gem_diamond_mana", // 2494657347
     0x94b1ad46: "fc_scarab_int_heavy_ele_legst5", // 2494672198
+    0x94b7f533: "swapactive_17zq_statue8", // 2495083827
     0x94b8c794: "17dw_underworld_gate_07", // 2495137684
     0x94c01bc5: "fc_heavychest_summernew675t5", // 2495617989
     0x94d229ca: "fc_gauntletice_winter700t5", // 2496801226
@@ -9902,6 +9986,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x957d3aa6: "fc_spear_winter600t5_con", // 2508012198
     0x957fe694: "fc_clothingchest_stonecuttert5", // 2508187284
     0x9582a18f: "fc_2hstafffire_emberstonepromiset5", // 2508366223
+    0x9584f240: "lore_unlock_17_zqu_title_05_01", // 2508517952
     0x9587a96f: "azure_fissure_60331_discovered", // 2508695919
     0x959099a0: "fc_shard_foc_lighthead_clotht52", // 2509281696
     0x9597d8a3: "fc_lighthands_ds_bossxpac_mutt5", // 2509756579
@@ -9926,6 +10011,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x95d0ebff: "fc_2hgreatsword_wintert5_str", // 2513497087
     0x95d3ea45: "fc_crx_recipe_pattern_lostraider_heavy_gloves", // 2513693253
     0x95d7dfda: "spiritshrine_06_40180_charted", // 2513952730
+    0x95e6889f: "17_zqb_r5a", // 2514913439
     0x95ec2442: "deprecated_2916", // 2515280962
     0x95ee3e47: "fc_mediumfeet_crafteddungeon9t5", // 2515418695
     0x95fef2a2: "swapactive_95_s04_skye_p05", // 2516513442
@@ -10105,6 +10191,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x98711621: "fc_heavyfeet_spring_gs700", // 2557548065
     0x98737f04: "crater_spriggan_50409_discovered", // 2557705988
     0x9873e2ac: "recipe_foodweaponsmitht4", // 2557731500
+    0x98783a54: "17_zqb_ru5push_pushedonce", // 2558016084
     0x987addab: "99g_isabella_whisper_sm_03", // 2558188971
     0x987be937: "95a_rima06", // 2558257463
     0x987c2f6f: "fc_shieldround_winter700t5", // 2558275439
@@ -10176,6 +10263,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x99889057: "13_quest_01", // 2575863895
     0x999641b9: "lore_unlock_10_cutlasskeys_title_08_07", // 2576761273
     0x9996ec61: "fc_house_housingitem_pirate_bookcase01_c", // 2576804961
+    0x999d5392: "17_zqb_spush", // 2577224594
     0x99a2412f: "artifact_set2_1hgauntletvoid", // 2577547567
     0x99a34754: "13_summer_06", // 2577614676
     0x99a96769: "schematic_house_housingitem_rug_pirate_decor_rug02", // 2578016105
@@ -10207,6 +10295,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x99ee9c09: "fc_schematichercyne_earring", // 2582551561
     0x99f14c90: "small_outpost_60340_charted", // 2582727824
     0x99f7fc45: "fc_shard_con_rapiert5", // 2583166021
+    0x99fa37e2: "17_zqu_ru5push_pushedonce", // 2583312354
     0x99fc2132: "swapactive_99b_brightwood_lore_08_09_on", // 2583437618
     0x9a0005e6: "swapactive_06_leovixsilva_d", // 2583692774
     0x9a0d28e8: "fc_ethereal_warhammert5", // 2584553704
@@ -10298,6 +10387,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x9b5c8edc: "fc_hercyneshard_bow", // 2606534364
     0x9b65943d: "fc_clothingchest_skinnert52", // 2607125565
     0x9b65c5cf: "fc_hatchet_nightveil2024", // 2607138255
+    0x9b6602a9: "17_zqu_r5", // 2607153833
     0x9b684fcc: "fc_lightlegs_springt5_foc", // 2607304652
     0x9b721068: "fc_shard_int_amuletjaspert5", // 2607943784
     0x9b75cdf2: "99_msq_12", // 2608188914
@@ -10408,6 +10498,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0x9ced2b57: "lore_unlock_06_windsward_title_08_01", // 2632788823
     0x9cf16132: "inquisitiont5", // 2633064754
     0x9cf536a1: "ice_plant_40074_discovered", // 2633316001
+    0x9d01b918: "swapactive_17zq_statue4", // 2634135832
     0x9d02b2ee: "swapactive_13a_monsterhunter_2", // 2634199790
     0x9d0d26cd: "flooded_ruins_50125_charted", // 2634884813
     0x9d18b47f: "fc_2hstafflife_azothcrystal", // 2635641983
@@ -11069,6 +11160,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xa6cea48e: "fc_recipe_pattern_soaked_2haxe", // 2798560398
     0xa6cf9602: "fc_procedural_ringt4", // 2798622210
     0xa6d038a9: "catacomb_20218_charted", // 2798663849
+    0xa6d0f9fb: "17_zqb_s3", // 2798713339
     0xa6d25ded: "crater_feralruins_50376_discovered", // 2798804461
     0xa6d31132: "fc_ethereal_clothchestt2", // 2798850354
     0xa6d5209a: "firstlight4_9083_charted", // 2798985370
@@ -11276,6 +11368,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xa9ef3da0: "06_quest_19", // 2851028384
     0xa9f34182: "fc_mediumlegs_spring_gs700", // 2851291522
     0xa9f6be8e: "fc_heavyfeet_crafteddungeon11t5", // 2851520142
+    0xa9f74e06: "lore_unlock_17_zqb_title_08_05", // 2851556870
     0xa9f7bbde: "swapactive_01_reeseww_a", // 2851584990
     0xa9fa43fd: "msq_tutorial_basicmovement", // 2851750909
     0xa9fa49d3: "95_s04_teldoorpuzzle_stage2_unlock", // 2851752403
@@ -11489,6 +11582,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xad8140ae: "fc_earringt4_heartstendriltrinket", // 2910929070
     0xad91e5b9: "spiritshrine_20422_charted", // 2912019897
     0xad949b3f: "lore_unlock_topic_17_nighthaven_title_03_22", // 2912197439
+    0xad952178: "17_zqb_ru2push", // 2912231800
     0xad9c54b7: "fc_scarab_int_amuletjaspert5", // 2912703671
     0xad9c6f3b: "fc_ethereal_skinningknifet3", // 2912710459
     0xada860f0: "lost_ruins_30150_discovered", // 2913493232
@@ -11553,6 +11647,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xae91a16a: "drowned_shipwreck_4_30218_discovered", // 2928779626
     0xae925788: "eternalduskt5", // 2928826248
     0xae92fadf: "11_stonefirth_swap", // 2928868063
+    0xae9a8a1f: "lore_unlock_17_zqb_title_08_01", // 2929363487
     0xaea0c9f7: "9402_t3_weavers", // 2929773047
     0xaea1af5e: "fc_scarab_dex_lighthead_clotht52", // 2929831774
     0xaea95d30: "fc_procedural_clothfeet_sockets", // 2930335024
@@ -11720,6 +11815,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xb0e842fe: "spiritshrine_02_40429_discovered", // 2968011518
     0xb0e90599: "fc_amulett5_azothbattery", // 2968061337
     0xb0eb1ad5: "c10a_listentooxen", // 2968197845
+    0xb0efad9c: "lore_unlock_17_zqu_title_03_01", // 2968497564
     0xb0f125f0: "lore_unlock_07_shatteredmountain_title_02_04", // 2968593904
     0xb0f40ce1: "06_quest_09", // 2968784097
     0xb10225bc: "fc_ethereal_bowt2", // 2969707964
@@ -11739,6 +11835,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xb136af9b: "fc_ethereal_leatherheadt2", // 2973151131
     0xb13e219b: "crater_ferociousforest_50331_discovered", // 2973639067
     0xb141d934: "fc_ringt5_holypledgersband", // 2973882676
+    0xb14d9ef4: "lore_unlock_17_zqb_title_02_04", // 2974654196
     0xb153694e: "cinematic_troubleoxboro", // 2975033678
     0xb15462f0: "fc_shard_dex_amulet_mythril_t52", // 2975097584
     0xb156f063: "ancient_archives_20410_charted", // 2975264867
@@ -12071,6 +12168,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xb5f38f49: "fc_oakfleshbalmt5", // 3052638025
     0xb5f564d6: "swapactive_95_grace_s01_10", // 3052758230
     0xb5f67fc9: "inquisitor_hall_20323_charted", // 3052830665
+    0xb5fc5b4d: "17_zqu_ru4push_satisfy", // 3053214541
     0xb5fdf2be: "weaponquest_hopemanifest_06", // 3053318846
     0xb5fe6270: "fc_procedural_ring_mythril_t52", // 3053347440
     0xb60225da: "fc_dyeb169", // 3053594074
@@ -12272,6 +12370,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xb94d9ba8: "eastconsolation2_9122_charted", // 3108871080
     0xb94de554: "fc_artifact_set2_ring1", // 3108889940
     0xb95aade5: "fc_essenceeartht1", // 3109727717
+    0xb95c0323: "swapvisual_17zq_destroystatue3", // 3109815075
     0xb9611b46: "wolf_den_20326_charted", // 3110148934
     0xb96403f4: "glowing_swamp_50132_charted", // 3110339572
     0xb96c0417: "swapactive_0826_maweizhe_01", // 3110863895
@@ -12331,6 +12430,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xba27165f: "shatterslasht4", // 3123123807
     0xba31f105: "ancientcrater11_9101_charted", // 3123835141
     0xba3b3c45: "lore_unlock_12_monarchsbluffs_title_01_05", // 3124444229
+    0xba3bb3bd: "swapvisual_17zq_interactcoffin03", // 3124474813
     0xba3d0bc7: "fc_shard_int_longswordt52", // 3124562887
     0xba401dbc: "12a_lochnir_preloop", // 3124764092
     0xba456222: "fc_prismaticscarab_foc_lighthead_clotht52", // 3125109282
@@ -12516,6 +12616,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xbd430cf1: "fc_procedural_robehandst4", // 3175288049
     0xbd5031e4: "cave_40432_discovered", // 3176149476
     0xbd50be44: "ew_tour_3_complete", // 3176185412
+    0xbd5677a4: "swapvisual_17zq_interactcoffin07", // 3176560548
     0xbd58bb50: "fc_2hstafflife_staffofduplicitiousintentt5", // 3176708944
     0xbd5c3b96: "fc_procedural_amuletonyxt5", // 3176938390
     0xbd60584f: "dailytrialmammothcomplete", // 3177207887
@@ -12567,6 +12668,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xbe28ff7b: "lore_unlock_08_ebonscalereach_title_10_02", // 3190357883
     0xbe2f84d3: "06_quest_01", // 3190785235
     0xbe308e8d: "factionrank_c_0102_rankup", // 3190853261
+    0xbe31c73a: "swapvisual_17zq_destroystatue7", // 3190933306
     0xbe325cfd: "ancient_lookout_40109_discovered", // 3190971645
     0xbe34e193: "schematic_house_housingitem_bed_pirate_bed02_a", // 3191136659
     0xbe39c93a: "swapactive_1427_cultmother_01_onoff", // 3191458106
@@ -12753,6 +12855,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xc1246d55: "fc_shard_con_heavy_phy_chestt5", // 3240389973
     0xc125fd09: "fc_lightlegs_medleyfaire2024_gs700", // 3240492297
     0xc126c217: "msq_tutorial_combatmoves", // 3240542743
+    0xc1276a7b: "lore_unlock_17_zqb_title_02_01", // 3240585851
     0xc12d40bc: "lore_unlock_09_firstlight_title_15_02", // 3240968380
     0xc1317aab: "legion_barracks_20304_charted", // 3241245355
     0xc131e82b: "beastencounter_30301_discovered", // 3241273387
@@ -12945,6 +13048,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xc3a11ab4: "swapactive_09a_m2_oakesbed_on", // 3282115252
     0xc3a8289d: "swapactive_02a_aethelwynn_2", // 3282577565
     0xc3ac4bbb: "fc_heavychest_wintert5_con", // 3282848699
+    0xc3bc2f19: "17_zqb_r3a", // 3283889945
     0xc3c0e434: "da_95_s04_mordredhasstaff", // 3284198452
     0xc3c3d6bb: "99_msq_27e", // 3284391611
     0xc3ca2a7f: "swapactive_95_s04_lore_jehan_02", // 3284806271
@@ -13100,6 +13204,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xc63be795: "fc_sandworm_trial_weaponkiteshield_t5", // 3325814677
     0xc63ee251: "abandoned_village_40253_charted", // 3326009937
     0xc6408db5: "fc_mediumlegs_bb_boss2_mutt5", // 3326119349
+    0xc64aae62: "lore_unlock_17_zqb_title_02_05", // 3326783074
     0xc64b4172: "abandoned_village_40253_discovered", // 3326820722
     0xc64c1f30: "spiritshrine_04_50255_charted", // 3326877488
     0xc65fc660: "fc_scarab_str_earringpearlt5", // 3328165472
@@ -13271,6 +13376,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xc889aa5e: "undead_bastion_40227_discovered", // 3364465246
     0xc88c270e: "05a_sq_02", // 3364628238
     0xc88d0d55: "fc_heavyfeet_li_bossxpac_mutt5", // 3364687189
+    0xc88f5d15: "17_zqu_ru3push_satisfy", // 3364838677
     0xc892d6b9: "fc_prismaticscarab_str_lighthead_clotht52", // 3365066425
     0xc899e641: "fc_recipe_pattern_lostraider_light_boots", // 3365529153
     0xc89eff36: "upyr_castle_10303_charted", // 3365863222
@@ -13292,6 +13398,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xc8bcc1bd: "fc_scarab_dex_mediumchest_leathert52", // 3367813565
     0xc8be6004: "lore_unlock_00_aeternum_title_15_05", // 3367919620
     0xc8c89e14: "fc_house_housingitem_buff_damage_vs_ancients_t1", // 3368590868
+    0xc8ccf82c: "17_zqb_r2", // 3368876076
     0xc8ce6cbf: "bs_push", // 3368971455
     0xc8cf4f47: "mp_poundhammer_guitar_part2_page1", // 3369029447
     0xc8d800e5: "fc_heavychest_wintert5_dex", // 3369599205
@@ -13321,6 +13428,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xc92bd3b3: "fc_gauntletvoid_wintert5_int", // 3375092659
     0xc92d7804: "swapactive_1624_imhotep_v2p1_on", // 3375200260
     0xc92dd482: "fc_lightfeet_wintert5_dex", // 3375223938
+    0xc936f7ac: "swapvisual_17zq_destroystatue6", // 3375822764
     0xc9398b12: "fc_scarab_dex_shieldroundt52", // 3375991570
     0xc9492dd9: "fc_longsword_winter600t5_dex", // 3377016281
     0xc94a2ccc: "fc_shard_dex_stafffiret52", // 3377081548
@@ -13339,6 +13447,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xc978b7db: "spider_cave_20330_discovered", // 3380131803
     0xc97cd46c: "fc_crafters_miningpickt5", // 3380401260
     0xc98ada0c: "azure_fissure_60333_charted", // 3381320204
+    0xc98c614c: "17zq_coffinpuzzle_started", // 3381420364
     0xc98cd03b: "spider_castle_20331_charted", // 3381448763
     0xc9907000: "fc_earringt5_shardoflithomancy", // 3381686272
     0xc991d42a: "mp_chases_urbass_part1_page3", // 3381777450
@@ -13371,11 +13480,13 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xca3aba3d: "lore_unlock_13_weaversfen_title_06_03", // 3392846397
     0xca4102fa: "fc_shard_foc_rapiert52", // 3393258234
     0xca443c67: "fc_procedural_robehandst5", // 3393469543
+    0xca514732: "swapvisual_17zq_interactcoffin06", // 3394324274
     0xca545994: "msq_hub_hermit_40166_charted", // 3394525588
     0xca5b0b00: "fc_procedural_amuletonyxt4", // 3394964224
     0xca5f8bc6: "fc_2hstafflife_staffofduplicitiousintentt4", // 3395259334
     0xca61d2b5: "schematic_house_housingitem_settler_decor_floor_fireplace02", // 3395408565
     0xca6a6154: "fc_lighthands_spring_gs715", // 3395969364
+    0xca6b5e06: "17_zqu_ru3push_pushedonce", // 3396034054
     0xca8ad4ff: "fc_heavyhands_d_boss_mutt5", // 3398096127
     0xca8fef2c: "fc_pvpreplica_furplatechestt2", // 3398430508
     0xca91723b: "debug_11", // 3398529595
@@ -13475,6 +13586,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xcbe6853a: "fc_2hgreatsword_crafted2named", // 3420882234
     0xcbe77a75: "fc_procedural_amuletmoonstonet5", // 3420945013
     0xcbe90f68: "fishingquest_06", // 3421048680
+    0xcbe953b0: "17_zqb_ru3push_pushedonce", // 3421066160
     0xcbede59c: "lore_unlock_11_mourningdale_title_03_01", // 3421365660
     0xcbf9163d: "lostmemory_81", // 3422099005
     0xcbfcb03d: "mp_perfect_bloomhard", // 3422335037
@@ -13571,6 +13683,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xcd33c281: "fc_1hthrowingaxe_pixiespunishert5", // 3442721409
     0xcd340b42: "1625_0903_cleopatracoronation_igc_unlock", // 3442740034
     0xcd3ba3e5: "fc_heavychest_dragonsteel", // 3443237861
+    0xcd3c832b: "swapvisual_17zq_interactcoffin02", // 3443295019
     0xcd3e9ad9: "lore_unlock_04_everfall_title_13_01", // 3443432153
     0xcd41a284: "fc_shard_int_light_phy_chest_clotht5", // 3443630724
     0xcd4700b9: "fc_stafffire_winter600t5_foc", // 3443982521
@@ -13651,6 +13764,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xce47a25a: "swapactive_01_graceww_a", // 3460801114
     0xce4b13db: "spiritshrine_02_50398_charted", // 3461026779
     0xce4bcf9d: "swapactive_09a_johannes_s16_on", // 3461074845
+    0xce5b33b5: "swapvisual_17zq_destroystatue2", // 3462083509
     0xce6a9d20: "95_s04_04_solved_magedoor3", // 3463093536
     0xce6e0101: "9401_01_bs_rally1_complete", // 3463315713
     0xce7269c0: "fc_2hwarhammer_morgolsmaul", // 3463604672
@@ -13690,6 +13804,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xcefe316d: "fc_2hstafflife_corruptedlifestafft3", // 3472765293
     0xcf022b01: "fc_skillcharmrefinement_blunderbuss_netshot_high", // 3473025793
     0xcf02612f: "weaponquest_primeresolve_01", // 3473039663
+    0xcf02d5c9: "17_zqb_ru5pushreqtmp", // 3473069513
     0xcf0c4123: "dailytrialcaerdun", // 3473686819
     0xcf10da40: "dailytrialseason02q13complete", // 3473988160
     0xcf1af784: "swapactive_season2_zander_5", // 3474651012
@@ -13875,12 +13990,14 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xd1d28e39: "fc_lighthands_winter600t5_foc", // 3520237113
     0xd1d421a4: "fc_ethereal_clothchestt3", // 3520340388
     0xd1d6efd5: "fc_scarab_foc_rapiert52", // 3520524245
+    0xd1d7c96d: "17_zqb_s2", // 3520579949
     0xd1dafd61: "crater_corruptedwall_50384_discovered", // 3520789857
     0xd1df87ba: "mp_sword_guitar_part1_page2", // 3521087418
     0xd1e317b9: "09a_s8", // 3521320889
     0xd1eac90e: "fc_procedural_shieldroundt5", // 3521825038
     0xd1eb85b6: "lore_unlock_04_everfall_title_02_02", // 3521873334
     0xd1ec639e: "fc_house_housingitem_table_legion_table02_d", // 3521930142
+    0xd1ef9a5c: "17_zqu_ru4pushreqtmp", // 3522140764
     0xd1f5892d: "fc_foodarmorert3", // 3522529581
     0xd1ff8f16: "07_quest_12", // 3523186454
     0xd201c6b8: "fc_moonstonet4fuse", // 3523331768
@@ -13971,6 +14088,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xd3891784: "fc_mediumchest_nightveil2025_gs750", // 3548977028
     0xd38f1aa6: "mp_windsward_mandolin_part1_page2", // 3549371046
     0xd391146c: "99b_msq_digmoira_toggle", // 3549500524
+    0xd392c595: "lore_unlock_17_zqb_title_01_01", // 3549611413
     0xd39390b4: "fc_scarab_int_warhammert5", // 3549663412
     0xd3a5016c: "fc_mediumhead_wintert5_int", // 3550806380
     0xd3a64813: "fc_artifact_set1_mediumhands_gs725", // 3550890003
@@ -14009,6 +14127,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xd40cb60c: "fc_scarabs_foc_flailt5", // 3557602828
     0xd41840e8: "fc_demeterboonpotiond2_t3", // 3558359272
     0xd424db32: "mp_canarios_guitar_part1_page1", // 3559185202
+    0xd427b26a: "swapvisual_17zq_interactcoffin12", // 3559371370
     0xd42d3a18: "lore_unlock_10_cutlasskeys_title_04_03", // 3559733784
     0xd43c4f10: "corsica_statue_30407_discovered", // 3560722192
     0xd43d3688: "fc_ethereal_greataxet2", // 3560781448
@@ -14208,6 +14327,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xd703ad4c: "02_quest_18", // 3607342412
     0xd7058251: "fc_2hgreatswordcrafteddungeon5t4", // 3607462481
     0xd7067c0f: "14_quest_26", // 3607526415
+    0xd714d2d0: "17_zqu_ru5push", // 3608466128
     0xd71ba646: "mp_perfect_risemedium", // 3608913478
     0xd71e7027: "swapactive_1130_shrines", // 3609096231
     0xd7210f9b: "debug_58", // 3609268123
@@ -14677,6 +14797,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xdeeddc75: "10_quest_26", // 3740130421
     0xdeedf9c0: "fc_1hrapier_knightslayer", // 3740137920
     0xdeee26d1: "crowsnest_40431_discovered", // 3740149457
+    0xdef07e90: "lore_unlock_17_zqb_title_08_04", // 3740302992
     0xdef1b5e0: "fc_shard_foc_medium_bal_legst5", // 3740382688
     0xdef1ce4f: "azure_fissure_60332_charted", // 3740388943
     0xdef2c64c: "swapactive_1346_partyguest_02_00_off", // 3740452428
@@ -14787,6 +14908,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xe0783d65: "fc_prismaticscarab_con_rapiert52", // 3765976421
     0xe07c5c22: "awardachievement_mount_bear_1", // 3766246434
     0xe0809bac: "fc_procedural_blunderbusst4", // 3766524844
+    0xe0925ca4: "lore_unlock_17_zqb_title_03_02", // 3767688356
     0xe0959726: "fc_doubloonheartymeal", // 3767899942
     0xe0987663: "lore_unlock_09_firstlight_title_14_01", // 3768088163
     0xe0a33bef: "fc_shard_str_mediumlegs_leathert52", // 3768794095
@@ -14998,6 +15120,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xe3a427c6: "fc_runebilebombt3a", // 3819186118
     0xe3a5148f: "fc_skillcharmrefinement_hammer_armorbreaker_low", // 3819246735
     0xe3a7b9c8: "fc_shard_str_heavylegs_platet52", // 3819420104
+    0xe3b0c5a5: "swapactive_17zq_statue9", // 3820012965
     0xe3b428c5: "cinematic_neweden", // 3820234949
     0xe3bc8bef: "fc_prismaticscarab_dex_muskett52", // 3820784623
     0xe3bd0f81: "swapactive_12_regentjinjae", // 3820818305
@@ -15046,6 +15169,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xe43d7f27: "ancient_tower_30014_charted", // 3829235495
     0xe4461f60: "lore_unlock_09_firstlight_title_13_02", // 3829800800
     0xe44ae146: "fc_2hgreataxe_timerippinggreataxet4", // 3830112582
+    0xe44c35a7: "lore_unlock_17_zqb_title_04_01", // 3830199719
     0xe4502cf9: "fc_procedural_stafflifet5_wc", // 3830459641
     0xe4504d6d: "crater_corruptedsettlement_50410_discovered", // 3830467949
     0xe452cb5b: "fc_recipe_pattern_femlacem_legs_t5", // 3830631259
@@ -15144,6 +15268,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xe58192da: "fc_tannery_solventt5", // 3850474202
     0xe5850025: "ew_rally_1_complete", // 3850698789
     0xe586d0cd: "deprecated_2913", // 3850817741
+    0xe587889e: "swapactive_17zq_coffin11", // 3850864798
     0xe58d3fd7: "fc_scarab_con_lighthands_clotht52", // 3851239383
     0xe58e6ab1: "fc_2hgreataxe_blightbonebattleaxet5", // 3851315889
     0xe596b930: "swapactive_09a_morgainevector_01", // 3851860272
@@ -15178,6 +15303,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xe621d8d8: "fc_incenset5", // 3860977880
     0xe6239de3: "lore_unlock_12_monarchsbluffs_title_20_02", // 3861093859
     0xe6357584: "lore_unlock_04_everfall_title_07_02", // 3862263172
+    0xe639c04a: "17_zqb_ru2pushreqtmp", // 3862544458
     0xe63cd632: "fc_procedural_2hgreataxet5_nhnew", // 3862746674
     0xe63d603b: "pirate_town_40051_discovered", // 3862782011
     0xe6444809: "9401_mountvector_start", // 3863234569
@@ -15367,6 +15493,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xe8f368a8: "fc_shard_dex_ringjaspert5", // 3908266152
     0xe8f5ce50: "fc_2hstafflife_lostfaitht3", // 3908423248
     0xe8f6e47b: "fc_pattern_war_firestaff", // 3908494459
+    0xe8f89338: "17_zqb_spush_pushedonce", // 3908604728
     0xe8faf66b: "morrowtide9_9139_charted", // 3908761195
     0xe8fd860f: "fc_procedural_coatinglostt4", // 3908929039
     0xe90032e9: "swapactive_12_serpaynebennett_a", // 3909104361
@@ -15425,6 +15552,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xe9fd50ab: "spiritshrine_03_40293_charted", // 3925692587
     0xea058278: "swapactive_13a_monsterhunter_3", // 3926229624
     0xea066d2e: "fc_prismaticscarab_dex_lightfeet_clotht52", // 3926289710
+    0xea06898e: "swapactive_17zq_statue5", // 3926296974
     0xea0a3360: "12_survivors_msq_graceoutrothanks_igc_unlock", // 3926537056
     0xea0cbcf6: "recipe_gauntletice_frostaura", // 3926703350
     0xea0d2e5a: "azure_fissure_40238_charted", // 3926732378
@@ -15455,6 +15583,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xea65fd74: "awardachievement_mount_lion_1", // 3932552564
     0xea6af169: "swapactive_06_leovixsilva_a", // 3932877161
     0xea7448ef: "fc_skillcharmrefinement_shield_defendersresolve_high", // 3933489391
+    0xea74fb60: "17_zqu_ru4push", // 3933535072
     0xea75ba2e: "s_intrototrader", // 3933583918
     0xea83d39b: "swapactive_99a_canisteleporter_on", // 3934507931
     0xea8673af: "unlock_dye13", // 3934679983
@@ -15573,6 +15702,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xec4c6eb6: "ss2_quest_07_complete", // 3964432054
     0xec4d97ef: "weaponquest_lastargument_00", // 3964508143
     0xec529664: "99b_msq_10", // 3964835428
+    0xec61323f: "17_zqu_r4", // 3965792831
     0xec61375f: "swapactive_season2_sharif_1a", // 3965794143
     0xec62f559: "fc_hatchet_nightveil2025", // 3965908313
     0xec631862: "abandoned_village_40310_discovered", // 3965917282
@@ -15644,6 +15774,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xed5c6959: "fc_recipe_pattern_femvictorianl_chest_t4", // 3982256473
     0xed5cc117: "legion_supply_train_20305_charted", // 3982278935
     0xed64fb0d: "fc_recipe_pattern_mossborne_heavy_head", // 3982818061
+    0xed6b4d97: "swapactive_17zq_statue1", // 3983232407
     0xed6ebae1: "fc_recipe_pattern_sprigganbane_medium_head", // 3983456993
     0xed713be1: "abandoned_village_40060_discovered", // 3983621089
     0xed75f498: "ancient_hall_10311_charted", // 3983930520
@@ -15963,6 +16094,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xf240112e: "fc_scarab_foc_heavy_bal_feett5", // 4064284974
     0xf240ad3d: "fc_1hflail_azothcrystal", // 4064324925
     0xf2437257: "spiritshrine_01_30142_discovered", // 4064506455
+    0xf24731ed: "swapactive_17zq_coffin09", // 4064752109
     0xf24777e1: "99f_sun_greet_deliverpoem_01", // 4064770017
     0xf2524fc7: "fc_mediumfeet_summernewt5", // 4065480647
     0xf2572a6c: "fc_procedural_lightchest_dresst3", // 4065798764
@@ -16057,6 +16189,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xf3b5097b: "gator_island_30023_charted", // 4088727931
     0xf3be0df8: "mp_perfect_windswardeasy", // 4089318904
     0xf3ccae0e: "lore_unlock_weavers_title_01_04", // 4090277390
+    0xf3cf0526: "17_zqb_spush_satisfy", // 4090430758
     0xf3d2dc90: "fc_onyxt2fuse", // 4090682512
     0xf3ec80cd: "tree_offering_60319_charted", // 4092362957
     0xf3ecedc4: "cave_40248_charted", // 4092390852
@@ -16126,6 +16259,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xf4e5e1c9: "artifact_set2_heavylegs", // 4108706249
     0xf4e5fdf0: "fc_heavyhead_li_boss_mutt5", // 4108713456
     0xf4e6255c: "fc_2hbow_bowoftheenchantresst4", // 4108723548
+    0xf4e8043b: "lore_unlock_17_zqu_title_01_03", // 4108846139
     0xf4e93e97: "lore_unlock_13_weaversfen_title_11_04", // 4108926615
     0xf4e94f62: "artifact_set2_2hbow", // 4108930914
     0xf4f04436: "lore_unlock_tales_of_brimstone_sands_title_13_15", // 4109386806
@@ -16157,6 +16291,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xf5619a89: "s_talktosalazar", // 4116814473
     0xf56b77c6: "fc_procedural_mediumfeet_hollykingt5", // 4117460934
     0xf574142f: "fc_procedural_clothchestt4", // 4118025263
+    0xf57a037e: "17_zqu_s4", // 4118414206
     0xf57b7c18: "swapactive_spirityonas_onoff", // 4118510616
     0xf57ddc52: "fc_prismaticscarab_dex_stafffiret52", // 4118666322
     0xf57e3dc8: "lore_unlock_springtidebloom_title_01_03", // 4118691272
@@ -16246,6 +16381,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xf6f1b327: "swapactive_01_urdaww_01", // 4143035175
     0xf6f3b08e: "lore_unlock_09_firstlight_title_10_02", // 4143165582
     0xf6f8f704: "fc_house_housingitem_bed_bunk_t2", // 4143511300
+    0xf6f99a49: "lore_unlock_17_zqb_title_07_01", // 4143553097
     0xf6fbde22: "fc_leathert53", // 4143701538
     0xf6fc85eb: "gatehouse_10215_discovered", // 4143744491
     0xf6fc8f57: "fc_1hflailcrafteddungeon6t5", // 4143746903
@@ -16378,6 +16514,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xf8d1c5da: "fc_perfectsalvage_earringcarneliant5", // 4174497242
     0xf8d282d3: "dungeon_edengrove_50422_discovered", // 4174545619
     0xf8d3dd3b: "pvparena_quest_01", // 4174634299
+    0xf8d48fdf: "17_zqu_ru3pushreqtmp", // 4174680031
     0xf8d5f2ab: "lore_unlock_factionfest_title_01_02", // 4174770859
     0xf8da5c1a: "fc_arrowt3", // 4175059994
     0xf8de07c3: "fc_heavylegs_chitint5", // 4175300547
@@ -16590,6 +16727,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xfbdd945e: "fc_schematichercyne_heavylegs", // 4225602654
     0xfbeb189a: "fc_pattern_opr_heavyhandst5", // 4226488474
     0xfbf07bbd: "fc_shard_foc_ringmoonstonet5", // 4226841533
+    0xfbf17dc6: "swapactive_17zq_coffin05", // 4226907590
     0xfbf1c4c6: "factionintro_covenant_01_started", // 4226925766
     0xfbf2b158: "fc_scarab_foc_medium_bal_chestt5", // 4226986328
     0xfbf81557: "brimstonesands7_9177_charted", // 4227339607
@@ -16636,6 +16774,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xfc8dd781: "lore_unlock_varangianknights_title_01_01", // 4237154177
     0xfc8e41d9: "17_iq_03", // 4237181401
     0xfc9c5835: "fc_prospect_preciousore_t4", // 4238104629
+    0xfc9cb9df: "swapactive_17zq_coffin01", // 4238129631
     0xfc9dec46: "fc_scarab_foc_heavy_bal_legst5", // 4238208070
     0xfca182b6: "eastconsolation1_9121_charted", // 4238443190
     0xfca1a39f: "fc_aquamarinecutt4", // 4238451615
@@ -16788,6 +16927,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xfee040a7: "fc_scarab_dex_light_bal_chest_clotht5", // 4276109479
     0xfee2a052: "fc_scarab_foc_lightfeet_clotht52", // 4276265042
     0xfee61301: "faction_push", // 4276491009
+    0xfee77b27: "lore_unlock_17_zqu_title_08_02", // 4276583207
     0xfee961ec: "fc_foodhuntert4", // 4276707820
     0xfeedbc85: "fc_scarab_str_ringonyxt5", // 4276993157
     0xfef5026e: "fc_1hgauntletvoid_dungeon13_yetisclaw", // 4277469806
@@ -16812,6 +16952,7 @@ var hashAchievementDataAchievementDataTableAchievementID = map[uint32]string{
     0xff32732d: "fc_artifact_set1_lighthands", // 4281496365
     0xff3c135b: "fc_2hspear_angryearthexterminatort5", // 4282127195
     0xff43eb20: "fc_amulett4_blessingofforefathers", // 4282641184
+    0xff4cb823: "17_zqb_ru3push_satisfy", // 4283217955
     0xff5622b6: "ftue_vista_cinematic_watched", // 4283835062
     0xff5a3352: "fc_house_housingitem_chair_settler_chair02_c", // 4284101458
     0xff5b8b88: "mp_poundhammer_drums_part1_page1", // 4284189576

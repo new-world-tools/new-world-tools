@@ -6,8 +6,10 @@ var hashNPCDataNPCId = map[uint32]string{
     0x0031c4d4: "0210a_barkeep", // 3261652
     0x0083cef8: "09a_taurus_end", // 8638200
     0x00965409: "13a_agnes_00", // 9851913
+    0x0096e61c: "npc_16055", // 9889308
     0x009f2105: "09a_soldierguard_f", // 10428677
     0x014f8583: "12_hamzakillic", // 21988739
+    0x01548c2b: "npc_16155", // 22318123
     0x0169ad07: "0232a_naturalist_1", // 23702791
     0x01e1aabb: "1523_fisher", // 31566523
     0x01e73c68: "06_flcrier2", // 31931496
@@ -19,6 +21,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x033c63fe: "0907_commander", // 54289406
     0x033e121b: "1129_jaansen_note", // 54399515
     0x0345e70c: "0251a_headstone", // 54912780
+    0x03506ee4: "npc_16008", // 55602916
     0x035af0c9: "npc_18002", // 56291529
     0x03639003: "9905e_msq_rima", // 56856579
     0x0369df98: "09a_edithshackleton", // 57270168
@@ -32,6 +35,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x0536f19d: "99g_phaeris_04", // 87486877
     0x05535c17: "08_zeng", // 89349143
     0x05b984a8: "1128_lerato2", // 96044200
+    0x06394832: "npc_16151", // 104417330
     0x0648ea06: "95a_sharif_s02_04", // 105441798
     0x06825935: "06_saatvikagrawal02", // 109205813
     0x0686da60: "1344_fishmounter", // 109501024
@@ -40,14 +44,18 @@ var hashNPCDataNPCId = map[uint32]string{
     0x074943a4: "9504_shailyn_s04_01", // 122241956
     0x07a60cc0: "0437a_felixlivius", // 128322752
     0x07d56ede: "03_heyl", // 131428062
+    0x07fb2205: "npc_16051", // 133898757
     0x080a0ac1: "1123_fisher", // 134875841
     0x082ed9ef: "99b_yonas_p7", // 137288175
     0x085d3e7c: "12_jeongnabi", // 140328572
     0x08aa16c5: "9508_quirinusflaccus_s01_01", // 145364677
     0x08ddf913: "1129_jaansen", // 148764947
+    0x08e2c000: "npc_16159", // 149078016
     0x090b61f8: "12_shazaancortis", // 151740920
     0x09129546: "1686_qabalah", // 152212806
+    0x0920aa37: "npc_16059", // 153135671
     0x092a341a: "npc_18053", // 153760794
+    0x0962f6a1: "npc_16204", // 157480609
     0x09f5ffa0: "0209b_adjudicator", // 167116704
     0x0a06cf88: "0325_ranger", // 168218504
     0x0a1dd9f0: "06_margotemerson01", // 169728496
@@ -56,6 +64,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x0a384a21: "09a_josephine_hh", // 171461153
     0x0a4035e6: "95_s04_dog_p06", // 171980262
     0x0a409469: "0250a_baldr_1", // 172004457
+    0x0ae622cf: "npc_16004", // 182854351
     0x0b156b42: "0449a_heronnote", // 185953090
     0x0b558352: "95_s04_daichi_p08", // 190153554
     0x0b7ced52: "95_s04_rima_p08", // 192736594
@@ -70,6 +79,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x0d2df1ff: "95_s04_dog_p02", // 221114879
     0x0d69bbbc: "0443a_oushen", // 225033148
     0x0d86976d: "01_aelstromww_03", // 226924397
+    0x0e0f32b8: "npc_16200", // 235877048
     0x0e20f4a8: "09a_trahern_sd", // 237040808
     0x0e47f003: "npc_18057", // 239595523
     0x0e7de044: "9905c_msq_rima", // 243130436
@@ -91,6 +101,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x1031055b: "npc_18043", // 271648091
     0x10313508: "06_marceldupont01", // 271660296
     0x103a31f4: "95a_phaedra_s02_01", // 272249332
+    0x103b9b76: "npc_16049", // 272341878
     0x103c2f95: "0249a_aethelwynn_1", // 272379797
     0x1067f7d6: "0330_ranger01", // 275249110
     0x106a4225: "99a_yonas_00_b", // 275399205
@@ -100,6 +111,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x117d876c: "01_gracemb_00", // 293439340
     0x11a91764: "9803_morellus", // 296294244
     0x11e061b1: "1624_imhotep_v4p1", // 299917745
+    0x11f9f141: "npc_16149", // 301592897
     0x12512fd5: "09a_oakes_wc", // 307310549
     0x1275103b: "08_jiahao", // 309661755
     0x1292ed52: "9907_msq_aevillager1", // 311618898
@@ -111,6 +123,8 @@ var hashNPCDataNPCId = map[uint32]string{
     0x133d380d: "99g_tomash_01", // 322779149
     0x13790f04: "09a_shirzad", // 326700804
     0x138ba64a: "9503_dog_s01_05", // 327919178
+    0x13fd138e: "npc_16014", // 335352718
+    0x1490d797: "npc_16010", // 345036695
     0x14af43d8: "09a_fionn_sc", // 347030488
     0x14af7734: "1624_imhotep_v3p1", // 347043636
     0x14e66253: "9503_dog_s01_01", // 350642771
@@ -134,13 +148,16 @@ var hashNPCDataNPCId = map[uint32]string{
     0x17c581d7: "1636_kollauthis", // 398819799
     0x18238a76: "09a_morgainevector_02", // 404982390
     0x183e1f5e: "95a_sharif_s02_10", // 406724446
+    0x184fbd6a: "npc_16145", // 407879018
     0x185a0645: "03_hotspur_a", // 408553029
     0x18bb8656: "0247a_anora", // 414942806
     0x18f928d5: "9906_msq_shamaness", // 418982101
     0x19578670: "c10a_plute", // 425166448
     0x196e1cdd: "09a_owusu", // 426646749
+    0x198dd75d: "npc_16045", // 428726109
     0x19a68860: "1007_commander", // 430344288
     0x1a41c188: "npc_18012", // 440517000
+    0x1a4b5fa5: "npc_16018", // 441147301
     0x1a81973e: "06_royahakimi03", // 444700478
     0x1a88f34b: "1681_innkeep", // 445182795
     0x1ab89680: "13a_guard1", // 448304768
@@ -163,19 +180,24 @@ var hashNPCDataNPCId = map[uint32]string{
     0x1e79b9ad: "13a_antiquarianspouse_00", // 511293869
     0x1e9633af: "14_yazdan", // 513160111
     0x1edb0c77: "1436_cultist_generic_01", // 517672055
+    0x1ee01344: "npc_16041", // 518001476
+    0x1f227973: "npc_16141", // 522353011
     0x1f2a3755: "npc_20005", // 522860373
     0x1facb489: "13a_primrose_02", // 531412105
     0x1fdb05ea: "0203a_survivalist_1a", // 534447594
     0x1fed8a00: "99c_adiana", // 535661056
+    0x20091b3b: "npc_16134", // 537467707
     0x20439505: "gc_tour_2", // 541299973
     0x210f7ce1: "13a_monsterhunter_01", // 554663137
     0x2120f971: "1524_boatswain01", // 555809137
     0x2139c13f: "14_nerezza", // 557433151
     0x21443b17: "99b_pennyfather_00", // 558119703
     0x21b1d581: "fish_perronelle_b", // 565302657
+    0x21cb710c: "npc_16034", // 566980876
     0x21eb1971: "99f_sun_02", // 569055601
     0x2203c7b0: "99c_morgaine_a", // 570673072
     0x220767d9: "npc_18063", // 570910681
+    0x220df9f4: "npc_16069", // 571341300
     0x221c3b6f: "06_francisturner02", // 572275567
     0x2226be97: "9806_stroudahia_01", // 572964503
     0x227c027f: "npc_61000", // 578552447
@@ -188,6 +210,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x231b1440: "0827_bardroy", // 588977216
     0x23218a8f: "99g_blueshell_01", // 589400719
     0x236035b2: "12_oldegeiser", // 593507762
+    0x23cf93c3: "npc_16169", // 600806339
     0x2400cfc8: "0717_warden", // 604032968
     0x2434700b: "0248a_rose_1", // 607416331
     0x244014a0: "1438_cultist_generic_03_02", // 608179360
@@ -203,52 +226,64 @@ var hashNPCDataNPCId = map[uint32]string{
     0x2685e11a: "99a_adiana_00", // 646308122
     0x2686dd68: "99f_sun_06", // 646372712
     0x26940c01: "09a_ranger_ep_m", // 647236609
+    0x26a6b515: "npc_16030", // 648459541
     0x27038157: "06_fudehinode", // 654541143
     0x271a082a: "95_skyecamp_p01", // 656017450
     0x2721e838: "npc_08012", // 656533560
+    0x2764df22: "npc_16130", // 660922146
     0x2764e3b9: "1525_angryearth", // 660923321
     0x281a6101: "99e_sun_p3", // 672817409
     0x2822f0e6: "95_s04_zander_p01i", // 673378534
     0x2863e12f: "npc_04289", // 677634351
     0x2873c573: "0230a_ranger_1", // 678675827
     0x2877a30a: "npc_18032", // 678929162
+    0x287d3d27: "npc_16038", // 679296295
     0x288e06e3: "1643_gaius", // 680396515
     0x28c306a6: "c10a_alchemist", // 683869862
     0x28cbc6ee: "99e_sun_p13", // 684443374
     0x2928e8ab: "13_outfitter", // 690546859
     0x295c3431: "99f_walker_01", // 693908529
+    0x29bf5710: "npc_16138", // 700405520
     0x29ef8fbc: "99g_petar", // 703565756
     0x2a5492b4: "09a_agent_marauder_m", // 710185652
     0x2a59d82c: "0908_alchemist", // 710531116
     0x2a6b6675: "99d_yash_c", // 711681653
     0x2a72dd34: "npc_heretic", // 712170804
     0x2a74a522: "9810_alejandro", // 712287522
+    0x2a79dfe8: "npc_16165", // 712630248
     0x2a7f6a7d: "06_verildisjannsen", // 712993405
+    0x2a9e67c5: "npc_16182", // 715024325
     0x2ae68bce: "npc_28013", // 719752142
     0x2b2145fa: "06_kathrijnjanssen02", // 723600890
     0x2b308557: "99g_constance_01", // 724600151
     0x2b4d0127: "1642_senhyris", // 726466855
     0x2b58ce78: "0623_fisher", // 727240312
+    0x2b5c0df2: "npc_16082", // 727453170
     0x2b86597f: "99g_morgaine_01", // 730225023
+    0x2bbbb5df: "npc_16065", // 733722079
     0x2be52191: "dungeon_brokenlever", // 736436625
     0x2be85a71: "13a_architect_03", // 736647793
     0x2bed9f74: "01_graceww_01", // 736993140
     0x2bf30ea2: "09a_oakes_for", // 737349282
+    0x2c31c9eb: "npc_16086", // 741460459
     0x2c4b7926: "npc_04633", // 743143718
     0x2c5194de: "09a_vachon_rescue", // 743544030
     0x2c591cf2: "placeholdernpc_81", // 744037618
     0x2c93e596: "0332_furrier01", // 747890070
     0x2c9830b9: "1415_watcher", // 748171449
     0x2c9dd092: "1340_festivaltender_02", // 748540050
+    0x2cd671c6: "npc_16061", // 752251334
     0x2ceb9d66: "99g_morgaine_05", // 753638758
     0x2cf85380: "99d_yonas_h", // 754471808
     0x2d06a26c: "99d_yash_g", // 755409516
+    0x2d141bf1: "npc_16161", // 756292593
     0x2d1e1301: "95a_dog_s02_04", // 756945665
     0x2d284315: "9403_wolf", // 757613333
     0x2d877366: "0205a_artificer", // 763851622
     0x2da83b81: "99e_morgaine_p10a", // 766000001
     0x2deb6fb2: "0317_warden", // 770404274
     0x2dec80a1: "1508_alchemist", // 770474145
+    0x2df3a3dc: "npc_16186", // 770941916
     0x2e00ac5f: "7505_artificer", // 771796063
     0x2e0e8665: "12_percillawallen", // 772703845
     0x2e6f7909: "1001_watcher", // 779057417
@@ -268,6 +303,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x30c333b2: "1008_alchemist", // 818099122
     0x311cff02: "95a_rima_s02_06", // 823983874
     0x31528371: "ef_tour_3", // 827491185
+    0x31660c66: "npc_16028", // 828771430
     0x316c924b: "npc_18022", // 829198923
     0x31a09caa: "9825_pop", // 832609450
     0x31abb994: "9501_grace_s01_06", // 833337748
@@ -278,14 +314,18 @@ var hashNPCDataNPCId = map[uint32]string{
     0x3202ab3f: "1645_xiaoling", // 839035711
     0x322563d1: "06_towerjournal", // 841311185
     0x323d8c7e: "npc_04627", // 842894462
+    0x32473cb3: "npc_16092", // 843529395
     0x329404fb: "99f_empress_01a", // 848561403
+    0x32a0849e: "npc_16075", // 849380510
     0x32f12bc0: "03_taehwa", // 854666176
     0x32feffa5: "0804_overseer", // 855572389
     0x33024cbe: "0831_tangzhi_start", // 855788734
     0x33040a9c: "12_mb_moira_03", // 855902876
+    0x33855684: "npc_16192", // 864376452
     0x33c1bb12: "1435_sirendryad_02", // 868334354
     0x33f14eb0: "c10a_table_lightningbottle", // 871452336
     0x33fdba8f: "npc_28003", // 872266383
+    0x340f2ab0: "npc_16171", // 873409200
     0x34201064: "09a_barug", // 874516580
     0x34275f47: "1622_innkeep", // 874995527
     0x34385683: "95_s04_skye_p04", // 876107395
@@ -293,13 +333,16 @@ var hashNPCDataNPCId = map[uint32]string{
     0x3484d19a: "99b_galahad_p4", // 881119642
     0x34907e96: "npc_28007", // 881884822
     0x349d4858: "1428_cultdaughter", // 882722904
+    0x34e8929d: "npc_16196", // 887657117
     0x34fe2f2d: "reekwater_dungeon_scylla_01", // 889073453
+    0x352af8aa: "npc_16096", // 892008618
     0x354cd7fa: "0699_barkimedes_a2", // 894228474
     0x357c9b36: "12_regentjinjae", // 897358646
     0x358c60ca: "0252a_guard", // 898392266
     0x3591fecb: "0823_fisher", // 898760395
     0x35b3e7f5: "12_lochnir", // 900982773
     0x35c95fbb: "1348_partyguest_04", // 902389691
+    0x35cd4087: "npc_16071", // 902643847
     0x3600a059: "1140_halloween_salvatore", // 906010713
     0x36015652: "npc_18026", // 906057298
     0x36607529: "0522_innkeep", // 912291113
@@ -319,6 +362,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x3888e796: "1606_ambrosius", // 948496278
     0x38bac104: "99g_samir_01", // 951763204
     0x38ce9c45: "npc_04295", // 953064517
+    0x38d0404d: "npc_16024", // 953172045
     0x38fa9a81: "0439a_anwirhughes_02", // 955947649
     0x396305d8: "0307_commander", // 962790872
     0x398d549f: "0713_watcher_03", // 965563551
@@ -331,11 +375,13 @@ var hashNPCDataNPCId = map[uint32]string{
     0x3a53a841: "0245a_liang", // 978561089
     0x3a864a72: "9403_firstwolf3", // 981879410
     0x3a8f7cb8: "99d_juditheowens_d", // 982482104
+    0x3ad4a282: "npc_16179", // 987013762
     0x3af15489: "9932_vk_romacnote", // 988894345
     0x3afe69b2: "1649_miresis", // 989751730
     0x3b03359f: "99e_yash_p3", // 990066079
     0x3b0649da: "09a_morgaine_ep", // 990267866
     0x3b163db4: "0326_prospector", // 991313332
+    0x3b16c8b5: "npc_16079", // 991348917
     0x3bb13620: "1655_sokmenis", // 1001469472
     0x3be324fa: "1414_watcher", // 1004741882
     0x3be9c5e6: "06_nessaharrower03", // 1005176294
@@ -359,6 +405,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x3f02b88c: "1660_paubastis", // 1057142924
     0x3f6fe7f7: "9536_noraroggeveen", // 1064298487
     0x3fa3585c: "npc_04291", // 1067669596
+    0x3fbd8454: "npc_16020", // 1069384788
     0x3fc81a2f: "13a_antiquarian_00", // 1070078511
     0x3fe2ce3c: "01_urdamb_01", // 1071828540
     0x400401a5: "1033_treasurehunter", // 1074004389
@@ -372,8 +419,11 @@ var hashNPCDataNPCId = map[uint32]string{
     0x412ef70a: "12_hugomolina", // 1093596938
     0x4168e2fb: "99b_morgengrave_b", // 1097392891
     0x41760b8d: "95a_rima_s02_03", // 1098255245
+    0x422dc83c: "npc_16097", // 1110296636
+    0x42ca7011: "npc_16070", // 1120563217
     0x42e6c1ec: "0320_ranger", // 1122419180
     0x4302686b: "99f_empress_01", // 1124231275
+    0x43081a26: "npc_16170", // 1124604454
     0x431203d2: "03_simone", // 1125254098
     0x433279c4: "09a_james", // 1127381444
     0x433f6615: "95_s04_skye_p05", // 1128228373
@@ -381,25 +431,31 @@ var hashNPCDataNPCId = map[uint32]string{
     0x4383e10c: "99b_galahad_p5", // 1132716300
     0x43974e00: "npc_28006", // 1133989376
     0x439bf714: "0802_magistrate", // 1134294804
+    0x43efa20b: "npc_16197", // 1139778059
     0x43efb664: "0249a_aethelwynn_2a", // 1139783268
     0x44033a0a: "12_mb_moira_02", // 1141062154
     0x440ff809: "95_s04_magicdoor_p01", // 1141897225
     0x4452a20c: "95_s04_skye_p01", // 1146266124
+    0x4465de3f: "npc_16174", // 1147526719
     0x448027f7: "fish_perronelle", // 1149249527
+    0x44826612: "npc_16193", // 1149396498
     0x4494dba2: "reekwater_dungeon_scylla_04", // 1150606242
     0x449890d4: "09a_morgaine_sm", // 1150849236
     0x449dd7a3: "09a_taurus_gp", // 1151195043
     0x44ee2515: "99b_galahad_p1", // 1156457749
     0x44fa8a19: "npc_28002", // 1157270041
     0x45111970: "9902_msq_adiana", // 1158748528
+    0x45400c25: "npc_16093", // 1161825317
     0x45617d28: "99f_qi", // 1164016936
     0x4570f305: "1322_innkeep", // 1165030149
+    0x45a7b408: "npc_16074", // 1168618504
     0x46038a32: "06_tsuifen", // 1174637106
     0x461bcf94: "95a_rima_s02_07", // 1176227732
     0x461dde50: "0334_baker01", // 1176362576
     0x4642412a: "0525_druid_2", // 1178747178
     0x4651df06: "1625a_ghazi_p8", // 1179770630
     0x4655b3e7: "ef_tour_2", // 1180021735
+    0x46613cf0: "npc_16029", // 1180777712
     0x4667323c: "1673_adjudicator2", // 1181168188
     0x466ba2dd: "npc_18023", // 1181459165
     0x468f7005: "09a_alchemist", // 1183805445
@@ -409,12 +465,14 @@ var hashNPCDataNPCId = map[uint32]string{
     0x47347d83: "9904d_msq_theophrastus", // 1194622339
     0x477622bb: "1419_ranger", // 1198924475
     0x477d2a23: "1599_nekumanesh", // 1199385123
+    0x47a356c7: "npc_16129", // 1201886919
     0x48092e8f: "bs_rally_2", // 1208561295
     0x481a8f6e: "99g_russo_06", // 1209700206
     0x4823139d: "09a_kim_sc", // 1210258333
     0x484d8327: "99f_grace_08a", // 1213039399
     0x48a468ca: "npc_04290", // 1218734282
     0x48b0bae0: "1427_cultmother", // 1219541728
+    0x48bab4c2: "npc_16021", // 1220195522
     0x48cf2ab9: "13a_antiquarian_01", // 1221536441
     0x48eb59b9: "09a_yoon_b", // 1223383481
     0x48f95d70: "1412_watcher", // 1224301936
@@ -438,6 +496,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x4c040509: "99e_yash_p2", // 1275331849
     0x4c0746cb: "99e_sun_p6v1", // 1275545291
     0x4c1047df: "9910_msq_aescout", // 1276135391
+    0x4c11f823: "npc_16078", // 1276246051
     0x4c3e3bb7: "99d_jacquetdavy_a", // 1279146935
     0x4c58cca0: "94_vectornote", // 1280887968
     0x4c8232c8: "ef_rally_2", // 1283601096
@@ -460,12 +519,15 @@ var hashNPCDataNPCId = map[uint32]string{
     0x4f774b77: "99g_russo_02", // 1333218167
     0x4fc9acd3: "npc_04294", // 1338617043
     0x4fcb40d2: "06_medea01", // 1338720466
+    0x4fd770db: "npc_16025", // 1339519195
     0x500c0a11: "1672_alchemist2", // 1342966289
     0x5026d8ae: "npc_08013", // 1344723118
+    0x5063efb4: "npc_16131", // 1348726708
     0x508b1268: "12_flcrier1", // 1351291496
     0x50d5d707: "09a_rangerguard_f", // 1356191495
     0x51597bbf: "9814_beyza", // 1364818879
     0x5181edfe: "99f_sun_07", // 1367469566
+    0x51a18583: "npc_16031", // 1369539971
     0x51f1be88: "95_s04_aowei_2", // 1374797448
     0x522759d8: "1653_lavinia", // 1378310616
     0x52492f3d: "99d_yonas_e", // 1380527933
@@ -480,7 +542,9 @@ var hashNPCDataNPCId = map[uint32]string{
     0x543eb3c1: "1341_bandmember_01", // 1413395393
     0x545b135d: "08_redridge_01", // 1415254877
     0x547ec255: "10_flcrier1", // 1417593429
+    0x54c8a355: "npc_16168", // 1422435157
     0x5500574f: "npc_18062", // 1426085711
+    0x550ac962: "npc_16068", // 1426770274
     0x552164e1: "1530_femalebeekeepercultist1", // 1428251873
     0x55218e01: "9806_stroudahia_00", // 1428262401
     0x5524605f: "0725_prospector", // 1428447327
@@ -496,9 +560,11 @@ var hashNPCDataNPCId = map[uint32]string{
     0x5627c9e7: "1524_boatswain00", // 1445448167
     0x5651497a: "npc_04667", // 1448167802
     0x56b6e517: "fish_perronelle_c", // 1454826775
+    0x56cc419a: "npc_16035", // 1456226714
     0x56ec29e7: "99f_sun_03", // 1458317799
     0x56fe3e31: "9824_kuro", // 1459502641
     0x5706f30b: "0451a_minecart", // 1460073227
+    0x570e2bad: "npc_16135", // 1460546477
     0x5744a593: "gc_tour_3", // 1464116627
     0x57d8dc53: "14_yadira", // 1473829971
     0x5801792f: "99a_captain", // 1476491567
@@ -514,10 +580,13 @@ var hashNPCDataNPCId = map[uint32]string{
     0x59463c31: "9809_covenantguard_f", // 1497775153
     0x596787c3: "14_antara_1", // 1499957187
     0x5a0192fa: "99d_yash_f", // 1510052602
+    0x5a132b67: "npc_16160", // 1511205735
     0x5a192397: "95a_dog_s02_05", // 1511596951
     0x5a386e87: "05_outfitter", // 1513647751
     0x5a4f63b7: "09a_hargest_wc", // 1515152311
     0x5ad9ca6e: "9921_msq_wardenwalker", // 1524222574
+    0x5af4934a: "npc_16187", // 1525977930
+    0x5b36f97d: "npc_16087", // 1530329469
     0x5b4c49b0: "npc_04632", // 1531726256
     0x5b4fb265: "06_talesaserrano", // 1531949669
     0x5b593c45: "99g_wayne_01", // 1532574789
@@ -525,6 +594,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x5b818224: "1428_cultdaughter_02", // 1535214116
     0x5b86a0c1: "1605_akila_ennead", // 1535549633
     0x5b94d500: "0332_furrier00", // 1536480512
+    0x5bd14150: "npc_16060", // 1540440400
     0x5becadf0: "99g_morgaine_04", // 1542237680
     0x5bfb663b: "0405a_artificerpetrowski_01", // 1543202363
     0x5bff6316: "99d_yonas_i", // 1543463702
@@ -532,8 +602,10 @@ var hashNPCDataNPCId = map[uint32]string{
     0x5c26756c: "06_kathrijnjanssen03", // 1546024300
     0x5c4e1306: "1532_femalebeekeepercultist2", // 1548620550
     0x5c55fbe9: "99a_anthurus", // 1549138921
+    0x5c5b3d64: "npc_16083", // 1549483364
     0x5c67e8fb: "99a_haplesshowe02", // 1550313723
     0x5cbbda0d: "99g_mathilda", // 1555814925
+    0x5cbc8549: "npc_16064", // 1555858761
     0x5cdd06b9: "06_lizihan", // 1557989049
     0x5ceaafe2: "01_graceww_00", // 1558884322
     0x5ceedbb1: "0717_warden_02", // 1559157681
@@ -544,11 +616,15 @@ var hashNPCDataNPCId = map[uint32]string{
     0x5d6a88aa: "wf_tour_1", // 1567262890
     0x5d6c56e3: "99d_yash_b", // 1567381219
     0x5d74e78e: "95a_dog_s02_01", // 1567942542
+    0x5d7eef7e: "npc_16164", // 1568599934
+    0x5d995753: "npc_16183", // 1570330451
     0x5dc5635d: "0713_watcher", // 1573217117
+    0x5de1bb58: "npc_28012", // 1575074648
     0x5df63849: "1648_flora", // 1576417353
     0x5e110aa7: "14_milosh", // 1578175143
     0x5e20d1ab: "09a_engineer", // 1579209131
     0x5e74f95d: "1609_adjudicator", // 1584724317
+    0x5eb86786: "npc_16139", // 1589143430
     0x5f1b8e2e: "9926_vk_abigailroseb", // 1595641390
     0x5f1d5197: "99e_sun_p2", // 1595756951
     0x5f27d42d: "0242a_ede", // 1596445741
@@ -558,6 +634,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x5f64d1b9: "npc_04288", // 1600442809
     0x5f70939c: "npc_18033", // 1601213340
     0x5f7576fb: "06_graceww_01", // 1601533691
+    0x5f7a0db1: "npc_16039", // 1601834417
     0x5f7e9059: "12_mb_grace_01a", // 1602130009
     0x5f824933: "1413_watcher", // 1602373939
     0x5fccf678: "99e_sun_p12", // 1607267960
@@ -585,6 +662,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x62c621f6: "01_reesemb_03", // 1657151990
     0x62d4ba5b: "9505_skye_s01_04", // 1658108507
     0x630ad966: "99a_yonas_02", // 1661655398
+    0x6397e701: "npc_16011", // 1670899457
     0x63fe90c1: "1528_rogue", // 1677627585
     0x6406f533: "09a_taurus", // 1678177587
     0x6407cd53: "14_antara", // 1678232915
@@ -593,6 +671,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x6493d1a9: "0829_enlai_01", // 1687409065
     0x64b5aa0b: "12_jeongiseul", // 1689627147
     0x64d0203d: "12_regentjinjae_02", // 1691361341
+    0x64fa2318: "npc_16015", // 1694114584
     0x6538bfe0: "09a_crespo", // 1698217952
     0x65616f0b: "0335_beast", // 1700884235
     0x65b1dcf8: "0435_announcer", // 1706155256
@@ -604,8 +683,10 @@ var hashNPCDataNPCId = map[uint32]string{
     0x66b83e51: "0436a_tamraayad", // 1723350609
     0x66c1cf7a: "99g_grace_01", // 1723977594
     0x66d4fa4f: "1637_livia", // 1725233743
+    0x66fec1d7: "npc_16148", // 1727971799
     0x670dc568: "99f_grace_03", // 1728955752
     0x673635cd: "npc_18042", // 1731605965
+    0x673cabe0: "npc_16048", // 1732029408
     0x674157d5: "1624_imhotep_v1p4", // 1732335573
     0x6767fcca: "99d_galahad_a", // 1734868170
     0x6775ced8: "99d_ofusamatsui_a", // 1735773912
@@ -613,6 +694,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x679523e7: "9928_msq_yonasmemorial", // 1737827303
     0x67bc9935: "0403a_huntsmanlee", // 1740413237
     0x68230c20: "09a_trahern_sd_2", // 1747127328
+    0x682549e5: "npc_16140", // 1747274213
     0x682d07c3: "npc_20004", // 1747781571
     0x6830f2ca: "03_hotspur_d", // 1748038346
     0x683a8ea8: "0234a_mourner_1", // 1748668072
@@ -620,6 +702,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x697e893b: "13a_antiquarianspouse_01", // 1769900347
     0x699179c5: "99d_changzhen_a", // 1771141573
     0x69a609c5: "99c_grace", // 1772489157
+    0x69e723d2: "npc_16040", // 1776755666
     0x69f25962: "9507_williamdaintith_s01_01", // 1777490274
     0x69f50c6f: "09a_agent_covenant_f", // 1777667183
     0x69f85d77: "1605_akila_menefir", // 1777884535
@@ -636,6 +719,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x6d121fda: "12_geertielother", // 1829904346
     0x6d254002: "09a_marwa", // 1831157762
     0x6d46f11e: "npc_18013", // 1833365790
+    0x6d4c6f33: "npc_16019", // 1833725747
     0x6d86a7a8: "06_royahakimi02", // 1837541288
     0x6dcf4678: "0719_ranger", // 1842300536
     0x6df347d6: "1309_adjudicator", // 1844660182
@@ -643,12 +727,14 @@ var hashNPCDataNPCId = map[uint32]string{
     0x6e303540: "ew_rally_1", // 1848653120
     0x6e743707: "0810_barkeep", // 1853110023
     0x6e7ab34d: "09a_morgaine_lc", // 1853535053
+    0x6e8ae7cb: "npc_16044", // 1854597067
     0x6ea07cbc: "09a_riches_note", // 1856011452
     0x6efc748c: "7507_swap", // 1862038668
     0x6f1c2186: "0699_barkimedes_b", // 1864114566
     0x6f392fc8: "95a_sharif_s02_11", // 1866018760
     0x6f3a2188: "95_s04_elsa_p01", // 1866080648
     0x6f3da9c8: "1679_tomash_gc", // 1866312136
+    0x6f488dfc: "npc_16144", // 1867025916
     0x6f4dd3e8: "ew_tour_1", // 1867371496
     0x6f62699b: "0333_arcanist01", // 1868720539
     0x6fb34a09: "1640_steffan", // 1874020873
@@ -659,7 +745,9 @@ var hashNPCDataNPCId = map[uint32]string{
     0x70278b3a: "12_adjudicatorowgan", // 1881639738
     0x7038aa67: "9930_vk_romacbarboa", // 1882761831
     0x70914b3b: "99b_grace_p1", // 1888570171
+    0x70fc1293: "npc_16050", // 1895568019
     0x710b97d2: "99e_morgaine_p9a", // 1896585170
+    0x713e78a4: "npc_16150", // 1899919524
     0x7144516a: "11_outfitter", // 1900302698
     0x714fda90: "95a_sharif_s02_05", // 1901058704
     0x715907bc: "03_mabel", // 1901660092
@@ -681,6 +769,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x73f5f9f7: "1437_cultist_generic_02_01", // 1945500151
     0x74137cfb: "c10a_billiam", // 1947434235
     0x74484855: "99g_sun_01", // 1950894165
+    0x74575e72: "npc_16009", // 1951882866
     0x745dc05f: "npc_18003", // 1952301151
     0x7472217e: "12_mb_grace_01", // 1953636734
     0x748b32aa: "1606_ambrosius_p2", // 1955279530
@@ -693,12 +782,14 @@ var hashNPCDataNPCId = map[uint32]string{
     0x75e4ffef: "95_s04_daichi_p05", // 1977941999
     0x761c7879: "0333_arcanist", // 1981577337
     0x76221e89: "95a_sharif_s02_01", // 1981947529
+    0x7653bcbd: "npc_16154", // 1985199293
     0x767e4b60: "95_s04_shen_p01", // 1987988320
     0x768d3c9c: "1603_barnabas_coronation", // 1988967580
     0x76cf7785: "c10a_shillie", // 1993308037
     0x76de31a4: "1527_wader", // 1994273188
     0x76e8e7c4: "9903e_msq_emile", // 1994975172
     0x772ce1fa: "14_joan", // 1999430138
+    0x7791d68a: "npc_16054", // 2006046346
     0x782ad9cb: "0719_ranger_02", // 2016074187
     0x78442d60: "99b_yonas_p2", // 2017733984
     0x78595f0d: "08_elderkemba", // 2019122957
@@ -708,6 +799,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x78ba2dc9: "9801_florina_02", // 2025467337
     0x78d4df8c: "13a_pyro_00", // 2027216780
     0x78f996bb: "95a_sharif_s02_09", // 2029622971
+    0x7908022e: "npc_16201", // 2030567982
     0x7927c43e: "09a_trahern_se", // 2032649278
     0x7940c095: "npc_18056", // 2034286741
     0x7956769b: "09a_marwa_hhop", // 2035709595
@@ -740,6 +832,8 @@ var hashNPCDataNPCId = map[uint32]string{
     0x7d350ba4: "1030_tamer", // 2100628388
     0x7d470570: "95_s04_dog_p07", // 2101806448
     0x7db5aa95: "13a_niall_00", // 2109057685
+    0x7de11259: "npc_16005", // 2111902297
+    0x7e279aa1: "npc_16058", // 2116524705
     0x7e2d048c: "npc_18052", // 2116879500
     0x7e4d3884: "9815_marauderguard_m", // 2118989956
     0x7e5b236f: "06_lijsbetdevries02", // 2119902063
@@ -747,12 +841,15 @@ var hashNPCDataNPCId = map[uint32]string{
     0x7edc76bc: "0223a_fisher", // 2128377532
     0x7f1dc489: "13a_maria_00", // 2132657289
     0x7f29e979: "99b_yonas_p6", // 2133453177
+    0x7fe5f096: "npc_16158", // 2145775766
     0x8046f4b1: "0803_survivalist", // 2152133809
+    0x808486e7: "npc_16046", // 2156168935
     0x80d58237: "99f_sun_05a", // 2161476151
     0x80f68ae1: "95_s04_daichi_p03i", // 2163641057
     0x812adbcc: "09a_morgainevector_01", // 2167069644
     0x81374ee4: "95a_sharif_s02_13", // 2167885540
     0x8143b2c4: "ew_tour_3", // 2168697540
+    0x8146ecd0: "npc_16146", // 2168909008
     0x815357ff: "03_hotspur_b", // 2169722879
     0x81da6d8e: "fish_ishikawa", // 2178575758
     0x81dd0bc7: "c10a_tosch", // 2178747335
@@ -775,11 +872,13 @@ var hashNPCDataNPCId = map[uint32]string{
     0x85f076c9: "99f_yash_02", // 2247128777
     0x85ff67cb: "c10a_bronn", // 2248107979
     0x862366ef: "npc_20006", // 2250467055
+    0x862b28c9: "npc_16142", // 2250975433
     0x86a5e533: "13a_primrose_01", // 2259019059
     0x86ffb144: "14_roger", // 2264904004
     0x87a76108: "0721_ranger", // 2275893512
     0x87d82c76: "99f_grace_09", // 2279091318
     0x87e3dcd3: "npc_18048", // 2279857363
+    0x87e942fe: "npc_16042", // 2280211198
     0x87fcba4a: "13a_perfumealchemist", // 2281486922
     0x881d2847: "npc_fatherrusso", // 2283612231
     0x8874d6d6: "01_gracemb_03", // 2289358550
@@ -804,6 +903,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x8a7fd695: "c10a_table_animalinstincts", // 2323633813
     0x8a82f7f0: "9503_dog_s01_06", // 2323838960
     0x8a93ba66: "1339_festivaltender_01", // 2324937318
+    0x8af44234: "npc_16017", // 2331263540
     0x8b45e842: "0438a_jacobevans_01", // 2336614466
     0x8b5229c0: "0899_liberator", // 2337417664
     0x8bb71f6e: "9505_skye_s01_02", // 2344034158
@@ -821,6 +921,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x8d04b84a: "99a_yonas_00", // 2365896778
     0x8d095f7c: "1308_alchemist", // 2366201724
     0x8d931800: "npc_18019", // 2375227392
+    0x8d99862d: "npc_16013", // 2375648813
     0x8dc60429: "9905_msq_rima", // 2378564649
     0x8def33e9: "9503_dog_s01_02", // 2381263849
     0x8e22f2e0: "1624_imhotep_v1p2", // 2384655072
@@ -854,11 +955,13 @@ var hashNPCDataNPCId = map[uint32]string{
     0x9349645c: "95_s04_dog_p05", // 2471060572
     0x9349c5d3: "0250a_baldr_2", // 2471085523
     0x93e202ce: "01_aelstromww_04", // 2481062606
+    0x93ef7375: "npc_16007", // 2481943413
     0x93f2dc28: "0336_ranger", // 2482166824
     0x93f7b63a: "9202_hunter", // 2482484794
     0x940f8844: "0446a_ancientscroll", // 2484045892
     0x9424a045: "95_s04_dog_p01", // 2485428293
     0x94607cdd: "12_innkeepbiton", // 2489351389
+    0x9482b76c: "npc_16003", // 2491594604
     0x94882941: "npc_18009", // 2491951425
     0x94da6506: "0231a_painter", // 2497340678
     0x959ea115: "99d_pedrocarrillo_a", // 2510201109
@@ -871,6 +974,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x96dabea0: "13a_pyro_02", // 2530918048
     0x96e6c152: "1689_roman_2", // 2531705170
     0x96ee216e: "9805_tibbs_01", // 2532188526
+    0x97066302: "npc_16203", // 2533778178
     0x97084811: "9401_firsthorse", // 2533902353
     0x974df88d: "09a_soldierguard_m", // 2538469517
     0x974ea1b9: "npc_18054", // 2538512825
@@ -878,6 +982,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0x97e5a52e: "0203a_survivalist_2", // 2548409646
     0x982c7fa5: "95a_sharif_s02_03", // 2553053093
     0x985aa998: "9512_marty_s01_01", // 2556078488
+    0x985ddd91: "npc_16156", // 2556288401
     0x986046e5: "c10a_patricia", // 2556446437
     0x9860fcbd: "0232a_naturalist_2", // 2556492989
     0x9891c47e: "99b_yonas_p8", // 2559689854
@@ -920,7 +1025,9 @@ var hashNPCDataNPCId = map[uint32]string{
     0x9e63222a: "1129_jaansen2", // 2657296938
     0x9e7f13f3: "09a_ellis", // 2659128307
     0x9e801059: "09a_edithshackleton_end", // 2659192921
+    0x9ef273bf: "npc_16052", // 2666689471
     0x9f029dfd: "c10a_trahern", // 2667748861
+    0x9f301988: "npc_16152", // 2670729608
     0x9f41bbbc: "95a_sharif_s02_07", // 2671885244
     0x9f560d05: "dungeon_cutlasskeys00_mariner_01", // 2673216773
     0x9f8b088f: "06_saatvikagrawal01", // 2676689039
@@ -937,6 +1044,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xa16bb160: "06_yelenapajitnova03", // 2708189536
     0xa1c521fe: "06_medea03", // 2714051070
     0xa1c7cdff: "npc_04296", // 2714226175
+    0xa1d911f7: "npc_16027", // 2715357687
     0xa1f3cb3b: "0439a_anwirhughes_01", // 2717109051
     0xa20927e7: "99e_sun_p6v3", // 2718509031
     0xa23dc7c9: "9802_lethold", // 2721957833
@@ -950,6 +1058,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xa4079fdd: "npc_42002", // 2751963101
     0xa423d23b: "12_fionamurphy", // 2753811003
     0xa42f6307: "npc_28008", // 2754568967
+    0xa4578f0c: "npc_16199", // 2757201676
     0xa46c972e: "0899_liberator_1", // 2758580014
     0xa46ce4ae: "1307_commander", // 2758599854
     0xa494ab51: "0909_adjudicator", // 2761206609
@@ -957,6 +1066,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xa4ebe91b: "99d_juditheowens_c", // 2766924059
     0xa52593f6: "14_abiathar", // 2770703350
     0xa58d5045: "06_nessaharrower04", // 2777501765
+    0xa595e53b: "npc_16099", // 2778064187
     0xa5be7cb8: "99e_morgaine_p10", // 2780724408
     0xa5e07a00: "0510_barkeep", // 2782951936
     0xa5e1dfcf: "03_shang", // 2783043535
@@ -965,6 +1075,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xa61a77e7: "9904c_msq_theophrastus", // 2786752487
     0xa62b539a: "1679_tomash_sm", // 2787857306
     0xa6aa09e6: "npc_04292", // 2796161510
+    0xa6b4d5ee: "npc_16023", // 2796869102
     0xa6be4bc3: "npc_18029", // 2797489091
     0xa6c14b95: "13a_antiquarian_03", // 2797685653
     0xa79191ad: "99g_buhawi_02", // 2811335085
@@ -984,17 +1095,24 @@ var hashNPCDataNPCId = map[uint32]string{
     0xaa55e425: "9903_msq_emile", // 2857755685
     0xaa5cc320: "95_s04_skye_p03", // 2858205984
     0xaa6b95ec: "c10a_table_snaggletooth", // 2859177452
+    0xaa6bbf13: "npc_16176", // 2859187987
+    0xaa8c073e: "npc_16191", // 2861303614
     0xaab428f9: "1604_charmion", // 2863933689
     0xaac8eaa8: "1435_sirendryad_01", // 2865293992
     0xaae04439: "99b_galahad_p3", // 2866824249
     0xaaf4eb35: "npc_28000", // 2868177717
+    0xab4e6d09: "npc_16091", // 2874043657
     0xab4ed61d: "9517_otmarwinkler_2", // 2874070557
+    0xaba9d524: "npc_16076", // 2880034084
     0xac01374b: "99d_grace", // 2885760843
+    0xac23a910: "npc_16095", // 2888018192
     0xac2e615b: "09a_riches", // 2888720731
     0xac3a0e15: "08_redridge", // 2889485845
     0xac3b1c6e: "06_nessaharrower08", // 2889555054
     0xac51fe4b: "0504_overseer", // 2891054667
+    0xacc4113d: "npc_16072", // 2898530621
     0xacf7092b: "08_tai", // 2901870891
+    0xad067b0a: "npc_16172", // 2902883082
     0xad1e05cb: "1421_ranger", // 2904425931
     0xad688f04: "0411a_williamheron", // 2909310724
     0xad8d8020: "99b_galahad_p7", // 2911731744
@@ -1002,6 +1120,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xada2da8d: "0243a_niko", // 2913131149
     0xadc4ccda: "1225_giacomo_ef", // 2915355866
     0xadc53946: "1522_innkeep", // 2915383622
+    0xade1c327: "npc_16195", // 2917253927
     0xadf77e97: "reekwater_dungeon_scylla_02", // 2918678167
     0xae1fdecf: "01_aelstrommb_01", // 2921324239
     0xae353112: "1434_sirenranger", // 2922721554
@@ -1028,28 +1147,35 @@ var hashNPCDataNPCId = map[uint32]string{
     0xb2281440: "06_kathrijnjanssen01", // 2988971072
     0xb22fec85: "npc_04634", // 2989485189
     0xb244c86f: "95a_sadiki_s02_01", // 2990852207
+    0xb2555c48: "npc_16081", // 2991938632
     0xb28da4c4: "03_outfitter", // 2995627204
     0xb28f08c5: "99g_morgaine_02", // 2995718341
+    0xb2b2e465: "npc_16066", // 2998068325
     0xb2e10bcb: "13a_architect_00", // 3001093067
     0xb2e4cece: "01_graceww_02", // 3001339598
     0xb3046f48: "03_amis", // 3003412296
     0xb359c314: "0407a_commander", // 3009004308
     0xb364e986: "wf_tour_3", // 3009735046
     0xb36a61df: "9509_adolfodeacutis_s01_01", // 3010093535
+    0xb3708e52: "npc_16166", // 3010498130
     0xb37a86a2: "95a_dog_s02_03", // 3011151522
+    0xb397367f: "npc_16181", // 3013031551
     0xb3bbd10d: "99g_wu_01", // 3015430413
     0xb3eb729d: "9916_msq_researcher2", // 3018551965
     0xb3efda74: "npc_28010", // 3018840692
     0xb40ff3d6: "99d_yash_d", // 3020944342
     0xb41742bb: "95a_dog_s02_07", // 3021423291
     0xb41866dc: "0334_baker", // 3021498076
+    0xb41d4a4b: "npc_16162", // 3021818443
     0xb42de60c: "95_s04_aowei", // 3022906892
     0xb43f936e: "0209a_adjudicator", // 3024065390
     0xb4821e6d: "npc_28014", // 3028426349
     0xb49b577b: "99f_wayne_01", // 3030079355
     0xb4b984bd: "1646_froderico", // 3032057021
     0xb4e7f26c: "14_eva", // 3035099756
+    0xb4faf266: "npc_16185", // 3036344934
     0xb50ffa6a: "09a_gauss", // 3037723242
+    0xb5389851: "npc_16085", // 3040385105
     0xb542289c: "npc_04630", // 3041011868
     0xb5782b03: "99e_morgaine_p9", // 3044551427
     0xb59ab42c: "0332_furrier02", // 3046814764
@@ -1057,6 +1183,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xb5c36cc7: "1676_adjudicator3", // 3049483463
     0xb5d5be51: "npc_18068", // 3050683985
     0xb5dbcd97: "09a_josephine_rescue", // 3051081111
+    0xb5df207c: "npc_16062", // 3051298940
     0xb5e2ccdc: "99g_morgaine_06", // 3051539676
     0xb61336a9: "npc_18035", // 3054712489
     0xb621d426: "08_artificerlong_01", // 3055670310
@@ -1070,8 +1197,10 @@ var hashNPCDataNPCId = map[uint32]string{
     0xb7663804: "9903d_msq_emile", // 3076929540
     0xb8062d5b: "13a_monsterhunter_02", // 3087412571
     0xb833b479: "1614_guard", // 3090396281
+    0xb8c220b6: "npc_16037", // 3099730102
     0xb8d5cc1d: "09a_morgaine_eg", // 3101019165
     0xb8e248cb: "99f_sun_01", // 3101837515
+    0xb9004a81: "npc_16137", // 3103804033
     0xb9153275: "9901_msq_yonas", // 3105174133
     0xb92c5bc2: "1641_eudoxia", // 3106692034
     0xb9371bcf: "99g_adiana_01", // 3107396559
@@ -1097,18 +1226,22 @@ var hashNPCDataNPCId = map[uint32]string{
     0xbc474e11: "99d_yonas_g", // 3158789649
     0xbc4e4a73: "09a_kievan", // 3159247475
     0xbc63f27a: "npc_18064", // 3160666746
+    0xbc8ed47a: "npc_16089", // 3163477114
     0xbcbbfdbb: "99b_sun_p4", // 3166436795
     0xbcce6728: "99e_morgaine_p5", // 3167643432
     0xbd345246: "npc_28018", // 3174322758
     0xbd49451a: "1438_cultist_generic_03_01", // 3175695642
+    0xbd4cbe4d: "npc_16189", // 3175923277
     0xbd864b3c: "09a_agent_marauder_f", // 3179694908
     0xbdb874e8: "9909_msq_aevillager3", // 3182982376
     0xbdb9bffd: "99d_yash_h", // 3183067133
     0xbde4b829: "9402_conman", // 3185883177
+    0xbe6d8e98: "npc_16133", // 3194850968
     0xbf809cfb: "1225_giacomo_ww", // 3212877051
     0xbf8bf9ab: "1124_pierreauguste", // 3213621675
     0xbf8f8cd2: "99f_sun_05", // 3213855954
     0xbfa57a82: "npc_18039", // 3215293058
+    0xbfafe4af: "npc_16033", // 3215975599
     0xbfc8b889: "99e_sun_p8", // 3217602697
     0xbfc8eaa0: "95_daichicamp_p01", // 3217615520
     0xc000dd56: "09a_fionn", // 3221282134
@@ -1128,34 +1261,43 @@ var hashNPCDataNPCId = map[uint32]string{
     0xc2095e4b: "9205_blademaster", // 3255393867
     0xc213ab95: "1416_warden", // 3256069013
     0xc21682d7: "9510_eynonvoyle_s01_01", // 3256255191
+    0xc23fa8c7: "npc_16084", // 3258951879
     0xc245180a: "npc_04631", // 3259308042
     0xc24f8ab1: "1602_crassus_settlement", // 3259992753
     0xc268150c: "0827_bardroy_01", // 3261601036
     0xc27f1b95: "99e_morgaine_p8", // 3263110037
     0xc288d39e: "1428_cultdaughter_01", // 3263746974
     0xc2c407ef: "9513_amis_s01_01", // 3267626991
+    0xc2d810ea: "npc_16063", // 3268940010
     0xc2f23781: "0405a_artificerpetrowski_02", // 3270653825
     0xc308c340: "99d_yash_e", // 3272131392
     0xc310722d: "95a_dog_s02_06", // 3272634925
+    0xc31a7add: "npc_16163", // 3273292509
     0xc3852efb: "npc_28015", // 3280285435
     0xc39bd647: "0309_adjudicator", // 3281770055
     0xc39c67ed: "99f_wayne_00", // 3281807341
     0xc3b8f083: "1127_harunobu2", // 3283677315
     0xc3da0886: "06_outfitter", // 3285846150
+    0xc3fdc2f0: "npc_16184", // 3288187632
     0xc43051e5: "1107_commander", // 3291501029
     0xc463d910: "wf_tour_2", // 3294877968
     0xc4650759: "99d_yash_a", // 3294955353
+    0xc477bec4: "npc_16167", // 3296181956
     0xc47db634: "95a_dog_s02_02", // 3296572980
+    0xc49006e9: "npc_16180", // 3297773289
     0xc4aedf8f: "12_alchemisttuit", // 3299794831
     0xc4b37b3b: "95_s04_skye_p02i", // 3300096827
+    0xc4e8eae2: "npc_28011", // 3303598818
     0xc528dc13: "npc_04635", // 3307789331
     0xc52cd681: "c10a_nekumanesh", // 3308050049
     0xc532aaa8: "03_giri", // 3308432040
+    0xc5526cde: "npc_16080", // 3310513374
     0xc56eb941: "99a_haplesshowe01", // 3312367937
     0xc575f647: "1109_adjudicator", // 3312842311
     0xc5792a9d: "09a_artemis_ep", // 3313052317
     0xc5883853: "99g_morgaine_03", // 3314038867
     0xc5b4be54: "12_chanduiyer", // 3316956756
+    0xc5b5d4f3: "npc_16067", // 3317028083
     0xc5e3fe58: "01_graceww_03", // 3320053336
     0xc5e63b5d: "13a_architect_01", // 3320200029
     0xc5f3fbd4: "9817_mersha", // 3321101268
@@ -1179,6 +1321,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xc875288d: "1662_rima", // 3363121293
     0xc888bc44: "99f_sun_04", // 3364404292
     0xc8a24a14: "npc_18038", // 3366078996
+    0xc8a8d439: "npc_16032", // 3366507577
     0xc8af1a7b: "9208_shaman", // 3366918779
     0xc8b9cfb2: "1036_wallywiddershins", // 3367620530
     0xc8cf881f: "99e_sun_p9", // 3369043999
@@ -1186,16 +1329,19 @@ var hashNPCDataNPCId = map[uint32]string{
     0xc93932ca: "1002_magistrate", // 3375968970
     0xc94c9f4b: "99c_ruxandracelrau", // 3377241931
     0xc9583abf: "12_youngegeiser", // 3378002623
+    0xc96abe0e: "npc_16132", // 3379215886
     0xc96fbc6b: "1657_tamouthis", // 3379543147
     0xc98243d2: "12_flcrier2", // 3380757458
     0xc9aeab29: "0323_innkeep", // 3383667497
     0xc9ec34ff: "95_s04_mordredguard2_p01", // 3387700479
     0xca3020df: "1685_acario", // 3392151775
+    0xca4b8edb: "npc_16188", // 3393949403
     0xca6bd057: "99e_galahad_p3a", // 3396063319
     0xcb407e87: "99d_yonas_f", // 3410001543
     0xcb5fd26a: "09a_trahern_tav", // 3412054634
     0xcb64c2ec: "npc_18065", // 3412378348
     0xcb67ee44: "0222a_innkeep", // 3412586052
+    0xcb89e4ec: "npc_16088", // 3414811884
     0xcb93e75c: "95a_zander_s02_01", // 3415467868
     0xcbc957be: "99e_morgaine_p4", // 3418970046
     0xcbed54fa: "1005_artificer", // 3421328634
@@ -1210,6 +1356,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xcd70f12e: "08_rong", // 3446731054
     0xcd7793ef: "10_flcrier2", // 3447165935
     0xcd90678f: "0208_alchemist", // 3448792975
+    0xce077a17: "npc_16136", // 3456596503
     0xce5fac5f: "0724_fisher", // 3462376543
     0xce94e5b9: "9809_covenantguard_m", // 3465864633
     0xcea3369d: "0718_ranger_03", // 3466802845
@@ -1217,6 +1364,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xcec86fe2: "99g_bonesplitter_01", // 3469242338
     0xcf011dcd: "13a_monsterhunter_03", // 3472956877
     0xcf27e8e9: "9821_syndicateguard_f", // 3475499241
+    0xcfc51020: "npc_16036", // 3485798432
     0xcfd93ac5: "0405a_artificerpetrowski", // 3487120069
     0xd006908d: "99d_jamessexton_a", // 3490091149
     0xd02dc77d: "09a_manmosu_sd", // 3492661117
@@ -1228,6 +1376,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xd122f813: "7504_overseer", // 3508729875
     0xd13ffb2e: "1599_nekumanesh_2", // 3510631214
     0xd1ad3970: "npc_04293", // 3517790576
+    0xd1b3e578: "npc_16022", // 3518227832
     0xd1b97b55: "npc_18028", // 3518593877
     0xd1c67b03: "13a_antiquarian_02", // 3519445763
     0xd1e20803: "09a_yoon_a", // 3521251331
@@ -1235,10 +1384,12 @@ var hashNPCDataNPCId = map[uint32]string{
     0xd2449d79: "12_percillawallen_01", // 3527712121
     0xd256d655: "1674_commander3", // 3528906325
     0xd28a60d3: "06_nessaharrower05", // 3532284115
+    0xd292d5ad: "npc_16098", // 3532838317
     0xd29472d8: "1652_lysandra", // 3532944088
     0xd2b94c2e: "99e_morgaine_p11", // 3535359022
     0xd2c1910c: "c10a_rowan", // 3535900940
     0xd3285391: "npc_28009", // 3542635409
+    0xd350bf9a: "npc_16198", // 3545284506
     0xd3ecd98d: "99d_juditheowens_b", // 3555514765
     0xd4882b5e: "9403_firstwolf1", // 3565693790
     0xd50d54b3: "99e_yash_p1", // 3574420659
@@ -1262,6 +1413,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xd6c0fd69: "npc_04297", // 3602972009
     0xd6c21168: "06_medea02", // 3603042664
     0xd6c2e7e9: "1505_artificer", // 3603097577
+    0xd6de2161: "npc_16026", // 3604881761
     0xd6f0fc2c: "1310_barkeep", // 3606117420
     0xd72ce58f: "06_gideonstormsbane01", // 3610043791
     0xd755b8f3: "99c_galahad_b", // 3612719347
@@ -1280,23 +1432,30 @@ var hashNPCDataNPCId = map[uint32]string{
     0xd9495686: "1625_ghazi_p7", // 3645462150
     0xd9828387: "99e_adiana", // 3649209223
     0xd9f32467: "0331_tracker", // 3656590439
+    0xda014b9c: "npc_16173", // 3657517980
     0xda0b39d1: "99f_empress_02", // 3658168785
     0xda3637af: "95_s04_skye_p06", // 3660986287
     0xda5395f5: "0923_fisher", // 3662910965
     0xda607407: "08_gwendolyn", // 3663754247
     0xda8ab0b6: "99b_galahad_p6", // 3666522294
     0xdac66743: "1658_mihri", // 3670435651
+    0xdae6f3b1: "npc_16194", // 3672568753
     0xdaf04e01: "reekwater_dungeon_scylla_03", // 3673181697
+    0xdb249986: "npc_16094", // 3676608902
     0xdb3b0991: "08_zuma", // 3678079377
     0xdb73a023: "99g_qasim", // 3681787939
+    0xdbc321ab: "npc_16073", // 3686998443
+    0xdc495d9f: "npc_16090", // 3695795615
     0xdc4a8802: "1342_bandmember_02", // 3695872002
     0xdc64f93a: "1644_nesse", // 3697604922
     0xdc929504: "1022_innkeep", // 3700593924
     0xdca8f810: "1618_caeso", // 3702061072
+    0xdcaee5b2: "npc_16077", // 3702449586
     0xdcbdedda: "1034_navigator", // 3703434714
     0xdcf0de54: "c10a_wally", // 3706773076
     0xdd0a6bb0: "12_mb_moira_01", // 3708447664
     0xdd5bf3b6: "95_s04_skye_p02", // 3713790902
+    0xdd8b37a8: "npc_16190", // 3716888488
     0xddc86cd9: "1627_mevia", // 3720899801
     0xdde774af: "99b_galahad_p2", // 3722933423
     0xddf3dba3: "npc_28001", // 3723746211
@@ -1315,6 +1474,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xdf5ce25d: "ef_tour_1", // 3747406429
     0xdf62f367: "npc_18020", // 3747804007
     0xdfa5d8b8: "9501_grace_s01_04", // 3752188088
+    0xe0015394: "npc_16202", // 3758183316
     0xe01154ce: "03_kojo", // 3759232206
     0xe02e6276: "1605_akila_coronation", // 3761136246
     0xe049912f: "npc_18055", // 3762917679
@@ -1347,6 +1507,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xe444b805: "99f_liang_05", // 3829708805
     0xe44e54ca: "95_s04_dog_p04", // 3830338762
     0xe4e6c89c: "1424_fisher", // 3840329884
+    0xe4e843e3: "npc_16006", // 3840426979
     0xe4f5dc5d: "0207_commander", // 3841317981
     0xe549aa33: "09a_adjudicator", // 3846810163
     0xe56e95f3: "9826_astrid", // 3849229811
@@ -1367,6 +1528,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xe80ab6c9: "0612_stillwaterrose_p01", // 3893016265
     0xe815c915: "1612_andrea", // 3893741845
     0xe83165de: "0726_mararosa", // 3895551454
+    0xe837291e: "npc_16153", // 3895929118
     0xe8468b2a: "95a_sharif_s02_06", // 3896937258
     0xe8513d93: "dungeon_cutlasskeys00_mariner_00", // 3897638291
     0xe8893567: "7506_spawn", // 3901306215
@@ -1380,6 +1542,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xe9981a81: "99b_grace_p2", // 3919059585
     0xe99be308: "1605_akila_marcella", // 3919307528
     0xe99fe10c: "9815_marauderguard_f", // 3919569164
+    0xe9f54329: "npc_16053", // 3925164841
     0xe9ffdd04: "npc_18059", // 3925859588
     0xea2cf54a: "1011_stranger", // 3928814922
     0xea3955fc: "npc_18004", // 3929626108
@@ -1410,6 +1573,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xee4243c9: "0411a_williamheron_01", // 3997320137
     0xee6389d5: "95_s04_quam_p01", // 3999500757
     0xef2b4f33: "95a_sharif_s02_02", // 4012592947
+    0xef5aed07: "npc_16157", // 4015713543
     0xef67cc2b: "0232a_naturalist_3", // 4016557099
     0xef771ada: "95_s04_shen_p02", // 4017560282
     0xef96f4e8: "99b_yonas_p9", // 4019647720
@@ -1418,7 +1582,9 @@ var hashNPCDataNPCId = map[uint32]string{
     0xf07a5924: "1408_alchemist", // 4034550052
     0xf0e4ec45: "npc_18049", // 4041534533
     0xf0edc232: "12_eliasderit", // 4042113586
+    0xf0ee7268: "npc_16043", // 4042158696
     0xf1245679: "npc_20007", // 4045690489
+    0xf12c185f: "npc_16143", // 4046198879
     0xf1304fc8: "12_cemalqadir", // 4046475208
     0xf133df12: "0234a_mourner_2", // 4046708498
     0xf1a2d5a5: "13a_primrose_00", // 4053980581
@@ -1445,12 +1611,14 @@ var hashNPCDataNPCId = map[uint32]string{
     0xf615703c: "0699_barkimedes_a", // 4128600124
     0xf6307e72: "95a_sharif_s02_12", // 4130373234
     0xf6337032: "95_s04_elsa_p02", // 4130566194
+    0xf641dc46: "npc_16147", // 4131511366
     0xf6448252: "ew_tour_2", // 4131684946
     0xf6499260: "npc_20003", // 4132016736
     0xf6546769: "03_hotspur_c", // 4132726633
     0xf6d032a7: "wf_rally_1", // 4140839591
     0xf6f248cc: "1409_adjudicator", // 4143073484
     0xf73964fa: "ew_rally_2", // 4147733754
+    0xf783b671: "npc_16047", // 4152604273
     0xf7cf01a9: "0808_alchemist", // 4157538729
     0xf7eeaae9: "0422_innkeep", // 4159613673
     0xf9036969: "99d_galahad_f", // 4177750377
@@ -1467,6 +1635,7 @@ var hashNPCDataNPCId = map[uint32]string{
     0xfa67049c: "0312_watcher", // 4201055388
     0xfa870c81: "12_eddayonkers", // 4203154561
     0xfa942896: "npc_18018", // 4204013718
+    0xfa9eb6bb: "npc_16012", // 4204705467
     0xfae4a17e: "09a_mysteriousaxe", // 4209287550
     0xfae8037f: "9503_dog_s01_03", // 4209509247
     0xfb35b4c5: "1349_partyguest_05", // 4214600901

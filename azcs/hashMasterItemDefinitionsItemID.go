@@ -4261,6 +4261,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x17a5e907: "heavyhead_warscarredfaceplatet5", // 396749063
     0x17aad965: "lighthands_drowneddrunkt5", // 397072741
     0x17aaeeb6: "mediumhands_leatherdropt5_int_sandstorm_leg", // 397078198
+    0x17ac50a1: "17zq_lefteyes", // 397168801
     0x17ac510f: "scarab_str_2hgreatswordt5", // 397168911
     0x17ace958: "mediumfeet_syndicaterank6_2_scholar", // 397207896
     0x17aed24b: "lightfeet_trial_s2_sharift5_foccon", // 397333067
@@ -5196,6 +5197,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x1c9e1100: "2hstafflife_sporelight", // 480121088
     0x1ca0dc76: "2hblunderbuss_syndicaterank6", // 480304246
     0x1ca1d16e: "dwellingt1", // 480366958
+    0x1ca23f67: "17zq_prisonkey", // 480395111
     0x1ca401f6: "ringdropt5_foc_sandstorm_leg", // 480510454
     0x1ca52b06: "omega_mediumlegs_noarmor", // 480586502
     0x1ca7244a: "heavyfeet_bs_boss_mutt5_600", // 480715850
@@ -7094,6 +7096,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x26e2d179: "2hstafffire_blackfiret4_v2", // 652398969
     0x26e3f568: "0831_0107_filledazothreceiver", // 652473704
     0x26e4ba43: "heavyfeet_syndicaterank5", // 652524099
+    0x26e55306: "17zq_everardamulet", // 652563206
     0x26e62309: "amulett5_woodgrain", // 652616457
     0x26e6842a: "skin_legs_darkfae_2", // 652641322
     0x26eb043c: "owbrewardcontainerbonus_naga", // 652936252
@@ -8165,6 +8168,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x2ccb2596: "mediumchest_nightveil2025_gs750", // 751510934
     0x2ccbf411: "lighthands_flxpac_crafteddungeon8t5", // 751563793
     0x2cd08891: "omega_mediumhead_scholar_622", // 751863953
+    0x2cd1f9fc: "reekwaterrandfocusedcache", // 751958524
     0x2cd30ff9: "1hrapier_grimluckt3_v2", // 752029689
     0x2cd32b0d: "kt_undead_bastion_40207_mi_ironcompass", // 752036621
     0x2cd3a9d4: "heavylegs_drowned1t5", // 752069076
@@ -8790,6 +8794,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x302bf4b6: "mediumhands_summernew675t5", // 808187062
     0x302cb9ae: "1hlongsword_flxpac_crafteddungeon4t4", // 808237486
     0x302d297a: "amuletrubyt3", // 808266106
+    0x302daab3: "17zq_outerringkey", // 808299187
     0x303015e7: "influencerewardcontainerl47", // 808457703
     0x30301f6c: "lightfeet_flxpac_crafteddungeon6t5", // 808460140
     0x303145e4: "kt_corrupted_fort_weaving_01_40401_mi_aeternumsalt", // 808535524
@@ -11719,6 +11724,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x406c57ee: "heavyheadat2", // 1080842222
     0x40740b0f: "infix_tenacity_mediumfeet", // 1081346831
     0x40746196: "heavyhands_covenantrank6_2_ranger", // 1081368982
+    0x4076a789: "17zq_middleringkey", // 1081517961
     0x4076dadd: "questrewardarmorl2", // 1081531101
     0x4076ef98: "flxpac_1hgauntletvoid_so_mutextra_t5", // 1081536408
     0x407831d9: "crx_reward_lightfemvictoriant2_head", // 1081618905
@@ -15209,6 +15215,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x53a44523: "2hblunderbuss_visiont5", // 1403274531
     0x53a729a7: "fishingmackerellarget1", // 1403464103
     0x53a91dda: "crowns_t0", // 1403592154
+    0x53a948b2: "17zq_silverchalice", // 1403603122
     0x53aa69f6: "heavyfeet_covenantrank4", // 1403677174
     0x53aca54e: "skin_chest_s6_rank1_lbscore_depths", // 1403823438
     0x53ad15ba: "runehereticsfallt2", // 1403852218
@@ -15377,6 +15384,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x5488bcf0: "heavyfeet_marauderrank3_sage_v2", // 1418247408
     0x5488d558: "claimt1_60m", // 1418253656
     0x54891043: "skin_chest_covenantinquisitort5_box", // 1418268739
+    0x548bb8a1: "17zq_lionberries", // 1418442913
     0x548e1ddc: "mediumlegs_covenantrank6_soldier", // 1418599900
     0x548ea58f: "inquisitor_warden_shield", // 1418634639
     0x548f789a: "omega_ring_ranger_602_1", // 1418688666
@@ -17833,6 +17841,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x624399de: "skin_covenantlightt6_box", // 1648597470
     0x62471806: "1hroundshield_worldevent_s1_t5", // 1648826374
     0x624a5730: "mediumchest_earthengraspt5_v2", // 1649039152
+    0x624b5dfd: "17zq_innerringkey", // 1649106429
     0x624b6317: "0205_0102_refinedbalefire", // 1649107735
     0x624d15ff: "2hfirestaff_marauderrank2_v2", // 1649219071
     0x6250201d: "lightfeet_trial_s2_sharift5_foc", // 1649418269
@@ -19266,6 +19275,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x6a33407d: "heavyhead_maraudert5", // 1781743741
     0x6a34dd82: "1hlongsword_maraudergroundbreakerst3", // 1781849474
     0x6a35644e: "rewardpostcapminingt1", // 1781883982
+    0x6a3701f7: "17zq_devilstongue", // 1781989879
     0x6a3751ea: "moonstonecutt1", // 1782010346
     0x6a378b92: "skin_chest_rank2_lbscore_forge", // 1782025106
     0x6a38149b: "questreward_msq2eg_knightring", // 1782060187
@@ -20511,6 +20521,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x711825cf: "omega_mediumfeet_sentry_625", // 1897407951
     0x711844a1: "1hthrowingaxeangryeartht2", // 1897415841
     0x71188898: "2hstafflifedynastyelitet5", // 1897433240
+    0x7118eb9e: "17zq_sleepingjuice", // 1897458590
     0x71192b88: "workorder_faction_provisions03_t1", // 1897474952
     0x711a0603: "scrapextractleathert51", // 1897530883
     0x711ae4fd: "sorrowthorn", // 1897587965
@@ -22992,6 +23003,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x7f38012c: "scarab_int_2hgreatswordt52", // 2134376748
     0x7f3b0223: "1htowershield_worldeventpve_s7", // 2134573603
     0x7f3e4d74: "skin_feet_egyptiangods_4", // 2134789492
+    0x7f404463: "17zq_carmillacrest", // 2134918243
     0x7f40666c: "1hswordinvasiont5", // 2134926956
     0x7f40e979: "lightlegs_covenantrank1_scholar_v2", // 2134960505
     0x7f4167a3: "fm_loot_item_19_11", // 2134992803
@@ -28613,6 +28625,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0x9e0aeca5: "2hlifestaff_covenantrank6_2", // 2651516069
     0x9e0aeecb: "1hroundshieldharbingert5", // 2651516619
     0x9e107fa9: "perfectsalvage_2helementalstaff_firet5", // 2651881385
+    0x9e13a5cb: "17zq_sleepingjuice_workorder", // 2652087755
     0x9e13cd45: "lightfeet_syndicaterank5_brigand", // 2652097861
     0x9e143967: "artifact_nhnewweaponbowt5", // 2652125543
     0x9e148d5a: "omega_box_armor_sage_617_light", // 2652147034
@@ -30694,6 +30707,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xa9bbf5c7: "soldierarchetypehead", // 2847667655
     0xa9bc84b6: "playtest_lighthands_ranger_t5", // 2847704246
     0xa9c1a4a3: "playtest_lightfeet_soldier_t2", // 2848040099
+    0xa9c1fb2d: "17zq_maramarmap", // 2848062253
     0xa9c289f1: "1hthrowingaxepvpreplicat4", // 2848098801
     0xa9c47e65: "skin_hercynecompletion_chest", // 2848226917
     0xa9c689fe: "rewardcontainercorruptedl12", // 2848360958
@@ -30840,6 +30854,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xaabe5c38: "heavyhead_covenantrank1", // 2864602168
     0xaabe6381: "perfectsalvage_medium_ele_chestt5", // 2864604033
     0xaabffc0a: "skin_chest_s4_rank2_lb_sirenqueen", // 2864708618
+    0xaac39018: "17zq_upyrichor", // 2864943128
     0xaac550bf: "1hlongsword_flxpac_crafteddungeon2t3", // 2865057983
     0xaac691bb: "2hwarhammer_duskbringert5_v2", // 2865140155
     0xaac86e93: "shard_foc_heavyhead_platet52", // 2865262227
@@ -32109,6 +32124,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xb1a0b513: "lighthead_doomspeakershelmt5_v2", // 2980099347
     0xb1a0fd84: "1hgauntletvoid_covenantrank6", // 2980117892
     0xb1a1c7be: "heavychest_platedropt2", // 2980169662
+    0xb1a245f2: "17zq_feastsupplies", // 2980201970
     0xb1a2c9c5: "lighthead_covenantrank4_occultist", // 2980235717
     0xb1a7d833: "skin_chest_s9_rank1_lbscore_lazarusinstrumentality", // 2980567091
     0xb1a7e0cb: "schematic_house_housingitem_storage_t3_settler", // 2980569291
@@ -34537,6 +34553,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xbf4a1f17: "heavyhead_arenalost1t4", // 3209305879
     0xbf505f1a: "1hflail_taiyi", // 3209715482
     0xbf544b1f: "shard_con_amuletjaspert5", // 3209972511
+    0xbf562641: "reekwaterrandelementallychargedcache", // 3210094145
     0xbf56ad7c: "omega_lighthands_scholar_617_2", // 3210128764
     0xbf59493f: "omega_lighthead_scholar_622_2", // 3210299711
     0xbf5d56f6: "lightfeet_slots3_pvpt5", // 3210565366
@@ -36502,6 +36519,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xca042e84: "battleroyale_heavychest_legendary", // 3389271684
     0xca04d063: "darknessrewardcontainermajor1l8", // 3389313123
     0xca06ef2f: "lightchest_corrupted1t2", // 3389452079
+    0xca0a1f31: "17zq_sunkey", // 3389660977
     0xca0be61f: "lumberjackstokent1", // 3389777439
     0xca0cd0ed: "heavyhands_tempestuousgauntletst5", // 3389837549
     0xca0cfacb: "mediumlegs_pvp_prestiget3", // 3389848267
@@ -38845,6 +38863,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xd725eb94: "lightlegs_doubloonshopt5", // 3609586580
     0xd726b75f: "2hstafffire_ancientfirebrandt2_v2", // 3609638751
     0xd7284c66: "mediumlegs_dungeon1t3", // 3609742438
+    0xd728b311: "17zq_lunacitekey", // 3609768721
     0xd72a7877: "head_musketeert5", // 3609884791
     0xd72b3a54: "heavyfeet_dimensionaltetherpve_t5", // 3609934420
     0xd72c6f42: "mediumlegs_heartypants", // 3610013506
@@ -38915,6 +38934,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xd78838e0: "influencerewardcontainerl49", // 3616028896
     0xd7899ea8: "lighthands_arenalost1t4", // 3616120488
     0xd78abbff: "mtx_1hhatchet_barbarian", // 3616193535
+    0xd78e62bb: "reekwaterrandtenacitycache", // 3616432827
     0xd78f02ce: "mediumfeet_syndicaterank4_soldier_v2", // 3616473806
     0xd78f88a0: "artifact_nhweaponrshieldt5_gs600", // 3616508064
     0xd790cdec: "skin_hands_medievalhistoric_darkhorns", // 3616591340
@@ -41095,6 +41115,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xe39571aa: "2hmusket_faeforgedmuskett5", // 3818221994
     0xe39709ab: "skin_head_hallowmaskskull", // 3818326443
     0xe397aa3f: "artifact_set2_2hgreataxe", // 3818367551
+    0xe397f709: "17zq_venomglands", // 3818387209
     0xe3986f38: "1hthrowingaxe_semblanceofordert3", // 3818417976
     0xe399c967: "darknessrewardcontainerminor1l34", // 3818506599
     0xe39b1b00: "2hwarhammer_swarmbustert5_v2", // 3818593024
@@ -42886,6 +42907,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xed26e80b: "schematic_house_housingitem_settler_armoire01_c", // 3978749963
     0xed272df0: "1hrapiercrafteddungeon8t5", // 3978767856
     0xed27d7d7: "2hspear_shortstickt5_v2", // 3978811351
+    0xed28c4b0: "17zq_galbriondoorkey", // 3978871984
     0xed2cc5f2: "1hgauntletvoid_wraithkeepert4_v2", // 3979134450
     0xed330578: "playtest_amulet_ranger_t5_585", // 3979543928
     0xed333f7b: "hands_courtier1t4", // 3979558779
@@ -44987,6 +45009,7 @@ var hashMasterItemDefinitionsItemID = map[uint32]string{
     0xf8ee3621: "earring_etherealt4", // 4176360993
     0xf8efb45a: "jesterhat_box", // 4176458842
     0xf8efe0a0: "head_courtier2t2", // 4176470176
+    0xf8f0b28a: "17zq_staffdivination", // 4176523914
     0xf8f0fe25: "playtest_heavyfeet_sentry_t5_700", // 4176543269
     0xf8f12dba: "2hwarhammer_theflattenert3", // 4176555450
     0xf8f29a38: "2hmusket_dungeon13_mountaineer", // 4176648760

@@ -9,6 +9,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x00b78b9e: "topic_17_nighthaven_title_18_13", // 12028830
     0x00f2baab: "00_aeternum_title_14_01", // 15907499
     0x01166a2d: "topic_17_nighthaven_title_12_02", // 18246189
+    0x013c62c7: "17_zqu_title_04_01", // 20734663
     0x01401912: "06_windsward_title_05_04", // 20977938
     0x0161de9e: "elysianwilds_title_01_01", // 23191198
     0x018e14c0: "03_greatcleave_title_10_02", // 26088640
@@ -25,12 +26,14 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x02a5c737: "topic_17_nighthaven_title_15_05", // 44418871
     0x0305c01c: "tales_of_brimstone_sands_title_13_24", // 50708508
     0x030e7025: "tales_of_brimstone_sands_chapter_14", // 51277861
+    0x032dfcb5: "17_zqb_title_02_03", // 53345461
     0x034117b1: "00_aeternum_title_13_06", // 54597553
     0x0389199b: "02_brightwood_title_06_05", // 59316635
     0x03919c6a: "hunterscabin_title_01_05", // 59874410
     0x03b5801a: "topic_17_nighthaven_title_03_15", // 62226458
     0x04017d7d: "wildmancutlasskeys_title_01_04", // 67206525
     0x042cd3a8: "00_aeternum_title_13_02", // 70046632
+    0x044038ac: "17_zqb_title_02_07", // 71317676
     0x0463b43c: "tales_of_brimstone_sands_chapter_10", // 73643068
     0x04680405: "tales_of_brimstone_sands_title_13_20", // 73925637
     0x04ab7877: "11_mourningdale_title_01_01", // 78346359
@@ -41,6 +44,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x053c9485: "00_aeternum_title_05_12", // 87856261
     0x055effb6: "tales_of_brimstone_sands_title_11_03", // 90111926
     0x05c8032e: "topic_17_nighthaven_title_15_01", // 96994094
+    0x05e20bc4: "17_zqu_title_03_02", // 98700228
     0x060c1a87: "elysianwilds_title_01_05", // 101456519
     0x064d4efc: "fisher_regent_title_01_02", // 105729788
     0x066f36a2: "10_cutlasskeys_chapter_02", // 107951778
@@ -139,6 +143,8 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x11f4b85f: "00_aeternum_title_10_06", // 301250655
     0x123b74e1: "11_mourningdale_chapter_03", // 305886433
     0x12471545: "00_aeternum_title_17_01", // 306648389
+    0x125eb48b: "17_zqb_chapter_05", // 308196491
+    0x12a11d93: "topic_17_zqu", // 312548755
     0x12b382ee: "topic_17_nighthaven_title_07_12", // 313754350
     0x12b6d61e: "backstorylore6", // 313972254
     0x12b91cc3: "topic_17_nighthaven_title_09_18", // 314121411
@@ -147,6 +153,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x1318fd70: "topic_17_nighthaven_title_03_09", // 320404848
     0x133bbb2e: "03_greatcleave_title_13_02", // 322681646
     0x13849fc5: "tales_of_brimstone_sands_title_09_01", // 327458757
+    0x1389cd29: "17_zqu_title_07_01", // 327798057
     0x13a30d4f: "tales_of_brimstone_sands_chapter_08", // 329452879
     0x13a3c5c3: "topic_17_nighthaven_title_11_02", // 329500099
     0x13c3c043: "15_restlessshore_title_08_01", // 331595843
@@ -155,6 +162,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x142e6163: "topic_weavers", // 338583907
     0x14434038: "winterconvergence_title_01_03", // 339951672
     0x144c832f: "tales_of_brimstone_sands_title_20_01", // 340558639
+    0x146fcc45: "17_zqu_chapter_08", // 342871109
     0x14744282: "04_everfall_title_16_02", // 343163522
     0x1486685e: "expedition_title_01_03", // 344352862
     0x1495b84c: "talesofexpeditions_title_10_01", // 345356364
@@ -163,6 +171,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x14e2c8b2: "09_firstlight_title_08_01", // 350406834
     0x14edc1ae: "deathandrebirthlore1d", // 351125934
     0x14fc52fa: "topic_talesofthesilvercrows", // 352080634
+    0x15337092: "17_zqb_chapter_01", // 355692690
     0x1556b0f8: "11_mourningdale_chapter_07", // 358002936
     0x1584e419: "topic_17_nighthaven_chapter_03", // 361030681
     0x1598e5aa: "topicsettlers", // 362341802
@@ -208,15 +217,18 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x1b288895: "05_reekwater_title_04_01", // 455641237
     0x1b4a61dd: "00_aeternum_title_05_06", // 457859549
     0x1b533107: "varangianknights_title_03_01", // 458436871
+    0x1b972c47: "17_zqb_title_08_02", // 462892103
     0x1be413f1: "tidebattle_title_01_03", // 467932145
     0x1bf3be72: "00_aeternum_chapter_27", // 468958834
     0x1c6294f1: "topic_17_nighthaven_title_09_10", // 476222705
     0x1c89d7e8: "tidebattle_title_01_07", // 478795752
     0x1c9e7a6b: "00_aeternum_chapter_23", // 480148075
+    0x1cfae85e: "17_zqb_title_08_06", // 486205534
     0x1d5589da: "tales_of_brimstone_sands_title_07_03", // 492145114
     0x1d6527ec: "99a_msq_soulwardenintro_title_02_02", // 493168620
     0x1d817810: "06_windsward_title_21_02", // 495024144
     0x1dc37542: "topic_17_nighthaven_title_03_01", // 499348802
+    0x1dd9806e: "17_zqu_chapter_04", // 500793454
     0x1e1fa02e: "09a_firstlight_title_05_02", // 505389102
     0x1e2b61ce: "talesofexpeditions_title_05_01", // 506159566
     0x1e315ed8: "inferiorman_title_01_10", // 506552024
@@ -260,6 +272,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x242b46ce: "06_windsward_title_03_04", // 606815950
     0x24414251: "04_everfall_chapter_18", // 608256593
     0x244671ec: "10_cutlasskeys_title_08_22", // 608596460
+    0x24573d1b: "17_zqu_title_02_01", // 609697051
     0x24740600: "twinfalls_title_02_03", // 611583488
     0x247d35f1: "topic_17_nighthaven_title_14_02", // 612185585
     0x24972af9: "talesofexpeditions_title_09_04", // 613886713
@@ -391,6 +404,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x36c4ef0a: "elysianwilds_chapter_01", // 918875914
     0x36c89a1f: "topic_17_nighthaven_title_17_02", // 919116319
     0x36e1426c: "03_greatcleave_title_09_03", // 920732268
+    0x36e292f5: "17_zqu_title_01_01", // 920818421
     0x372c4a99: "00_aeternum_title_11_01", // 925649561
     0x373834f4: "00_aeternum_title_24_04", // 926430452
     0x374ea3d1: "05_reekwater_title_10_06", // 927900625
@@ -516,6 +530,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x4ba0d015: "15_restlessshore_title_07_01", // 1268830229
     0x4bca4bb8: "topic_17_nighthaven_title_10_08", // 1271548856
     0x4be78f93: "tales_of_brimstone_sands_title_06_01", // 1273466771
+    0x4beadd7f: "17_zqu_title_08_01", // 1273683327
     0x4bf3f1fe: "tales_of_brimstone_sands_title_33_04", // 1274278398
     0x4c1752d4: "04_everfall_title_19_02", // 1276596948
     0x4c4ac42d: "06_windsward_title_15_01", // 1279968301
@@ -583,6 +598,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x553ee178: "15_restlessshore_chapter_08", // 1430184312
     0x55457ce0: "topic_thethingintheswamp", // 1430617312
     0x5546cb38: "topic_12_monarchsbluffs", // 1430702904
+    0x559ffafc: "17_zqb_title_03_01", // 1436547836
     0x55b46c43: "06_windsward_title_18_01a", // 1437887555
     0x55e76f95: "00_aeternum_title_27_01", // 1441230741
     0x56301fc8: "wildmancutlasskeys_chapter_01", // 1445994440
@@ -673,6 +689,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x61d3218a: "tradingpost_selltab", // 1641226634
     0x61fca598: "05_reekwater_title_11_04", // 1643947416
     0x62399fa7: "00_aeternum_title_22_01", // 1647943591
+    0x62410ace: "17_zqb_title_06_01", // 1648429774
     0x6251806e: "11_mourningdale_chapter_06", // 1649508462
     0x6283d48f: "topic_17_nighthaven_chapter_02", // 1652806799
     0x62d97661: "topic_17_nighthaven_title_07_17", // 1658418785
@@ -694,6 +711,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x64a4f555: "topic_17_nighthaven_title_11_03", // 1688532309
     0x65246edd: "madnessinthemaws_title_02_01", // 1696886493
     0x653c4477: "11_mourningdale_chapter_02", // 1698448503
+    0x6559841d: "17_zqb_chapter_04", // 1700365341
     0x6582ea42: "crafting_rarity", // 1703078466
     0x65b1e688: "backstorylore7", // 1706157704
     0x65b4b278: "topic_17_nighthaven_title_07_13", // 1706340984
@@ -739,12 +757,15 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x6a7fb5eb: "tales_of_brimstone_sands_chapter_01", // 1786754539
     0x6a864886: "06_windsward_title_21_03", // 1787185286
     0x6add9c63: "08_ebonscalereach_title_12_02", // 1792908387
+    0x6adeb0f8: "17_zqu_chapter_05", // 1792979192
     0x6b65a467: "topic_17_nighthaven_title_09_11", // 1801823335
     0x6b8ee77e: "tidebattle_title_01_06", // 1804527486
     0x6b994afd: "00_aeternum_chapter_22", // 1805208317
     0x6c08607e: "topic_17_nighthaven_title_09_15", // 1812488318
     0x6c4d514b: "00_aeternum_title_05_07", // 1817006411
+    0x6c901cd1: "17_zqb_title_08_03", // 1821383889
     0x6ce32367: "tidebattle_title_01_02", // 1826825063
+    0x6cefc836: "17_zqb_chapter_08", // 1827653686
     0x6cf48ee4: "00_aeternum_chapter_26", // 1827966692
     0x6d1271f2: "tales_of_brimstone_sands_chapter_05", // 1829925362
     0x6d2b0338: "tales_of_brimstone_sands_title_32_03", // 1831535416
@@ -752,6 +773,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x6d7df247: "12_monarchsbluffs_title_04_02", // 1836970567
     0x6da2640b: "04_everfall_title_18_01", // 1839358987
     0x6da981cd: "topic_17_nighthaven_title_03_04", // 1839825357
+    0x6db374e1: "17_zqu_chapter_01", // 1840477409
     0x6dbe8829: "outpost_weaversstation", // 1841203241
     0x6dcc54d9: "12_monarchsbluffs_title_18_03", // 1842107609
     0x6df032f1: "topic_99_msq", // 1844458225
@@ -783,6 +805,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x709cc886: "topic_bookofshadows", // 1889323142
     0x70cd4236: "06_windsward_chapter_18", // 1892500022
     0x70dd7f11: "topic_17_nighthaven_title_18_16", // 1893564177
+    0x70f4a520: "17_zqb_title_05_01", // 1895081248
     0x710b2a11: "elysianwilds_title_01_04", // 1896557073
     0x712aed9d: "06_windsward_title_05_01", // 1898638749
     0x7134f726: "expedition_title_02_02", // 1899296550
@@ -799,13 +822,16 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x7259cf20: "tales_of_brimstone_sands_title_11_02", // 1918488352
     0x727e9526: "topic_17_nighthaven_title_09_01", // 1920898342
     0x72d6ea0f: "08_ebonscalereach_title_04_02", // 1926687247
+    0x72e53b52: "17_zqu_title_03_03", // 1927625554
     0x73064deb: "wildmancutlasskeys_title_01_05", // 1929793003
     0x732be33e: "00_aeternum_title_13_03", // 1932256062
+    0x7347083a: "17_zqb_title_02_06", // 1934035002
     0x736484aa: "tales_of_brimstone_sands_chapter_11", // 1935967402
     0x736f3493: "tales_of_brimstone_sands_title_13_21", // 1936667795
     0x73df7495: "topic_17_nighthaven_title_03_10", // 1944024213
     0x7402f08a: "tales_of_brimstone_sands_title_13_25", // 1946349706
     0x740940b3: "tales_of_brimstone_sands_chapter_15", // 1946763443
+    0x742acc23: "17_zqb_title_02_02", // 1948961827
     0x743b9dda: "curseddoubloons_chapter_01", // 1950064090
     0x746b89f2: "wildmancutlasskeys_title_01_01", // 1953204722
     0x748e290d: "02_brightwood_title_06_04", // 1955473677
@@ -922,6 +948,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x82433067: "00_aeternum_title_05_05", // 2185441383
     0x82563d91: "topic_17_nighthaven_chapter_08", // 2186689937
     0x825a60bd: "varangianknights_title_03_02", // 2186961085
+    0x829e7dfd: "17_zqb_title_08_01", // 2191425021
     0x82faefc8: "00_aeternum_chapter_24", // 2197483464
     0x831c10de: "tales_of_brimstone_sands_chapter_07", // 2199654622
     0x831da3b9: "04_everfall_title_04_02", // 2199757753
@@ -929,6 +956,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x83403540: "06_windsward_title_08_01", // 2202023232
     0x839383f0: "madnessinthemaws_chapter_02", // 2207482864
     0x83a7e0e1: "topic_17_nighthaven_title_03_06", // 2208817377
+    0x83bd15cd: "17_zqu_chapter_03", // 2210207181
     0x83c235f5: "12_monarchsbluffs_title_18_01", // 2210543093
     0x83fc5977: "talesofexpeditions_title_02_01", // 2214353271
     0x8448a60d: "tales_of_brimstone_sands_title_32_05", // 2219353613
@@ -938,11 +966,13 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x848829aa: "06_windsward_title_21_01", // 2223516074
     0x848ffb13: "companies_siege", // 2224028435
     0x84ca24f8: "topic_17_nighthaven_title_03_02", // 2227840248
+    0x84d0d1d4: "17_zqu_chapter_07", // 2228277716
     0x85615b66: "topic_17_nighthaven_title_07_19", // 2237750118
     0x856bc54b: "topic_17_nighthaven_title_09_13", // 2238432587
     0x85808652: "tidebattle_title_01_04", // 2239792722
     0x85972bd1: "00_aeternum_chapter_20", // 2241276881
     0x85e9ad69: "11_mourningdale_chapter_08", // 2246684009
+    0x85f3b9e4: "17_zqb_title_08_05", // 2247342564
     0x864dc517: "13_weaversfen_title_07_02", // 2253243671
     0x868409be: "varangianknights_title_04_01", // 2256800190
     0x86a6c5ee: "threefactions_chapter_04", // 2259076590
@@ -982,6 +1012,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x8aca91f9: "15_restlessshore_title_08_02", // 2328531449
     0x8b2a0ff1: "madnessinthemaws_title_02_03", // 2334789617
     0x8b4ca3e3: "00_aeternum_chapter_28", // 2337055715
+    0x8b57e531: "17_zqb_chapter_06", // 2337793329
     0x8b70bdbd: "greatbridge_chapter_01", // 2339421629
     0x8bbad354: "topic_17_nighthaven_title_07_11", // 2344276820
     0x8bbf87a4: "backstorylore5", // 2344585124
@@ -990,6 +1021,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x8be071ba: "topic_17_nighthaven_chapter_04", // 2346742202
     0x8bf57c4c: "00_aeternum_title_05_09", // 2348121164
     0x8c36ca79: "tidebattle_title_01_08", // 2352401017
+    0x8c3a2128: "17_zqb_chapter_02", // 2352619816
     0x8c3ad03c: "varangianknights_title_11_01", // 2352664636
     0x8c58a2f2: "companies_territories", // 2354619122
     0x8c5fe142: "11_mourningdale_chapter_04", // 2355093826
@@ -1029,6 +1061,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x90f69f89: "00_aeternum_title_06_05", // 2432081801
     0x910fb78c: "10_cutlasskeys_title_08_15", // 2433726348
     0x9149f699: "talesofexpeditions_title_01_01", // 2437543577
+    0x91729854: "topic_17_zqb", // 2440206420
     0x917d3779: "09a_firstlight_title_01_02", // 2440902521
     0x9190cdfa: "tales_of_brimstone_sands_title_31_01", // 2442186234
     0x91a80c57: "04_everfall_title_07_02", // 2443709527
@@ -1114,7 +1147,9 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0x9c7a6a27: "topic_17_nighthaven_title_07_09", // 2625268263
     0x9c8c1a90: "00_aeternum_chapter_30", // 2626427536
     0x9cc15294: "topic_17_nighthaven_title_15_02", // 2629915284
+    0x9ceb5a7e: "17_zqu_title_03_01", // 2632669822
     0x9d258212: "00_aeternum_title_13_01", // 2636481042
+    0x9d496916: "17_zqb_title_02_04", // 2638833942
     0x9d6155bf: "tales_of_brimstone_sands_title_13_23", // 2640401855
     0x9d6ae586: "tales_of_brimstone_sands_chapter_13", // 2641028486
     0x9da229cd: "11_mourningdale_title_01_02", // 2644650445
@@ -1214,6 +1249,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xaaadc16a: "companies_overview", // 2863513962
     0xab1511cd: "hunterscabin_chapter_01", // 2870284749
     0xab1fa2a6: "topic_17_nighthaven_title_10_02", // 2870977190
+    0xab35aa4c: "17_zqu_title_06_01", // 2872420940
     0xab38f8a0: "tales_of_brimstone_sands_title_08_01", // 2872637600
     0xab49d199: "06_windsward_title_07_04", // 2873741721
     0xab61563e: "topic_azothtree", // 2875283006
@@ -1255,6 +1291,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xaf9df742: "crafting_stations", // 2946365250
     0xafc1cba5: "topic_17_nighthaven_title_17_01", // 2948713381
     0xafca8525: "topic_anonymousmanuscripts", // 2949285157
+    0xafebc34f: "17_zqu_title_01_02", // 2951463759
     0xb01d3a88: "04_everfall_title_06_01", // 2954705544
     0xb025fb25: "tales_of_brimstone_sands_title_30_02", // 2955279141
     0xb0384abb: "13_weaversfen_title_06_19", // 2956479163
@@ -1332,6 +1369,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xb963e16a: "topic_15_restlessshore", // 3110330730
     0xb96a00af: "12_monarchsbluffs_title_21_01", // 3110731951
     0xb97ac161: "00_aeternum_chapter_08", // 3111829857
+    0xb98005a2: "17_zqu_title_05_01", // 3112175010
     0xb98e0690: "13_weaversfen_title_06_15", // 3113092752
     0xb9aa0d48: "topic_17_nighthaven_title_13_02", // 3114929480
     0xb9ec793b: "topic_factionfest", // 3119282491
@@ -1438,6 +1476,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xc7f63a79: "06_windsward_title_16_02", // 3354802809
     0xc8242941: "00_aeternum_title_15_04", // 3357813057
     0xc830572c: "00_aeternum_title_20_01", // 3358611244
+    0xc848c245: "17_zqb_title_04_01", // 3360211525
     0xc8958fdf: "00_aeternum_title_09_05", // 3365244895
     0xc8b91ea7: "summermedleyfaire_chapter_04", // 3367575207
     0xc8d0beea: "topic_17_nighthaven_title_05_17", // 3369123562
@@ -1463,6 +1502,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xcbd956d9: "factionintro_covenant_chapter_01", // 3420018393
     0xcc32c87d: "06_windsward_chapter_23", // 3425880189
     0xcc52b606: "varangianknights_title_08_01", // 3427972614
+    0xcc96ab46: "17_zqb_title_03_02", // 3432426310
     0xccee3e2f: "00_aeternum_title_27_02", // 3438165551
     0xcd1e90c4: "topic_17_nighthaven_title_14_04", // 3441332420
     0xcd25d4d9: "10_cutlasskeys_title_08_24", // 3441808601
@@ -1508,6 +1548,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xd261fb06: "08_ebonscalereach_title_13_02", // 3529636614
     0xd2a981af: "15_restlessshore_title_07_02", // 3534324143
     0xd2de701f: "99a_msq_soulwardenintro_title_03_03", // 3537793055
+    0xd2e38cc5: "17_zqu_title_08_02", // 3538128069
     0xd2eede29: "tales_of_brimstone_sands_title_06_02", // 3538869801
     0xd32b4099: "topic_eastburn", // 3542827161
     0xd351e55c: "eastburn_title_01_05", // 3545359708
@@ -1545,6 +1586,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xd884e7ea: "outpost_firstlight", // 3632588778
     0xd8cfc8c2: "twinfalls_title_01_01", // 3637496002
     0xd8df2284: "08_ebonscalereach_title_06_02", // 3638502020
+    0xd8ecf3d9: "17_zqu_title_01_03", // 3639407577
     0xd8ef2340: "03_greatcleave_title_09_01", // 3639550784
     0xd8f43a35: "topic_talesofwinter", // 3639884341
     0xd9222bb5: "00_aeternum_title_11_03", // 3642895285
@@ -1558,6 +1600,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xda85f8c2: "00_aeternum_title_23_01", // 3666213058
     0xdace8dc2: "12_monarchsbluffs_chapter_17", // 3670969794
     0xdae25e17: "04_everfall_chapter_06", // 3672268311
+    0xdafd6dab: "17_zqb_title_07_01", // 3674041771
     0xdb1553a9: "15_restlessshore_title_09_04", // 3675607977
     0xdb232516: "06_windsward_title_07_01", // 3676513558
     0xdb3f5f9e: "08_ebonscalereach_chapter_12", // 3678363550
@@ -1674,6 +1717,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xe9658835: "topic_17_nighthaven_title_04_14", // 3915745333
     0xe98561f3: "00_aeternum_title_21_02", // 3917832691
     0xe9d42eab: "topic_17_nighthaven_title_18_15", // 3922996907
+    0xea4e5980: "17_zqb_title_02_05", // 3931003264
     0xea666529: "tales_of_brimstone_sands_title_13_22", // 3932579113
     0xea6dd510: "tales_of_brimstone_sands_chapter_12", // 3933066512
     0xeaa5195b: "11_mourningdale_title_01_03", // 3936688475
@@ -1698,6 +1742,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xecec21a2: "09a_firstlight_chapter_08", // 3974898082
     0xed001109: "tales_of_brimstone_sands_chapter_16", // 3976204553
     0xed0ba130: "tales_of_brimstone_sands_title_13_26", // 3976962352
+    0xed239d99: "17_zqb_title_02_01", // 3978534297
     0xed4f769d: "00_aeternum_title_13_04", // 3981407901
     0xed5b08f0: "00_aeternum_title_26_01", // 3982166256
     0xed62d848: "wildmancutlasskeys_title_01_02", // 3982678088
@@ -1741,6 +1786,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xf2901b47: "00_aeternum_chapter_21", // 4069530439
     0xf2986276: "00_aeternum_title_19_01", // 4070072950
     0xf2ee9dff: "11_mourningdale_chapter_09", // 4075724287
+    0xf2f48972: "17_zqb_title_08_04", // 4076112242
     0xf31cb770: "15_restlessshore_title_06_01", // 4078745456
     0xf34f969b: "tales_of_brimstone_sands_title_32_04", // 4082079387
     0xf35be8f6: "tales_of_brimstone_sands_title_07_01", // 4082886902
@@ -1749,11 +1795,13 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xf3c14aec: "combat_healing", // 4089531116
     0xf3cd146e: "topic_17_nighthaven_title_03_03", // 4090303598
     0xf3d4cdd9: "08_ebonscalereach_title_12_01", // 4090809817
+    0xf3d7e142: "17_zqu_chapter_06", // 4091011394
     0xf41b2048: "tales_of_brimstone_sands_chapter_06", // 4095418440
     0xf43dbf81: "09_firstlight_title_06_01", // 4097687425
     0xf474a3fd: "12_monarchsbluffs_title_04_01", // 4101284861
     0xf4a0d077: "topic_17_nighthaven_title_03_07", // 4104179831
     0xf4ab35b1: "04_everfall_title_18_02", // 4104861105
+    0xf4ba255b: "17_zqu_chapter_02", // 4105839963
     0xf4f6a348: "06_windsward_title_14_01", // 4109804360
     0xf50131c4: "topic_17_nighthaven_title_09_16", // 4110496196
     0xf50efb19: "backstorylore8", // 4111399705
@@ -1806,6 +1854,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xfac060f6: "topic_17_nighthaven_title_11_04", // 4206911734
     0xfaeca99e: "09_firstlight_title_08_03", // 4209813918
     0xfb31faef: "tidebattle_title_01_09", // 4214356719
+    0xfb3d11be: "17_zqb_chapter_03", // 4215083454
     0xfb5570e7: "99_msq_aeternum_chapter_2", // 4216680679
     0xfb58d1d4: "11_mourningdale_chapter_05", // 4216902100
     0xfb87b8ca: "topic_inferiorman", // 4219975882
@@ -1815,6 +1864,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xfc2d3f67: "madnessinthemaws_title_02_02", // 4230823783
     0xfc3515cd: "11_mourningdale_chapter_01", // 4231337421
     0xfc4b9375: "00_aeternum_chapter_29", // 4232811381
+    0xfc50d5a7: "17_zqb_chapter_07", // 4233156007
     0xfcb8b732: "backstorylore4", // 4239963954
     0xfcbde3c2: "topic_17_nighthaven_title_07_10", // 4240303042
     0xfce7412c: "topic_17_nighthaven_chapter_05", // 4243013932
@@ -1840,6 +1890,7 @@ var hashLoreDataLoreLoreID = map[uint32]string{
     0xff165715: "talesofwinter_chapter_03", // 4279654165
     0xff5acc16: "anonymousmanuscripts_title_05_01", // 4284140566
     0xff926d1f: "13_weaversfen_chapter_07", // 4287786271
+    0xff963277: "17_zqb_title_01_01", // 4288033399
     0xff98303b: "05_reekwater_title_11_03", // 4288163899
     0xffeea71e: "00_aeternum_title_25_01", // 4293830430
     0xfffad973: "00_aeternum_title_10_04", // 4294629747

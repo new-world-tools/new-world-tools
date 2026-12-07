@@ -152,6 +152,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x07040027: "1034_0201_motherocean_success", // 117702695
     0x07072f80: "pvpfaction+v2_34", // 117911424
     0x0710c83e: "craft_furnishinglowt3", // 118540350
+    0x07155111: "17_zqbs3_kidnaplost_footprints2_interact", // 118837521
     0x07160be0: "pvpfaction-v2_47", // 118885344
     0x07183396: "pvpfactionv2_46", // 119026582
     0x071a2c66: "1524_doubloona_interact", // 119155814
@@ -168,6 +169,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x07a73c43: "17dw_underworld_coin_unlocked_11", // 128400451
     0x07aeb864: "0325_0103_rl_02_success", // 128890980
     0x07b5b1f4: "04a_side03_03_ancienttalismans_success", // 129348084
+    0x07b77664: "17_zqbru4_statue_15_interact", // 129463908
     0x07ba1109: "faction++v2_10", // 129634569
     0x07bbc455: "99g_msq_sm_healally_moss_interact", // 129746005
     0x07d1a9b1: "1605_0501_miraclesmadness_success", // 131180977
@@ -192,6 +194,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x08649b25: "17dw_underworld_gate_unlocked_11", // 140811045
     0x0868bffe: "06a_ww_voicedlorenote_01a_interact", // 141082622
     0x0883315e: "war_initial_battle_token_reward", // 142815582
+    0x088c3022: "17_zqbs3_garielfrontofhouse_hint", // 143405090
     0x08947019: "1416_0301_northeast_success", // 143945753
     0x08a5fb39: "craft_jewelcraftingt52", // 145095481
     0x08b43a9f: "9932_0104_relicreclamation_success", // 146029215
@@ -226,6 +229,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x09eadc30: "17_msq_11_success", // 166386736
     0x09f3dae6: "cmission_success_gather_refinedt3_med", // 166976230
     0x09fa899b: "16_exp_glyphd_interact", // 167414171
+    0x09fab516: "17zq_innerring_interact", // 167425302
     0x0a045c21: "1524_doubloong_interact", // 168057889
     0x0a05335c: "pvpfactionv2_13", // 168112988
     0x0a0b0b2a: "pvpfaction-v2_12", // 168495914
@@ -238,6 +242,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x0a94d674: "0505_0101_pruningandirrigation_success", // 177526388
     0x0aa5b1c2: "0402_gruelbarrel_interact", // 178631106
     0x0aa711c3: "faction++v2_45", // 178721219
+    0x0aa90623: "17_zqbru4_statue_13_interact", // 178849315
     0x0aaadd01: "1624_0401_orcuspoola_interact", // 178969857
     0x0aad8a49: "10a_q4_chesta_interact", // 179145289
     0x0ab1c652: "03_sq_05_glyph_01_interact", // 179422802
@@ -296,6 +301,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x0d42824f: "17_msq_winecask1_interact", // 222462543
     0x0d4b3095: "17dw_underworld_coin_recollect_20", // 223031445
     0x0d521fd6: "13a_sq_05_findhunters_success", // 223485910
+    0x0d534eb6: "17_zquru3_ssg_p5_08_interact", // 223563446
     0x0d56eb22: "cmission_success_kill_sheep_large", // 223800098
     0x0d633502: "01_boarfeast_success_swordsman", // 224605442
     0x0d66cf33: "pvpfaction-v2_16", // 224841523
@@ -324,6 +330,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x0e416b3c: "09a_m13_arcaneritual_2_interact", // 239168316
     0x0e432e3c: "award_skin_head_wurmhunter_box", // 239283772
     0x0e540529: "pvp_0001_deaddropgiveitem_interact", // 240387369
+    0x0e5cd61e: "17_zqbru4_statue_11_interact", // 240965150
     0x0e5f0d3c: "1624_0401_orcuspoolc_interact", // 241110332
     0x0e5f6b72: "kill_terrorturkey_inschedule", // 241134450
     0x0e62c280: "c10a_m7r_success", // 241353344
@@ -416,6 +423,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x11b8a9bd: "95_s04_01_mordredtracks4_interact", // 297314749
     0x11bcf462: "01_demonstorm2_success_occultist", // 297596002
     0x11cd1fc2: "16bs_heartgemupgrade_interact", // 298655682
+    0x11e7b1d7: "17_zqbs4_pylon2_interact", // 300397015
     0x11ef3dc7: "musicreward_okay_buff_03", // 300891591
     0x11f821f1: "gather_lostmemory_22", // 301474289
     0x1216c854: "99a_isabellawhisper_09_interact", // 303482964
@@ -435,12 +443,14 @@ var hashGameEventDataEventID = map[uint32]string{
     0x13193e8e: "99e_msq2_spinning_rings_03_interact", // 320421518
     0x131f40b1: "1004_0103_hiltleather_quest_success", // 320815281
     0x1321a476: "0324_0101_fq12_success", // 320971894
+    0x132c6934: "17_zqbru2_searchgormsthings_interact", // 321677620
     0x133f9555: "craftammo3", // 322934101
     0x13429a47: "cmission_success_blacksmithprojectid3", // 323131975
     0x135621a9: "01_boarfeast_success_destroyer", // 324411817
     0x135ac963: "12a_msq_07_miner1_subtitle_interact", // 324716899
     0x137c8f7c: "95a_s02_royalegg2_interact", // 326930300
     0x1390a26e: "1504_1503_fury_success", // 328245870
+    0x139a7e05: "17_zquru3_ssg_p5_06_interact", // 328891909
     0x13a679bf: "io_99d_msq_10_logpile1_interact", // 329677247
     0x13ac59f1: "gather_rw_siege_pool_blighted_totem", // 330062321
     0x13bc2082: "faction++v2_55", // 331096194
@@ -476,12 +486,14 @@ var hashGameEventDataEventID = map[uint32]string{
     0x150d0155: "musicreward_great_buff_01", // 353173845
     0x151886d8: "17_msq_upyrvarlaam_globalsuccess", // 353928920
     0x151f4f03: "13a_sq_13_spousereunion_success", // 354373379
+    0x153f0895: "17_zqbru4_carnivalforehead_interact", // 356452501
     0x157f598b: "13a_sq_10_findspousebridge_success", // 360667531
     0x159ae627: "0511_powderkega_waveparticipant", // 362472999
     0x15a5c412: "war_assist_major", // 363185170
     0x15b63053: "1431_0104_myceliumpatch02_interact", // 364261459
     0x15b7a89b: "greatermastery_loggingxp", // 364357787
     0x15ccf823: "98_s_01_theexperiment_success", // 365754403
+    0x15d92c78: "17_zquru3_getbow_interact", // 366554232
     0x15eb1d99: "pvpfaction+v2_6", // 367730073
     0x16126e7d: "17dw_underworld_gate_unlocked_05", // 370306685
     0x161452f3: "1030_0202_snaggletooth_success", // 370430707
@@ -513,6 +525,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x173df172: "04a_side07_02_dustybottle_interact", // 389935474
     0x1742184c: "mission_failure_procurer_t4", // 390207564
     0x175774b2: "9902_0054_aselflessnature_success", // 391607474
+    0x176fae38: "17_zquru3_ssg_p5_04_interact", // 393195064
     0x1774cbb7: "pvp_factiontokensmedium", // 393530295
     0x177627ed: "pvp_coinlarge", // 393619437
     0x1776311e: "gather_harvestingt3", // 393621790
@@ -568,12 +581,14 @@ var hashGameEventDataEventID = map[uint32]string{
     0x19cfaa29: "mission_success_procurer_t5", // 433039913
     0x19d1c91b: "17dw_underworld_coin_unlocked_05", // 433178907
     0x19d5964e: "c10a_s4r_success", // 433428046
+    0x19e2022b: "17_zqus5_ringmiddle_interact", // 434242091
     0x19e77208: "1625_0101_legiongeard_interact", // 434598408
     0x19eab16b: "factionintro_covenant_02_success", // 434811243
     0x1a0a6ca9: "faction++v2_59", // 436890793
     0x1a1ceaed: "craft_jewelcraftinggemt3", // 438102765
     0x1a204948: "17_sq_garlic_18033_success", // 438323528
     0x1a21a47b: "catacombskillevent_fodder", // 438412411
+    0x1a71de7f: "17_zquru3_ssg_p5_02_interact", // 443670143
     0x1a877e3a: "12a_msq_25_crownregent_success_swordsman", // 445087290
     0x1a96c657: "99b_msq_06_lostcathedral_success", // 446088791
     0x1aa4cc85: "99a_msq_01_03_vines_fake_interact", // 447007877
@@ -585,6 +600,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x1abe87f3: "9910_0056_thetempestsheart_success", // 448694259
     0x1ace6d81: "cmission_success_outfittingprojectid", // 449736065
     0x1addcaa8: "13a_sq_02_krummholmtransmutations_success", // 450742952
+    0x1ae05692: "17_zqus5_ringouter_interact", // 450909842
     0x1ae82e3a: "explorevista_westedengrove01", // 451423802
     0x1af2a79e: "95_s01_02_cliffedge_interact", // 452110238
     0x1afad823: "cmission_failure_weavingprojectid", // 452646947
@@ -631,6 +647,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x1ce9bc15: "io_msq_0011_defenseinteract_interact", // 485080085
     0x1cf15922: "09a_m12_taurusstatue_interact", // 485579042
     0x1cf40b7a: "pvp_xpsmall3_15", // 485755770
+    0x1cf9c190: "17_zqbs4_pylon4_interact", // 486130064
     0x1d1151d5: "weaponhit4", // 487674325
     0x1d159346: "trial_s2_success", // 487953222
     0x1d204673: "c10a_s6r_success", // 488654451
@@ -640,6 +657,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x1d53ef2b: "99g_msq_sm_bidfarewell_success", // 492039979
     0x1d6b1963: "1432_0103_dogprinttrail_interact", // 493558115
     0x1d714b4c: "factionintro_syndicate_recruitment_success", // 493964108
+    0x1d7d68fb: "17_zqbru2_shrineguarded_hint", // 494758139
     0x1d96a15c: "cmission_failure_forthardpointsprojectid", // 496410972
     0x1da5e157: "gather_skinningt3", // 497410391
     0x1da728a5: "0424_0101_convergence_success", // 497494181
@@ -778,13 +796,16 @@ var hashGameEventDataEventID = map[uint32]string{
     0x24ac12c6: "quest_placeholder_interactable", // 615256774
     0x24af37a7: "09a_s11_success", // 615462823
     0x24c565b3: "99f_msq_05_tea_leaf_bush02_interact", // 616916403
+    0x24e5b2dd: "17_zqbru4_statue_02_interact", // 619033309
     0x25177279: "06a_msq_21_defeatboss_success_ranger", // 622293625
     0x25237feb: "99f_msq_12_empresspoem_interact", // 623083499
     0x2525750a: "reward_mounts_ridingtradeskill_140", // 623211786
     0x2527fa62: "99g_msq_sm_healally_lichen02_interact", // 623376994
+    0x253b1c83: "17_zquru3_ssg_p4_05_interact", // 624630915
     0x25524bc4: "0231_wolcottseaselh_interact", // 626150340
     0x256461c0: "99e_msq_04_blightenc_added", // 627335616
     0x256cd298: "04a_side05_01_chooseinstrument_success", // 627888792
+    0x25cf44ce: "17_zqu_r2_success", // 634340558
     0x25d63400: "95_s04_03_rescueshen_interact", // 634795008
     0x25edc300: "9801_pktraceabsorbera_06_interact", // 636338944
     0x25f132d3: "chisel5refund", // 636564179
@@ -795,6 +816,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x263efc46: "04a_side02_02_encounterstart_01_interact", // 641662022
     0x2645a486: "pvpfactionv2_27", // 642098310
     0x264b9cf0: "pvpfaction-v2_26", // 642489584
+    0x264d52ab: "17_zqbs4_battery4_interact", // 642601643
     0x265ab890: "pvpfaction+v2_55", // 643479696
     0x26655f36: "1526_1523_toothclaw_success", // 644177718
     0x26666356: "17dw_underworld_coin_recollect_10", // 644244310
@@ -833,6 +855,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x281122ce: "0402_0502_tainting_success", // 672211662
     0x2818096c: "9403_t3_15_races_success", // 672663916
     0x2820cfc3: "0604_corruptednodulea_interact", // 673238979
+    0x28256cc4: "17_zquru3_ssg_p4_03_interact", // 673541316
     0x28398a25: "99g_msq_sm_healally_lichen04_interact", // 674859557
     0x28522923: "mission_failure_explorer_t3", // 676473123
     0x286b5ae4: "01_crewmates_success_ranger", // 678124260
@@ -844,6 +867,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x28bdeb64: "17dw_underworld_coin_recollect_18", // 683535204
     0x28c5e74a: "processloggingexpbonust3", // 684058442
     0x28cf19b7: "msq_0053_specialazothwater_interact", // 684661175
+    0x28f13758: "17_zqbru5b_esagilastartrace_hint", // 686896984
     0x28f5b60e: "95_s04_03_round2_movequeen_g1_interact", // 687191566
     0x29015408: "99g_msq_sm_excavateartifacts_lever_interact", // 687952904
     0x2905fd88: "mb_msq2_destroyrune_tablet_interact", // 688258440
@@ -860,6 +884,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x297fba15: "0313_0102_transmuteirontodust_success", // 696236565
     0x29866b7a: "1605_0301_awakenanubis_success", // 696675194
     0x2998bdab: "14_sq_05_plant_subtitle_02_interact", // 697875883
+    0x299de9ff: "17_zqbs1_spidercave_footprints1_interact", // 698214911
     0x29a57f29: "06a_msq_13_returnmiradorjewel_success", // 698711849
     0x29be87a0: "gather_lostmemory_53", // 700352416
     0x29c54720: "coin_stack_5000", // 700794656
@@ -868,6 +893,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x29e9765b: "craft_engineeringt2", // 703166043
     0x29ed577e: "processminingexpbonust5", // 703420286
     0x29ef6c17: "0204_0104_bladebrute_quest_success", // 703556631
+    0x29fbc29a: "17_zqbru4_statue_04_interact", // 704365210
     0x2a08cc74: "99g_msq_sm_desertvector_success", // 705219700
     0x2a186c2a: "9902_0046_stemthetide_success", // 706243626
     0x2a6d909a: "01_demonstorm2_success_musketeer", // 711823514
@@ -887,6 +913,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x2b20e6a7: "17_msq_energypylon1_interact", // 723576487
     0x2b2deb6c: "msq_abominableliang_soul_interact", // 724429676
     0x2b30041a: "09a_m2_glowtrailb_interact", // 724567066
+    0x2b5322ec: "17_zqbs4_battery2_interact", // 726868716
     0x2b57f86f: "factionmission_success_r2_md", // 727185519
     0x2b74e061: "0718_0103_ultimatedefense_success", // 729079905
     0x2b7aa88c: "0511_powderkega_interact", // 729458828
@@ -914,11 +941,14 @@ var hashGameEventDataEventID = map[uint32]string{
     0x2c9742ca: "faction++v2_20", // 748110538
     0x2c9ec907: "0828_heirlooms_interact", // 748603655
     0x2cbf7aa5: "io_99d_msq_06_unfinishedportals5_interact", // 750746277
+    0x2cc7cd4f: "17_zqbru2_placejuicejugs_interact", // 751291727
+    0x2cd0bcf9: "17_zquru3_ssg_p4_01_interact", // 751877369
     0x2cd42075: "cmission_success_quest_everfall_04", // 752099445
     0x2cd748eb: "13a_sq_01_fogbed_interact", // 752306411
     0x2cdfe2af: "09a_s4_explosivebarrelp2_interact", // 752870063
     0x2ce45a4b: "cmission_success_2_lg", // 753162827
     0x2cefe90d: "0411_0409_starsasourguide_success", // 753920269
+    0x2d0e12a7: "17_zqbru4_statue_06_interact", // 755896999
     0x2d2baa62: "msq_0090_findyrsa1_interact", // 757836386
     0x2d4ac26b: "cmission_success_crafting_provisiont3_med", // 759874155
     0x2d50ea4d: "08a04_08a12_captainsorders_success", // 760277581
@@ -951,6 +981,9 @@ var hashGameEventDataEventID = map[uint32]string{
     0x2e3d19fa: "95_s01_01_corruptedcampsupplies6_interact", // 775756282
     0x2e46ca23: "0410_0406_topofarcturus_success", // 776391203
     0x2e46e3f8: "reward_mountreward_box_29", // 776397816
+    0x2e493821: "17_zquru2_wastrap_hint", // 776550433
+    0x2e5352cd: "17_zqus1_lucianofficesearch_interact", // 777212621
+    0x2e553937: "17_zqb_r4_success", // 777337143
     0x2e5f3395: "io_99c_msq2_blightbombc_interact", // 777991061
     0x2e6e4334: "95_s04_04_jehan_02_vln", // 778978100
     0x2e7442ab: "craft_furnishingstaint4", // 779371179
@@ -1017,6 +1050,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x31472876: "99b_msq_03_lostvillages_success", // 826746998
     0x3171d2f5: "13_summer_08_poet_success", // 829543157
     0x318b4340: "cmission_success_repeaterupgradeprojectid", // 831210304
+    0x3195dd37: "17_zqbs3_garielsearchtable_interact", // 831905079
     0x31a6da25: "17dw_underworld_coin_recollect_08", // 833018405
     0x31ab75dc: "9901_0013_argentandaether_success", // 833320412
     0x31b58206: "catacombs_erosionpotion_tracking", // 833978886
@@ -1025,7 +1059,9 @@ var hashGameEventDataEventID = map[uint32]string{
     0x31dcc527: "faction++v2_7", // 836551975
     0x31ee0d36: "99f_msq_er_fightempress_success", // 837684534
     0x31fb855a: "award_skin_2hvoidgauntlet_memoryweapon_box", // 838567258
+    0x31ff0fea: "17_zquru3_ssg_p1_01_interact", // 838799338
     0x3209d795: "traitorshold_boatencounter_estebandefeated", // 839505813
+    0x32186895: "17_zqbru4_getstaffdivination_interact", // 840460437
     0x321bc5a4: "01_demonstorm2_success_ranger", // 840680868
     0x321db7d0: "0811_0802_statuettestash_success", // 840808400
     0x321e2a11: "0232_0201_asimpletea_success", // 840837649
@@ -1038,6 +1074,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x3274981f: "pvp_0002_deaddroptakeitem_interact", // 846501919
     0x32a4d17f: "mutdiff1t1", // 849662335
     0x32a9a01e: "s_returntomagistrate_success", // 849977374
+    0x32b4508d: "17_zqu_r3_success", // 850677901
     0x32be88bb: "99g_msq_sm_excavateartifacts_artifact02_interact", // 851347643
     0x32c17110: "99e_msq_06_igc_myrdargument_interact", // 851538192
     0x32c84dc6: "cmission_success_kill_goat_small", // 851987910
@@ -1056,6 +1093,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x3395a276: "craft_outfittingt2", // 865444470
     0x339e5fac: "award_skin_legs_inquisitionarcher_box", // 866017196
     0x33be24fc: "0904_0201_minerrequisition_success", // 868099324
+    0x33c72214: "17_zqbru4_statue_08_interact", // 868688404
     0x33d423e4: "09a_s10_success", // 869540836
     0x33d5546e: "gather_miningt8", // 869618798
     0x33d7591e: "01_crewmates_success_soldier", // 869751070
@@ -1067,6 +1105,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x340b71d4: "pressureplate_ancient_interact", // 873165268
     0x340fb65b: "fm_1624_weapons_interact", // 873444955
     0x3424be66: "io_02a_side08_coffinc_interact", // 874823270
+    0x34282b63: "17_zqbru4_crownvines_interact", // 875047779
     0x3439cde2: "09a_s3_gorillabloodtrailf_interact", // 876203490
     0x3441768a: "cmission_success_gather_refinedt2_large", // 876705418
     0x3457e1d6: "17_iq_03_secondseraphbrazier", // 878174678
@@ -1105,6 +1144,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x36154a4e: "c10a_s13_success", // 907364942
     0x362083c4: "95_s01_05_churchfundcabinet_interact", // 908100548
     0x3629adcd: "mutdiff7t1", // 908701133
+    0x3655e6e7: "17_zqus5_getredgem_interact", // 911599335
     0x366ed09e: "lakesidefarm_defenseencounter_fail", // 913232030
     0x36923b3d: "eventhastilypackedbacket_lvl15", // 915553085
     0x3692a02d: "factionmission_success_r5_lg", // 915578925
@@ -1112,6 +1152,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x36d0395d: "09a_s5_cavefight_interact", // 919615837
     0x36dab713: "msq_0009_arcturusazothbarrier_interact", // 920303379
     0x36df2642: "06a_msq_21_defeatboss_success_occultist", // 920593986
+    0x36e1b16c: "17_zqbs3_exitforanca_interact", // 920760684
     0x36e67e1b: "cmission_success_ballistaupgradeprojectid2", // 921075227
     0x36f7c5fa: "pvpfaction+v2_49", // 922207738
     0x3714062d: "99g_msq_sm_healally_pheromone02_interact", // 924059181
@@ -1161,6 +1202,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x38e0cbd4: "0202_bonedirtpile_interact", // 954256340
     0x38e33edf: "1203_0301_failed_harvest_success", // 954416863
     0x38e833aa: "cmission_success_quest_weaversfen_13", // 954741674
+    0x390eecf3: "17_zqus4_examinecaravan_interact", // 957279475
     0x392cb2e2: "msq_0037_planb_fire_rima_interact", // 959230690
     0x3937a44d: "killevent", // 959947853
     0x393886ea: "pvp_coinmedium2", // 960005866
@@ -1174,6 +1216,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x39d5d8e6: "95a_s02_droneeggdestructible_interact", // 970316006
     0x39e25781: "factionmission_success_r1_md", // 971134849
     0x39e3289a: "azothstaff_14_success", // 971188378
+    0x39efc1c6: "17_zquru2_judgementnotworking_hint", // 972014022
     0x39f2f745: "99b_msq_08_azothtree_success", // 972224325
     0x39fa25ea: "0802_watershrine_interact", // 972695018
     0x3a029c4b: "17_iq_05_success", // 973249611
@@ -1224,6 +1267,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x3c4eaaf9: "explorevista_northebonscale01", // 1011788537
     0x3c547935: "95_s04_05_winterrune_interact", // 1012169013
     0x3c775f6b: "award_skin_feet_sunrobes_memory_box", // 1014456171
+    0x3c7b730e: "17_zqbru2_searchcostaskey_interact", // 1014723342
     0x3c8330a5: "msq_0021_forgestaffa_interact", // 1015230629
     0x3c870129: "pvpfaction+v2_18", // 1015480617
     0x3c89afff: "95_s04_03_boat_interact", // 1015656447
@@ -1294,6 +1338,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x3f7e1fa1: "1432_0104_founddog_success", // 1065230241
     0x3f80494d: "95_s01_02_skyetrail3_interact", // 1065371981
     0x3fa7c880: "95_s01_09_temp_faceless_success", // 1067960448
+    0x3fa8bbe6: "17_zqus5_placegreengem_interact", // 1068022758
     0x3fae9694: "99b_msq_06_morgengraveb_interact", // 1068406420
     0x3fd7eaf8: "reward_mounts_ridingtradeskill_40", // 1071115000
     0x3fd9fef0: "1530_02_spring_bloom_success", // 1071251184
@@ -1303,6 +1348,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x3ff4a710: "ew_tour_1b_success", // 1072998160
     0x3ffcb758: "faction++v2_61", // 1073526616
     0x3ffd67c3: "cmission_success_kill_turket_med", // 1073571779
+    0x4002da65: "17_zqbs3_searchanca2_hint", // 1073928805
     0x400555a7: "fl_timetrial_globalsuccess", // 1074091431
     0x400b8576: "explorevista_westeverfall01", // 1074496886
     0x4012e19f: "17_iq_corruption_whisper_08", // 1074979231
@@ -1320,6 +1366,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x40cb73d5: "16bs_ancientglyph_backup_interact", // 1087075285
     0x40ce5a6e: "09a_s16_success", // 1087265390
     0x40cf426e: "gather_lostmemory_46", // 1087324782
+    0x40d9550e: "17_zqus5_getbluegem_interact", // 1087984910
     0x40dc5fbd: "1655_0201_table_interact", // 1088184253
     0x40e295f3: "musicreward_okay_shredly", // 1088591347
     0x412ad2e6: "1033_0201_treasureisland_success", // 1093325542
@@ -1330,6 +1377,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x4157f4d8: "1419_0201_reformation_success", // 1096283352
     0x415da938: "bs_rally_2_success", // 1096657208
     0x4174802c: "14_sq_05_nimuefriends_success", // 1098154028
+    0x41ae2907: "17_zqu_r5_success", // 1101932807
     0x41b631a8: "faction++v2_2", // 1102459304
     0x41b7e1fc: "95_s04_06_seefirstrune_hint", // 1102569980
     0x41b92f8f: "c10a_q4r_success", // 1102655375
@@ -1348,6 +1396,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x42179e61: "award_skin_2hbow_memoryweapon_box", // 1108844129
     0x4220a2b5: "95a_s02_lionmeatspice_interact", // 1109435061
     0x4220b2d9: "17_msq_amuletofninsun_interact", // 1109439193
+    0x4224c977: "17_zqus3_sarchophagus05_interact", // 1109707127
     0x422f82de: "msq_0036_thorpe_interact", // 1110409950
     0x423371a9: "io_99d_msq_04_minecarts2_interact", // 1110667689
     0x42367d94: "pvpfaction+v2_15", // 1110867348
@@ -1436,10 +1485,12 @@ var hashGameEventDataEventID = map[uint32]string{
     0x467321d6: "0318_0101_facetslightdarkness_success", // 1181950422
     0x4673ccf8: "isabella_phase1_dg_shattermtn_00", // 1181994232
     0x467e5cd5: "1034_0202_seadreams_success", // 1182686421
+    0x4683fea1: "17_zqus4_examinetracks_interact", // 1183055521
     0x468aab2f: "99g_msq_sm_freeprisoner_success", // 1183492911
     0x468ce76b: "haft_interact", // 1183639403
     0x46a1eab3: "17dw_underworld_coin_recollect_09", // 1185016499
     0x46cdd25e: "1625_0601_azothreflectorc_interact", // 1187893854
+    0x46d1194a: "17_zqus3_sarchophagus07_interact", // 1188108618
     0x46d5a39e: "1225_0601_closingcost_success", // 1188406174
     0x46dbf5b1: "faction++v2_6", // 1188820401
     0x46eb661f: "99b_msq_03_lorenote_umberto5_interact", // 1189832223
@@ -1552,6 +1603,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x4b5ec724: "1130_02_callbeyondthevoid_success", // 1264502564
     0x4b600374: "95_s01_10_temp_tobecontinued_success", // 1264583540
     0x4b71cb2d: "17_msq_upyrnotes_interact", // 1265748781
+    0x4b7e457f: "17_zqbs5_moonscaledoorentertd_interact", // 1266566527
     0x4b8031bf: "pvpfaction+v2_19", // 1266692543
     0x4b818fe9: "azothstaff_1_success", // 1266782185
     0x4b862081: "cmission_success_outfittersinspirationprojectid", // 1267081345
@@ -1560,6 +1612,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x4ba8b6a3: "killstructure", // 1269348003
     0x4bc17588: "9901_0022_theritual_success", // 1270969736
     0x4bc370ad: "17_msq_grivarosberlaur_globalsuccess", // 1271099565
+    0x4bcf690d: "17_zqus3_sarchophagus01_interact", // 1271884045
     0x4bedeb29: "1434_0104_encounter_blightedranger_success", // 1273883433
     0x4bf2c667: "gather_harvestingt11", // 1274201703
     0x4bfac7c4: "darkness_any_globalsuccess", // 1274726340
@@ -1580,6 +1633,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x4cff0fdb: "s10umbral_makegood", // 1291784155
     0x4d1a38a8: "read_loreitem_spyglass_medium", // 1293564072
     0x4d22ce9f: "faction-v2_25", // 1294126751
+    0x4d2cea8e: "17_zqbs1_spidercave_examinebody_interact", // 1294789262
     0x4d33eaff: "faction+v2_56", // 1295248127
     0x4d37fa1b: "factionv2_32", // 1295514139
     0x4d39d112: "95a_s02_eggaltarambush_interact", // 1295634706
@@ -1591,6 +1645,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x4da9803a: "1204_0202_stores_success", // 1302954042
     0x4dadf9e5: "pvp_azothsalt_vial_reward", // 1303247333
     0x4db14216: "pvp_factiontokensmedium2_50", // 1303462422
+    0x4dc39540: "17_zqbs2_telescopeview_interact", // 1304663360
     0x4dcec184: "0318_0202_rampantconviction_unbalancedscales_success", // 1305395588
     0x4dd242a4: "gather_lostmemory_13", // 1305625252
     0x4dd3753f: "0503_0101_onfloralfauna_success", // 1305703743
@@ -1628,6 +1683,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x4f346148: "pvpfactionv2_32", // 1328832840
     0x4f39c8e9: "1602_0701_mightymustfall_success", // 1329187049
     0x4f3a593e: "pvpfaction-v2_33", // 1329223998
+    0x4f3ab930: "17_zqus3_sarchophagus03_interact", // 1329248560
     0x4f3ad3ce: "craft_weaponsmithingt2", // 1329255374
     0x4f5d753e: "darkness_minor_tier_1_diff_5", // 1331524926
     0x4f7afa76: "kiln_tutorial_done", // 1333459574
@@ -1673,6 +1729,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x516fdfc7: "war_t2_with_defender_bonus", // 1366286279
     0x51759283: "99e_msq_isabella_whisper_eg_06_interact", // 1366659715
     0x5176ddf3: "wf_rally_1_success", // 1366744563
+    0x51a3baa1: "17_zquru3_ssg_p3_01_interact", // 1369684641
     0x51afc5be: "craft_weavingt53", // 1370473918
     0x51d218d1: "pvp_xpmedium3_200", // 1372723409
     0x51d8abd0: "mission_success_explorer_t3", // 1373154256
@@ -1715,6 +1772,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x53a4b7fc: "gather_lostmemory_07", // 1403303932
     0x53a7752f: "craft_stonecuttingt52", // 1403483439
     0x53b91bae: "0513_lighthouselure_waveparticipant", // 1404640174
+    0x53b98ea1: "17_zqbs5_anastasiaexitdoortd_interact", // 1404669601
     0x53c5a0c9: "04a_side04_05_getlocket_success", // 1405460681
     0x53d31f39: "95_s01_03_crow_bestofaeternum_success", // 1406345017
     0x53de61aa: "mb_msq2_collectcrown_pedestal_interact", // 1407082922
@@ -1750,6 +1808,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x551eec7b: "99g_yash_bark_whisper", // 1428089979
     0x554544b3: "explorevista_northweavers02", // 1430602931
     0x554bfa6e: "faction++v2_29", // 1431042670
+    0x55566a9c: "17_zquru3_ssg_p3_03_interact", // 1431726748
     0x555f0234: "award_skin_feet_marauderlegatust6_box", // 1432289844
     0x557187ea: "arena3v3_win_1_round_dailylimitreached", // 1433503722
     0x558042be: "99e_msq_isabella_whisper_eg_04_interact", // 1434469054
@@ -1759,6 +1818,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x5607b332: "cmission_failure_engineeringprojectid2", // 1443345202
     0x560c97d9: "17dw_underworld_coin_recollect_15", // 1443665881
     0x561f6eb6: "12a_side_11_clericamulets_success", // 1444900534
+    0x561f9746: "17_zqbs5_examinemoonscaledoor_interact", // 1444910918
     0x562045a7: "16bs_prepare_heartgemupgrade_interact", // 1444955559
     0x5621687f: "pvpfaction-v2_23", // 1445030015
     0x56247217: "01_demonstorm2_success_swordsman", // 1445229079
@@ -1771,6 +1831,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x5676d71d: "craft_smeltingt52", // 1450628893
     0x56a36663: "1225_abandonedbags_interact", // 1453549155
     0x56ab4fff: "99g_msq_sm_attackmentally_logaltar_interact", // 1454067711
+    0x56d53d44: "17_zqu_r4_success", // 1456815428
     0x56f20502: "mb_msq2_setfiretopiratesupplies_interact", // 1458701570
     0x56fb5829: "1624_0401_diskatumshield_interact", // 1459312681
     0x5703bee6: "award_skin_gloves_swashbuckler_memory_box", // 1459863270
@@ -1799,6 +1860,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x57b54e2d: "09a_s17_success", // 1471499821
     0x57bd3894: "gather_loggingt13", // 1472018580
     0x57c17d65: "0720_0107_hs_06_success", // 1472298341
+    0x57c301c0: "17_zqus5_ringinner_interact", // 1472397760
     0x57c56615: "1335_0203_lasluswell_success", // 1472554517
     0x57c7d8bb: "mutdiff10t3", // 1472714939
     0x57ccd6e1: "99b_msq_07_cursedcemetery_success", // 1473042145
@@ -1810,6 +1872,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x57ff7726: "faction-v2_68", // 1476359974
     0x5808b5db: "1656_0101_report_02_interact", // 1476965851
     0x580e7820: "io_99c_msq2_corpsetorcha_interact", // 1477343264
+    0x581829f9: "17_zqus3_sarchophagus09_interact", // 1477978617
     0x5832f8c8: "04a_side02_01_ancientdevice_interact", // 1479735496
     0x58353c6b: "pvp_xpmedium3_15", // 1479883883
     0x584980a4: "s_syndicatequest1_success", // 1481212068
@@ -1914,6 +1977,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x5d2eb07a: "cmission_success_kill_rabbit_med", // 1563340922
     0x5d373ee2: "94_cage_interact1", // 1563901666
     0x5d445b2f: "90_ss2_quest08_success", // 1564760879
+    0x5d4f40bd: "17_zqb_r2_success", // 1565475005
     0x5d700755: "pvp_coinlarge1", // 1567622997
     0x5d756212: "cmission_success_kill_lynx_med", // 1567973906
     0x5d824553: "azothstaff_13_success", // 1568818515
@@ -2008,6 +2072,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x61625945: "faction-v2_11", // 1633835333
     0x616c1afa: "0230_0201_bellyofcorrupted_success", // 1634474746
     0x61737d25: "faction+v2_62", // 1634958629
+    0x61760dce: "17_zqus3_sarchophagus12_interact", // 1635126734
     0x6185c948: "musicreward_okay_buff_06", // 1636157768
     0x6192d57e: "gather_lostmemory_27", // 1637012862
     0x61afdd59: "16_side_21_helpanubis_success", // 1638915417
@@ -2036,14 +2101,17 @@ var hashGameEventDataEventID = map[uint32]string{
     0x62c4a566: "0321_0101_azureravager_success", // 1657054566
     0x62c85e7e: "cmission_success_quest_mourningdale_11", // 1657298558
     0x62c928e2: "0805_0809_studyingreen_success", // 1657350370
+    0x62e90aa5: "17_zqbs1_aknatskittles_hint", // 1659439781
     0x62ec2d0f: "pvpfaction+v2_7", // 1659645199
     0x62f75611: "reward_mountitem_mountreward_box_30", // 1660376593
     0x6301940c: "pvpmission_success_r2_lg", // 1661047820
     0x6302d32d: "09a_whisperplant_mammoths_interact", // 1661129517
     0x6315bc85: "95_s01_01_crowsnestcampbuild_interact", // 1662368901
     0x632da57f: "1650_0301_tomb_wavecomplete", // 1663935871
+    0x633173df: "17_zqus5_getgreengem_interact", // 1664185311
     0x63333b17: "12a_msq_22_destroyshrine_success", // 1664301847
     0x634d730c: "award_skin_chest_swashbuckler_memory_box", // 1666020108
+    0x63541c40: "17_zqbru2_examinecorneliuscup_interact", // 1666456640
     0x6376089e: "mb_msq2_destroyshrine_alter_interact", // 1668679838
     0x637e55ed: "cmission_failure_cookingprojectid3", // 1669223917
     0x639082d2: "0223_0101_fq07_success", // 1670415058
@@ -2072,6 +2140,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x6491ae91: "12a_side_17_marketboard_success", // 1687269009
     0x649204da: "pvp_xpmedium1", // 1687291098
     0x64955f7d: "io_99d_msq_01_supplycratearmor_interact", // 1687510909
+    0x6499efac: "17_zqbs5_anastasiaenterdoortd_interact", // 1687809964
     0x64a67708: "17_msq_berlaurcage3_interact", // 1688631048
     0x64ab861d: "cmission_success_gather_rawt2_med", // 1688962589
     0x64bb1014: "faction++v2_54", // 1689980948
@@ -2088,11 +2157,13 @@ var hashGameEventDataEventID = map[uint32]string{
     0x65772407: "cmission_success_kill_generic_small", // 1702306823
     0x6577a76f: "azothstaff_3_success", // 1702340463
     0x6581e916: "pvpfaction+v2_3", // 1703012630
+    0x6583ddf3: "17_zqus3_sarchophagus10_interact", // 1703140851
     0x65a14d02: "1418_0106_rd_05_success", // 1705069826
     0x65b5cb0c: "pvp_factiontokenslarge3_200", // 1706412812
     0x65b98e92: "98_marauders_02_piratehoard_interact", // 1706659474
     0x65c915a4: "faction-v2_48", // 1707677092
     0x65de21b2: "gather_lostmemory_99", // 1709056434
+    0x65ff3385: "17_zquru2_escapetrapdoortd_interact", // 1711223685
     0x660f9d5c: "faction-v2_15", // 1712299356
     0x66115cb1: "1403_0201_gates_success", // 1712413873
     0x661286e4: "1127_0102_makinbacon_success", // 1712490212
@@ -2115,6 +2186,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x66ef5351: "06a_z_02_wyrdwood_interact", // 1726960465
     0x66f14936: "01_boarfeast_success_mystic", // 1727088950
     0x66ff1167: "gather_lostmemory_23", // 1727992167
+    0x6702d827: "17_zquru3_ssg_p2_02_interact", // 1728239655
     0x670d1763: "explorevista_northfirstlight01", // 1728911203
     0x67178b86: "salvagereserach_weaponst5", // 1729596294
     0x671cc591: "gather_harvestingt6", // 1729938833
@@ -2124,6 +2196,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x676fbe1a: "99e_msq_05_tele_towerportal_interact", // 1735376410
     0x6771722b: "98_m_0102_rankup_success", // 1735488043
     0x677f4d5e: "01_pillageship_success", // 1736396126
+    0x6781ff09: "17_zquru2_judgementoutwatchup_hint", // 1736572681
     0x67827245: "faction+v2_3", // 1736602181
     0x678ae4e8: "buidingcontribute4", // 1737155816
     0x678c27f1: "99b_msq_09_killumberto_success_ranger", // 1737238513
@@ -2163,6 +2236,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x68fbe136: "wf_rally_2_success", // 1761337654
     0x69043241: "pvpfactionv2_57", // 1761882689
     0x690a0a37: "pvpfaction-v2_56", // 1762265655
+    0x6917c92f: "17_zqbs5_bathoryexamineentrance_interact", // 1763166511
     0x691a7864: "1420_0503_cvtwosuccess", // 1763342436
     0x691b2e57: "pvpfaction+v2_25", // 1763389015
     0x69222a4e: "99d_thorpe_voicedlorenote_01_interact", // 1763846734
@@ -2172,6 +2246,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x697a4978: "pvp_coinlarge1_50", // 1769621880
     0x697fa244: "99e_msq_01_prox_muralbreadcrumbsc_interact", // 1769972292
     0x698d4d7e: "reward_mounts_ridingtradeskill_20", // 1770868094
+    0x69af75fc: "17_zqbru4_inspectstatue_interact", // 1773106684
     0x69bd5253: "1201_0104_xmarksthespot_p1_success", // 1774015059
     0x69ce39e4: "95_s04_04_jehan_01_vln", // 1775122916
     0x69e4858a: "0713_0101_explorerift_success", // 1776584074
@@ -2190,6 +2265,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x6a56d0ea: "reward_mountreward_box_9", // 1784074474
     0x6a5ee7e2: "17_msq_ancientbuilderchest_interact", // 1784604642
     0x6a64e3cd: "reward_mounts_ridingtradeskill_130", // 1784996813
+    0x6a7b68b5: "17_zqus5_placebluegem_interact", // 1786472629
     0x6a85db57: "99g_msq_sm_excavateartifacts_pillar01_interact", // 1787157335
     0x6a864846: "0405_0415_ebenrock_success", // 1787185222
     0x6aa2d1c1: "gather_skinningt2", // 1789055425
@@ -2233,6 +2309,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x6c8fd5b4: "gather_lostmemory_72", // 1821365684
     0x6ca712ed: "cmission_success_crafting_provisiont5_large", // 1822888685
     0x6cab2274: "99c_isabella_whisper_wf_01_interact", // 1823154804
+    0x6cae7238: "17_zqbs5_examinedoorwards_interact", // 1823371832
     0x6cb23161: "pvp_xpmedium2_200", // 1823617377
     0x6cc06820: "1038_0101_cleansingtreasure_success", // 1824548896
     0x6cc615ec: "1421_0204_torthreesuccess", // 1824921068
@@ -2267,11 +2344,13 @@ var hashGameEventDataEventID = map[uint32]string{
     0x6df35a6d: "0511_0209_umbrasreach_holdbackthenight_success", // 1844664941
     0x6df42da9: "1613_0101_assaultlegion_success", // 1844719017
     0x6dfa6a47: "cyclic_09a_s7_cl2_interact", // 1845127751
+    0x6e001196: "17_zqbs3_garielsearchdesk_interact", // 1845498262
     0x6e2e43d0: "0320_0109_sonata_success", // 1848525776
     0x6e33b781: "04a_side08_02_secretingredient_interact", // 1848883073
     0x6e3872e8: "09a_s14_success", // 1849193192
     0x6e56fdd5: "04a_side04_03_earthpatch01_interact", // 1851194837
     0x6e60795c: "99f_msq_10_commandseal02_interact", // 1851816284
+    0x6e6675d5: "17_zqbs5_wereraventd_interact", // 1852208597
     0x6e67ce2e: "pvpfaction-v2_52", // 1852296750
     0x6e69f658: "pvpfactionv2_53", // 1852438104
     0x6e6ba993: "0312_0101_shadowscastfinalsalute_success", // 1852549523
@@ -2299,6 +2378,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x6f7bbe22: "1201_jamjar_interact", // 1870380578
     0x6f883140: "craft_stonecuttingbreacht1", // 1871196480
     0x6f91613e: "01_whisper_beach_05_event", // 1871798590
+    0x6f9df30f: "17_zqbru2_lionberrybush_interact", // 1872622351
     0x6fb740a8: "99b_msq_01_blessedcandleb_interact", // 1874280616
     0x6fb9d177: "faction-v2_19", // 1874448759
     0x6fbe867d: "0411_0411_ledbystars_success", // 1874757245
@@ -2308,6 +2388,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x6feb5125: "98_m_q5_05_goldstash_interact", // 1877692709
     0x6ff96938: "0408_0101_syndicatequest1_success", // 1878616376
     0x70001f16: "pvpfaction+v2_35", // 1879056150
+    0x7005bc67: "17_zquru5_searchgalbriondesk_interact", // 1879424103
     0x7007f017: "cmission_success_lumberjackspiritprojectid", // 1879568407
     0x70084beb: "0902_0601_dispatchtothefront_success", // 1879591915
     0x7010fa4c: "1624_0401_diskatumcollect_interact", // 1880160844
@@ -2320,6 +2401,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x7054758b: "mission_failure_bounty_t2", // 1884583307
     0x7067c8d8: "cmission_success_explosiveupgradeprojectid2", // 1885849816
     0x706c3170: "99b_msq_05_yonasretreat_wavecomplete", // 1886138736
+    0x706e3de0: "17_zqbs3_exitforancatd_interact", // 1886272992
     0x706fd3e1: "0904_corruptednodulec_interact", // 1886376929
     0x707a9cd9: "1655_0201_table04_interact", // 1887083737
     0x708cc42b: "99c_msq_12_vector_success", // 1888273451
@@ -2469,6 +2551,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x77d0e586: "faction++v2_15", // 2010178950
     0x77d7202d: "cmission_success_crafting_geart2_small", // 2010587181
     0x77e293a2: "09a_m1_sick_druidb_interact", // 2011337634
+    0x77ea11c0: "17_zquru3_shootinggallerydoortd_interact", // 2011828672
     0x77f1b0b7: "09a_m15_ascendtower_traila_interact", // 2012328119
     0x77ff8c9a: "1421_0201_torrentsuccess", // 2013236378
     0x78153573: "cmission_failure_forthardpointsprojectid2", // 2014655859
@@ -2558,11 +2641,13 @@ var hashGameEventDataEventID = map[uint32]string{
     0x7c0092d1: "1110_0101_greetthenewcomers2_success", // 2080412369
     0x7c254ccb: "season_05_journey_trial_entrance_gather_06_zygoramet", // 2082819275
     0x7c29ab23: "mb_msq2_defeatnavigator_altar_waveparticipant", // 2083105571
+    0x7c2f9683: "17_zqus3_getsunkey_interact", // 2083493507
     0x7c30b697: "pvp_coinsmall_20", // 2083567255
     0x7c41db4f: "1612_0301_dutiesmaintained_success", // 2084690767
     0x7c4dc576: "pvp_coinsmall1_50", // 2085471606
     0x7c4e15b9: "99e_msq_01_obs_ancientmurala_interact", // 2085492153
     0x7c53f80c: "09a_whisperplant_dayspring_interact", // 2085877772
+    0x7c5c56a6: "17_zquru2_searchtentpapers_interact", // 2086426278
     0x7c675b60: "95a_s02_followsharif3_interact", // 2087148384
     0x7c7aecdc: "09a_s6_migrationevidence3_interact", // 2088430812
     0x7c7c3c14: "1140_halloween_03_success", // 2088516628
@@ -2578,6 +2663,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x7cea92b9: "refine2", // 2095747769
     0x7cf63c0b: "1435_0103_highflower_interact", // 2096512011
     0x7d0203ca: "pvpfactionv2_12", // 2097284042
+    0x7d0338b8: "17_zquru3_encstarteverard_interact", // 2097363128
     0x7d0447a7: "mb_msq2_forgering_forge_interact", // 2097432487
     0x7d077d02: "award_skin_hands_syndicateplaguedoctort5_box", // 2097642754
     0x7d0a2376: "darkness_minor_dt5_t1", // 2097816438
@@ -2627,6 +2713,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x7e8f1aef: "99e_msq_adiana_whisper_eg_01_interact", // 2123307759
     0x7e9b593d: "award_skin_chest_ninja_hanya", // 2124110141
     0x7eaff424: "craft_weavingt5", // 2125460516
+    0x7eb16dbe: "17_zqbs3_kidnaplost_startfootprints_interact", // 2125557182
     0x7eb1ed08: "0903_0202_returntomagistrate_success", // 2125589768
     0x7ebe2a2d: "99e_msq_01_igc_edengrovestory_interact", // 2126391853
     0x7ec4cc4e: "pvpmission_success_r5_md", // 2126826574
@@ -2711,6 +2798,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x82de7016: "95_s04_03_frozenstatues_hint", // 2195615766
     0x82ecdbfa: "12a_msq_12_camptutorial_success", // 2196560890
     0x82f35c75: "read_loreitem_monument_small", // 2196986997
+    0x82f41cbf: "17_zqb_r3a_success", // 2197036223
     0x82fd94fe: "90_ss2_quest07_success", // 2197656830
     0x8334aafe: "0300_epicweapons_periville_interact_success", // 2201266942
     0x83675bcb: "1510_1507_scouting_success", // 2204589003
@@ -2793,6 +2881,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x86ca7f14: "factionmission_success_r2_sm", // 2261417748
     0x86cdd144: "cyclic_09a_s7_cl1_interact", // 2261635396
     0x86e04170: "99d_thorpe_voicedlorenote_00_interact", // 2262843760
+    0x86edaba3: "17_zqbs2_corneliussearchtable_interact", // 2263722915
     0x8703c087: "0902_0202_introtoallfactions_success", // 2265170055
     0x87046b1b: "pvpfaction-v2_54", // 2265213723
     0x8707f32c: "1023_0101_fq06_success", // 2265445164
@@ -2863,6 +2952,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x8a13eb00: "1427_0106_highflower_interact", // 2316561152
     0x8a26b5a7: "0925_0101_truffles_success", // 2317792679
     0x8a353d84: "pvp_influencetowertakeover", // 2318744964
+    0x8a41b6cd: "17_zqus3_sarchophagus11_interact", // 2319562445
     0x8a4201b2: "explorevista_southshattered01", // 2319581618
     0x8a7994b5: "reward_mounts_ridingtradeskill_90", // 2323223733
     0x8a79a5db: "99c_msq_06_witchmagic_success", // 2323228123
@@ -2879,10 +2969,12 @@ var hashGameEventDataEventID = map[uint32]string{
     0x8af13374: "factionv2_3", // 2331063156
     0x8af39002: "17_msq_damageabledresser_interact", // 2331217922
     0x8af39e10: "award_skin_legs_syndicateplaguedoctort6_box", // 2331221520
+    0x8b001746: "17_zqb_s1_success", // 2332038982
     0x8b0dab10: "09a_s19_plant2_interact", // 2332928784
     0x8b2f2e4e: "0514_stonewalltablet_interact", // 2335125070
     0x8b43c281: "17_msq_spidersack_interact", // 2336473729
     0x8b4dfb08: "99f_msq_06_incense3_interact", // 2337143560
+    0x8b5e09c0: "17_zqbs3_searchanca3_hint", // 2338195904
     0x8b641c36: "17_msq_berlaurcage2_interact", // 2338593846
     0x8b6994f6: "musicreward_great_buff_06", // 2338952438
     0x8b74a117: "09a_s7_success", // 2339676439
@@ -2900,6 +2992,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x8be49b7d: "09a_m15_ascendtower_trailh_interact", // 2347015037
     0x8c0450ef: "musicreward_great_buff_02", // 2349093103
     0x8c2cbfc5: "99g_russo_voicedlorenote_sm_02_whisper", // 2351742917
+    0x8c356324: "17_zquru3_ssg_p2_01_interact", // 2352309028
     0x8c3632ff: "01_watcher_ftue_01_event", // 2352362239
     0x8c41fac5: "04a_side01_01_recoversupplies_success", // 2353134277
     0x8c5a3caa: "gather_lostmemory_78", // 2354724010
@@ -2932,6 +3025,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x8ddbe6f1: "io_gimmick_breakingwallscannon_interact", // 2379998961
     0x8de83902: "gather_winterconv_lostpresent_rare", // 2380806402
     0x8dfafdd6: "cmission_success_gather_rawt3_small", // 2382036438
+    0x8e1541ca: "17_zqus5_getchalice_interact", // 2383757770
     0x8e2cc115: "0726_0104_riseofisabella_success", // 2385297685
     0x8e2ec748: "factionmission_success_r4_lg", // 2385430344
     0x8e525a7c: "c10a_s2_success", // 2387761788
@@ -2974,6 +3068,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x8fb7767f: "wm_bow_0102_bowmastery_02_success", // 2411165311
     0x8fb82b35: "99f_msq_06_incense1_interact", // 2411211573
     0x8fe792a4: "04a_side10_01_copperseam_success", // 2414318244
+    0x8fea6cf8: "17_zqb_r5a_success", // 2414505208
     0x8ff00fa0: "eventbagofjuniperberrieslvl20", // 2414874528
     0x8ffb657e: "pvp_coinlarge_200", // 2415617406
     0x9014efed: "06a_msq_09_cluec_interact", // 2417291245
@@ -3005,12 +3100,14 @@ var hashGameEventDataEventID = map[uint32]string{
     0x91ba4120: "0901_0103_boarproblem_success", // 2444902688
     0x91c12f72: "craft_leatherworkingt2", // 2445356914
     0x91d87bf3: "09a_m15_ascendtower_traild_interact", // 2446883827
+    0x91db1d5a: "17_zqbs2_house2searchwreckage_interact", // 2447056218
     0x91ea410a: "gather_lostmemory_31", // 2448048394
     0x9202ab88: "cmission_failure_masonryprojectid3", // 2449648520
     0x92058ec6: "1625_0701_quinttraild_interact", // 2449837766
     0x9208476d: "msq_grace_trapped_interact", // 2450016109
     0x92175e75: "04a_side04_06_getflowers_success", // 2451005045
     0x92367d3e: "cmission_success_gather_refinedt3_large", // 2453044542
+    0x9253dd89: "17_zqbs5_purifymoonscale_interact", // 2454969737
     0x92546e82: "io_06a_msq_17_piratechest_interact", // 2455006850
     0x927954c4: "0205_0102_01_boots_success", // 2457425092
     0x927974e4: "99e_dam_world_vines_interact", // 2457433316
@@ -3034,6 +3131,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x936d5dc1: "95_s04_q2_cyclic_bonfire_2_interact", // 2473418177
     0x936e4889: "0232_0204_azothtreeachene_success", // 2473478281
     0x93739bdf: "1625_0701_imhotepc_interact", // 2473827295
+    0x938e215b: "17_zquru2_portkeyletterstd_interact", // 2475565403
     0x939e4471: "0404_0103_introtoartificer_success", // 2476622961
     0x93a5305e: "95a_s02_followsharif2_interact", // 2477076574
     0x93ae4079: "faction++v2_46", // 2477670521
@@ -3042,6 +3140,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x93cd5bd5: "0325_0108_rl_07_success", // 2479709141
     0x93eb9f0a: "factionmission_success_r3_md", // 2481692426
     0x93edd598: "0803_0805_ebonscalealligators_success", // 2481837464
+    0x93f04a2b: "17_zqus1_kishercageunlock_interact", // 2481998379
     0x93fe5a21: "pvpfactionv2_2", // 2482919969
     0x942d180b: "award_inquisition_box2", // 2485983243
     0x943245c7: "fishcaught", // 2486322631
@@ -3187,6 +3286,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0x9b7ed49a: "0502_0103_pathsunseen_success", // 2608780442
     0x9b7f3d66: "factionv2_41", // 2608807270
     0x9b817392: "12a_side_16_togooduse_success", // 2608952210
+    0x9b8dbbdc: "17_zqbru4_examineknifeplate_interact", // 2609757148
     0x9b9842ef: "io_06a_msq_11_piratecrates_interact", // 2610447087
     0x9b9a85d9: "gather_lostmemory_60", // 2610595289
     0x9bde452d: "01_whisper_beach_01_event", // 2615035181
@@ -3300,6 +3400,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xa0e876d2: "99b_msq_04_isabella_whisper2_interact", // 2699589330
     0xa0f42f8f: "98_m_01b_fenravager_success", // 2700357519
     0xa0f4b5da: "0204_0104_infernalcoagulant_quest_success", // 2700391898
+    0xa0f8d20e: "17_zqus3_sarchophagus02_interact", // 2700661262
     0xa119c7b4: "17dw_underworld_coin_recollect_07", // 2702821300
     0xa1238188: "0424_0106_yetisabound_success", // 2703458696
     0xa1251c72: "pvpfaction+v2_42", // 2703563890
@@ -3327,6 +3428,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xa206c6bc: "mb_msq2_defeatgawain_crown_interact", // 2718353084
     0xa20a37cb: "cmission_success_crafting_provisiont5_med", // 2718578635
     0xa21452a8: "95_s04_03_round1_selectqueen_interact", // 2719240872
+    0xa24500cf: "17zq_middlering_interact", // 2722431183
     0xa26c16ec: "17_msq_memoravoid_globalsuccess", // 2724992748
     0xa2752750: "1032_0202_bridgetonowhere_success", // 2725586768
     0xa2801f49: "read_loreitem_spyglass_small", // 2726305609
@@ -3365,6 +3467,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xa4078de6: "gather_miningt3", // 2751958502
     0xa419b55e: "1435_0101_herbspot_interact", // 2753148254
     0xa42577f1: "0233_0202_papabear_success", // 2753918961
+    0xa431abe5: "17_zqus5_activateritualcircle_interact", // 2754718693
     0xa4356f38: "factionmission_success_r6_md", // 2754965304
     0xa439fcf4: "s_marauderquest1_success", // 2755263732
     0xa4416baa: "faction-v2_23", // 2755750826
@@ -3403,6 +3506,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xa5c090b2: "95_s04_tp_init_door3_interact", // 2780860594
     0xa5c4a76f: "c91_fq_05_gildedtombs_success", // 2781128559
     0xa5ca6d9f: "99c_morgaine_voicedlorenote_06_interact", // 2781506975
+    0xa5f63fc0: "17_zqb_s3_success", // 2784378816
     0xa5fca74b: "gather_harvestingt13", // 2784798539
     0xa6133bc5: "winterwarrior_boss", // 2786278341
     0xa6247df1: "1418_0108_rd_07_success", // 2787409393
@@ -3442,6 +3546,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xa7aa2bd1: "ancientguardian_heavy_boss_named_dg_everfall_00", // 2812947409
     0xa7aacc98: "17_iq_corruption_whisper_06", // 2812988568
     0xa7b00b5e: "c91_fq_01_unpathedwaters_success", // 2813332318
+    0xa8055e3e: "17_zqbs3_kidnaplost_endfootprints_interact", // 2818924094
     0xa819f519: "1204_corruptednoduleb_interact", // 2820273433
     0xa8221cdc: "1127_0102_newperspective_success", // 2820807900
     0xa82954ab: "mutdiff3t2", // 2821280939
@@ -3463,6 +3568,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xa90a97b6: "outpostrush_t1", // 2836043702
     0xa90fb960: "1625_0601_azothreflectorb_interact", // 2836380000
     0xa91328a2: "award_owb_masterlootadmiral", // 2836605090
+    0xa9137274: "17_zqus3_sarchophagus06_interact", // 2836623988
     0xa91f6e10: "98_s_0304_rankup_success", // 2837409296
     0xa9224426: "standinggrantrestlessshore", // 2837595174
     0xa93c6393: "0517_ancienttowerdoor_interact", // 2839307155
@@ -3560,6 +3666,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xadcd8a6a: "99b_msq_09_keyringb_interact", // 2915928682
     0xadd75b6c: "04a_side05_02_playforcaptain_interact", // 2916572012
     0xade21305: "factionv2_38", // 2917274373
+    0xade6a249: "17_zqus3_sarchophagus04_interact", // 2917573193
     0xadf11a97: "io_99d_msq_04_minecarts3_interact", // 2918259351
     0xadf137d5: "craft_outfittingt5", // 2918266837
     0xae06ce37: "msq_0054_motherwelldoor_interact", // 2919681591
@@ -3568,6 +3675,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xae249bfd: "factionv2_65", // 2921634813
     0xae27d3a2: "13a_sq_08_bridgestones_success", // 2921845666
     0xae2876aa: "explorevista_southbrightwood01", // 2921887402
+    0xae6c4239: "17_zqu_s5_success", // 2926330425
     0xae7b44b1: "c10a_q5r_success", // 2927314097
     0xae86a2ca: "99d_msq_10_caerdun_success", // 2928059082
     0xae878820: "scallywagshore_boatencounter_fail", // 2928117792
@@ -3662,6 +3770,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xb271a495: "0521_wyrdwoodseedpod_interact", // 2993792149
     0xb27cc215: "1205_0102_campingunlock_success", // 2994520597
     0xb27e8665: "99f_msq_02_puzzle3_interact", // 2994636389
+    0xb28d2b83: "17_zqb_s2_success", // 2995596163
     0xb28dc840: "06a_msq_05_fixwindmills_success", // 2995636288
     0xb2943827: "1434_0102_clearpath_success", // 2996058151
     0xb2dde668: "17_msq_damageablecrates_interact", // 3000886888
@@ -3691,11 +3800,13 @@ var hashGameEventDataEventID = map[uint32]string{
     0xb3b2e52e: "01_06_recoveritems_success_occultist", // 3014845742
     0xb3b62de8: "msq_whisper_02", // 3015060968
     0xb3c472fa: "0204_0102_ofourownfleshandblood_success", // 3015996154
+    0xb3c4904d: "17_zquru5_secretdoorunlocktd_interact", // 3016003661
     0xb3c993a8: "01_pillageship_success_musketeer", // 3016332200
     0xb3e12dee: "95_s01_06_footprinttrail_interact", // 3017879022
     0xb3f8eae9: "17_msq_boardwindowe_interact", // 3019434729
     0xb4081e54: "09a_m7_damagedpantherwaveevent_complete", // 3020430932
     0xb412f57c: "award_skin_gloves_season8seasonalserver_box", // 3021141372
+    0xb41885a5: "17_zqbru2_searchcorneliusrecipe_interact", // 3021505957
     0xb41c9afb: "gather_lostmemory_09", // 3021773563
     0xb43634ab: "cmission_failure_smeltingprojectid", // 3023451307
     0xb4370757: "1418_0101_rd_00_success", // 3023505239
@@ -3727,6 +3838,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xb535e23a: "95_s04_q2_shootrocket_a_interact", // 3040207418
     0xb55c4562: "1625_0903_ambientgroupb_interact", // 3042723170
     0xb55d0b3f: "17_sq_bathory_20003_succes", // 3042773823
+    0xb59b43f6: "17_zqbs2_house1searchentrance_interact", // 3046851574
     0xb59e1370: "faction++v2_23", // 3047035760
     0xb5a18300: "99g_russo_voicedlorenote_sm_01_whisper", // 3047260928
     0xb5c70980: "99g_msq_sm_bidfarewell_success_mystic", // 3049720192
@@ -3739,6 +3851,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xb636bc80: "mission_failure_explorer_t4", // 3057040512
     0xb658a915: "cmission_success_quest_brimstonesands_16", // 3059263765
     0xb65b78fb: "0831_0104_lastargument_lock_success", // 3059448059
+    0xb667503d: "17_zqb_r5b_success", // 3060224061
     0xb680c0d6: "factionmission_success_r5_md", // 3061891286
     0xb6833d2b: "award_skin_gloves_ninja_hanya", // 3062054187
     0xb68b5658: "99f_msq_02_puzzle1_interact", // 3062584920
@@ -3772,6 +3885,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xb75c59c7: "99e_msq_isabella_whisper_eg_03_interact", // 3076282823
     0xb768d18a: "gather_loggingt19", // 3077099914
     0xb7759911: "1525_1519_ammunition_success", // 3077937425
+    0xb77b0340: "17_zqus5_startritual_interact", // 3078292288
     0xb7803a07: "io_99c_msq2_morgainescavedoor_interact", // 3078633991
     0xb7838e8e: "99a_msq_03_tormentencounter_globalsuccess", // 3078852238
     0xb787bc36: "17_iq_corruptiontrail_09", // 3079126070
@@ -3782,9 +3896,11 @@ var hashGameEventDataEventID = map[uint32]string{
     0xb7c2d82b: "9903_0025_chainofcommand_success", // 3082999851
     0xb7c690d6: "craft_jewelcraftingt0", // 3083243734
     0xb7c80309: "fishing_summermedley_large", // 3083338505
+    0xb7c90046: "17zq_outerring_interact", // 3083403334
     0xb7cadee5: "1656_0101_report_03_interact", // 3083525861
     0xb7cc7e74: "pvp_xplarge1_50", // 3083632244
     0xb7da1203: "gather_lostmemory_54", // 3084521987
+    0xb7da42c7: "17_zqus3_sarchophagus08_interact", // 3084534471
     0xb7df66b9: "c10a_s1_success", // 3084871353
     0xb802f6f5: "17dw_underworld_coin_recollect_17", // 3087202037
     0xb8213125: "pvpfactionv2_20", // 3089183013
@@ -3808,6 +3924,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xb8e1cea2: "0827_0801_brothers_success", // 3101806242
     0xb8e5d926: "0305_statueazothorbc_interact", // 3102071078
     0xb8fd92c6: "99g_msq_sm_activatecrystals_crystals03_interact", // 3103625926
+    0xb917567a: "17_zqu_s4_success", // 3105314426
     0xb922e273: "1432_0101_medicinalherbs_interact", // 3106071155
     0xb9456f71: "0903_0401_skininthegame_success", // 3108335473
     0xb94b47be: "0319_0504_prthreesuccess", // 3108718526
@@ -3845,6 +3962,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xba618795: "1202_0102_intrototrader_success", // 3126953877
     0xba729071: "09a_s4_lureingre_interact", // 3128070257
     0xba75e308: "1102_stoneorb_interact", // 3128288008
+    0xba9401a2: "17_zquru3_ssg_p3_02_interact", // 3130261922
     0xbabd58e9: "13_summer_drumt1_interact", // 3132971241
     0xbabe3046: "award_skin_legs_marauderlegatust6_box", // 3133026374
     0xbabf5063: "0320_0106_zarabanda_success", // 3133100131
@@ -3859,6 +3977,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xbb45081b: "cmission_success_crafting_geart2_med", // 3141863451
     0xbb53916c: "0512_powderkegb_interact", // 3142816108
     0xbb70a83b: "90_ss2_quest04_success", // 3144722491
+    0xbb79207a: "17_zqb_r3b_success", // 3145277562
     0xbb7b2e82: "1322_1316_reprieveforrestless_success", // 3145412226
     0xbb826d4a: "95_s01_05_crow_canonandcoin_success", // 3145887050
     0xbb91c307: "processarcanaexpbonus", // 3146892039
@@ -3966,6 +4085,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc03c8ace: "faction+v2_10", // 3225193166
     0xc03e808b: "msq_0026_stormwallbattery_interact", // 3225321611
     0xc04c11dd: "0905_0102_campingunlock_success", // 3226210781
+    0xc06499ef: "17_zqbs4_battery1_interact", // 3227818479
     0xc06669c8: "1418_0109_rd_08_success", // 3227937224
     0xc06fe11c: "gather_loggingt18", // 3228557596
     0xc0808ca0: "17_iq_corruptiontrail_08", // 3229650080
@@ -3997,6 +4117,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc17731c2: "17_msq_memory3_interact", // 3245814210
     0xc18b90d4: "craft_stonecuttinggemt52", // 3247149268
     0xc18f3fa0: "09a_s4_lureswarm_interact", // 3247390624
+    0xc1975209: "17_zqb_s4_success", // 3247919625
     0xc19bdf69: "1225_0401_siteinspection_success", // 3248217961
     0xc19d58ab: "io_99c_msq2_blightbombb_interact", // 3248314539
     0xc1a6427f: "processloggingexpbonust5", // 3248898687
@@ -4023,9 +4144,11 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc29923e6: "faction++v2_22", // 3264816102
     0xc29e6b78: "award_seasonalazothstaffbox", // 3265162104
     0xc29fcdc2: "0902_0401_factionhandoff_success", // 3265252802
+    0xc2aa52fc: "17_zqbs1_spidercave_footprints2_interact", // 3265942268
     0xc2af06a8: "14_sq_05_plant_subtitle_01_interact", // 3266250408
     0xc2b0a7fd: "95_s01_03_heroesposter3_interact", // 3266357245
     0xc2bfacc8: "pugfinder_expedition_postdailyrunscache", // 3267341512
+    0xc2cc7999: "17_zqbru4_statue_07_interact", // 3268180377
     0xc2f2acc3: "99g_msq_sm_plantbombs_success", // 3270683843
     0xc3138985: "99e_msq_05_igc_prisonreveal_interact", // 3272837509
     0xc31baa6d: "gather_lostmemory_08", // 3273370221
@@ -4050,6 +4173,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc45ed463: "1201_0108_introtosettlement_success", // 3294549091
     0xc47956ef: "pvp_coinlarge2", // 3296286447
     0xc47a3a2a: "99g_msq_sm_gatherrelics_brooch_interact", // 3296344618
+    0xc49149d2: "17_zqbs4_battery3_interact", // 3297855954
     0xc497c62f: "faction+v2_49", // 3298281007
     0xc49c543b: "castgypsum_darkmatter", // 3298579515
     0xc4a38574: "craft_weaponsmithinglowt3", // 3299050868
@@ -4078,6 +4202,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc61c1161: "msq_0090_findyrsa2_interact", // 3323728225
     0xc61e57fb: "1032_0203_onebridgetoofar_success", // 3323877371
     0xc624d735: "award_skin_2hblunderbuss_memoryweapon_box", // 3324303157
+    0xc639a9a4: "17_zqbru4_statue_05_interact", // 3325667748
     0xc63c81d2: "99d_msq_09_outpost_success_ranger", // 3325854162
     0xc64577c0: "95_s01_03_heroesposter1_interact", // 3326441408
     0xc64c2ae6: "09a_s17_protectranger_interact", // 3326880486
@@ -4113,6 +4238,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc7b7199a: "99g_msq_sm_attackmentally_success", // 3350665626
     0xc7d0d5cd: "98_m_04_bullseye_success", // 3352352205
     0xc7d525dc: "05a_sq_04_success", // 3352634844
+    0xc7e707fa: "17_zquru3_ssg_p4_02_interact", // 3353806842
     0xc7e71777: "craft_engineeringt0", // 3353810807
     0xc7ed107d: "cmission_success_smeltingprojectid3", // 3354202237
     0xc7fa9e51: "01_crewmates_success_occultist", // 3355090513
@@ -4144,6 +4270,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc96702f1: "9901_0023_agreatmovement_success", // 3378971377
     0xc96b6ebe: "gather_lostmemory_59", // 3379261118
     0xc97d1736: "c91_fq_06_vector_success", // 3380418358
+    0xc98f3995: "17_zqbs4_battery5_interact", // 3381606805
     0xc990d1f0: "12a_mb_lorenote_01_interact", // 3381711344
     0xc99b4c43: "naga_ancientguardian", // 3382398019
     0xc99d3007: "99e_motherwell_msq_purifystaff_interact", // 3382521863
@@ -4151,11 +4278,13 @@ var hashGameEventDataEventID = map[uint32]string{
     0xc9a8abb5: "0504_ancientbookcase_interact", // 3383274421
     0xc9ac1bb7: "pvp_factiontokenssmall", // 3383499703
     0xc9c1eebe: "98_marauders_03_captivea_interact", // 3384929982
+    0xc9c5b472: "17_zqbs2_house1searchwreckage_interact", // 3385177202
     0xc9d9ad37: "gather_loggingt14", // 3386486071
     0xc9db9c4d: "0330_0103_mardeashield_interact", // 3386612813
     0xc9e66a8a: "01_whisper_beach_04_event", // 3387320970
     0xc9f1f4b8: "arena_pve_limit_reached", // 3388077240
     0xc9fda295: "09a_s16_reroutepylon_interactb", // 3388842645
+    0xca0d2ff0: "17_zqu_s2_success", // 3389861872
     0xca1b125f: "99g_destroyenemy_isabellabubble_interact", // 3390771807
     0xca1dcba5: "95a_s02_heirofthesands_success", // 3390950309
     0xca374464: "16_side_13_wormspine_interact", // 3392619620
@@ -4175,10 +4304,12 @@ var hashGameEventDataEventID = map[uint32]string{
     0xcad561c1: "17_msq_halfbattery1_interact", // 3402981825
     0xcae5915c: "99g_msq_sm_healally_lichen03_interact", // 3404042588
     0xcaf126b7: "16_bs_whisper_imhotepjournalb_interact", // 3404801719
+    0xcaf977bd: "17_zquru3_ssg_p4_04_interact", // 3405346749
     0xcafc0b4a: "darkness_major_dt2_t2", // 3405515594
     0xcb054925: "09a_m2_rangerlocation_interact", // 3406121253
     0xcb070e8d: "99f_msq_05_tea_leaf_bush03_interact", // 3406237325
     0xcb1da5f5: "0831_0106_lastargument_receiver_success", // 3407717877
+    0xcb27d9e3: "17_zqbru4_statue_03_interact", // 3408386531
     0xcb2fdf66: "reward_mountitem_mountreward_box_1", // 3408912230
     0xcb356fd4: "1503_1506_boars_success", // 3409276884
     0xcb434732: "0523_0101_fq15_success", // 3410183986
@@ -4228,6 +4359,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xcdf84f6b: "event_myrkgardkey", // 3455602539
     0xcdfcea2e: "explorevista_eastbrimstone02", // 3455904302
     0xce09cfca: "06a_p_03_recovereyepiece_success", // 3456749514
+    0xce0ca780: "17_zquru3_ssg_p4_06_interact", // 3456935808
     0xce104161: "99g_msq_sm_healally_lichen01_interact", // 3457171809
     0xce226249: "darkness_major_dt5_t1", // 3458359881
     0xce2466ff: "io_99c_msq2_ancientchest_3_interact", // 3458492159
@@ -4264,6 +4396,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xcfaf0531: "cmission_failure_weavingprojectid3", // 3484353841
     0xcfb2f595: "worldevent_s2_success_major", // 3484611989
     0xcfbc3e73: "mission_success_explorer_t4", // 3485220467
+    0xcfd209de: "17_zqbru4_statue_01_interact", // 3486648798
     0xcfdf326f: "9910_0058_finallyexhale_success", // 3487511151
     0xcfea4653: "99f_msq_er_gatherallies_success", // 3488237139
     0xcffd5057: "award_owb_masterlootnaga", // 3489484887
@@ -4281,6 +4414,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xd0acc074: "0231_wolcottseasele_interact", // 3500982388
     0xd0adfc0e: "17_iq_corruption_whisper_07", // 3501063182
     0xd0ae319f: "05a_sq_05_success", // 3501076895
+    0xd0b1ce4a: "17_zqbs1_spidercave_startfootprints_interact", // 3501313610
     0xd0bc7e57: "1605_0801_timecircles_success", // 3502014039
     0xd0c3e741: "goldlockbox1", // 3502499649
     0xd0c57989: "99b_msq_07_burncasket_interact", // 3502602633
@@ -4413,7 +4547,9 @@ var hashGameEventDataEventID = map[uint32]string{
     0xd6a5175f: "cmission_failure_stalwartprojectid", // 3601143647
     0xd6cebd53: "pvp_factiontokensmedium1", // 3603873107
     0xd6e5d69b: "09a_s3_gorillabloodtraila_interact", // 3605386907
+    0xd6e71cf2: "17_zqbs3_garieltrydoor_interact", // 3605470450
     0xd6e86e32: "io_99d_msq_01_supplycratefood_interact", // 3605556786
+    0xd6ec464a: "17_zqb_s5_success", // 3605808714
     0xd6f32e29: "09a_s9_waveeventcomplete_interact", // 3606261289
     0xd6f8a51f: "io_02a_side08_coffind_interact", // 3606619423
     0xd7184421: "war_assist_minor", // 3608691745
@@ -4463,6 +4599,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xd8a2b99f: "1624_1101_tremorsinthesand_success", // 3634543007
     0xd8bf6012: "faction++v2_1", // 3636420626
     0xd8d66d13: "99g_msq_sm_healally_pheromone03_interact", // 3637931283
+    0xd8dcf472: "17_zqus1_encstartlucian_interact", // 3638359154
     0xd8e398e7: "09a_s20_success", // 3638794471
     0xd8e6b8c0: "pvpfactionv2_39", // 3638999232
     0xd8e880b6: "pvpfaction-v2_38", // 3639115958
@@ -4513,6 +4650,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xdac59c27: "99g_msq_sm_artifact2_teleport_interact", // 3670383655
     0xdacaf431: "99e_msq_05_artoriusshield_interact", // 3670733873
     0xdad5909c: "0210_0102_reaperslocus_success", // 3671429276
+    0xdadc479a: "17_zqbs1_spidercave_endfootprints_interact", // 3671869338
     0xdae52393: "factionv2_39", // 3672449939
     0xdae7c161: "gather_loggingt1", // 3672621409
     0xdaf60743: "craft_outfittingt4", // 3673556803
@@ -4521,6 +4659,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xdb127fb1: "08a02_08a01_theshowmustgoon_success", // 3675422641
     0xdb2a0509: "award_skin_2hgreataxe_memoryweapon_box", // 3676964105
     0xdb2e084e: "pvpfaction-v2_65", // 3677227086
+    0xdb33902b: "17_zquru4_getcarmillacrest_interact", // 3677589547
     0xdb3f2c2e: "pvpfaction+v2_16", // 3678350382
     0xdb505bf6: "17_msq_22_success", // 3679476726
     0xdb69bba2: "98_m_01_combatprowess_success", // 3681139618
@@ -4536,6 +4675,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xdbecc43e: "17_msq_upyrcarmilla_globalsuccess", // 3689727038
     0xdbfacab2: "99e_msq_08_adianapermission_success", // 3690646194
     0xdbfba6dc: "09a_s3_gorillabloodtrailg_interact", // 3690702556
+    0xdc05492a: "17_zqbru4_statue_09_interact", // 3691333930
     0xdc157f63: "sm_cmission_success_crafting_provisiont1_med", // 3692396387
     0xdc23bd2e: "99g_msq_sm_healally_pheromone01_interact", // 3693329710
     0xdc266ede: "wf_tour_3_success", // 3693506270
@@ -4564,6 +4704,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xdcfe2674: "01_06_recoveritems_success", // 3707643508
     0xdd39d162: "01_whisper_ftue_04_event", // 3711553890
     0xdd62ee6f: "craft_arcanat52", // 3714248303
+    0xdd763bb3: "17_zqu_s3_success", // 3715513267
     0xdd8a0578: "gather_loggingt5", // 3716810104
     0xdd8cf76e: "faction+v2_59", // 3717003118
     0xdd9bc35a: "craft_outfittingt0", // 3717972826
@@ -4599,6 +4740,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xdeec0e0a: "mutdiff2t3", // 3740012042
     0xdef24ac8: "12a_msq_25_crownregent_success", // 3740420808
     0xdefc85c0: "award_skin_head_inquisitionarcher_box", // 3741091264
+    0xdf0ad182: "17_zquru3_ssg_p5_10_interact", // 3742028162
     0xdf0e76e1: "09a_s3_gorillabloodtraile_interact", // 3742267105
     0xdf11c5f2: "90_ss2_quest03_success", // 3742483954
     0xdf2e643d: "mutdiff3t3", // 3744359485
@@ -4656,6 +4798,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xe18be616: "gather_soulwarden_crystal_reekwater", // 3784042006
     0xe19a314a: "10a_q4_chestb_interact", // 3784978762
     0xe19d6602: "1624_0401_orcuspoolb_interact", // 3785188866
+    0xe19ebd20: "17_zqbru4_statue_10_interact", // 3785276704
     0xe1a2e4af: "09a_m12_success", // 3785548975
     0xe1ea390f: "09a_s16_encounter_complete", // 3790223631
     0xe1ebca2f: "pvp_xplarge2_200", // 3790326319
@@ -4668,6 +4811,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xe2817bef: "0330_0103_kaipoaxe_interact", // 3800136687
     0xe28acb33: "craft_stonecuttinggemt1", // 3800746803
     0xe28e071a: "refine5", // 3800958746
+    0xe2912588: "17_zquru3_ssg_p5_09_interact", // 3801163144
     0xe29ad828: "cmission_success_cookingprojectid3", // 3801798696
     0xe29e8001: "1225_0302_insuringinvestmentb_success", // 3802038273
     0xe2a385c2: "factionv2_48", // 3802367426
@@ -4725,6 +4869,8 @@ var hashGameEventDataEventID = map[uint32]string{
     0xe52d87f1: "0332_0101_aspotofluxury_success", // 3844966385
     0xe5476af5: "1126_0102_atoast_success", // 3846662901
     0xe54f1847: "pvp_factiontokenssmall_20", // 3847166023
+    0xe55d05e7: "17_zquru2_searchtentmap_interact", // 3848078823
+    0xe56b6d1d: "17_zqbru4_statue_12_interact", // 3849022749
     0xe576d03f: "09a_m13_arcaneritual_1_interact", // 3849769023
     0xe582d81a: "pvp_factiontokenslarge", // 3850557466
     0xe5849e6e: "9904_0047_greatminds_success", // 3850673774
@@ -4788,6 +4934,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xe84b8fef: "cyclic_09a_m13_arcaneritual_interact", // 3897266159
     0xe8555d8d: "04a_side07_03_getport_success", // 3897908621
     0xe85d008b: "cmission_failure_firebarrelupgradeprojectid", // 3898409099
+    0xe8751d5a: "17_zqbru4_statue_14_interact", // 3899989338
     0xe87719ce: "99f_msq_er_fightliang_success_ranger", // 3900119502
     0xe87c3a6e: "17_sq_28008_breakmausoleum", // 3900455534
     0xe8833033: "pvp_coinlarge2_200", // 3900911667
@@ -4798,6 +4945,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xe8b2c7e2: "pvp_factiontokenssmall2_50", // 3904030690
     0xe8bc61e6: "1418_0201_lights_success", // 3904659942
     0xe8c287e5: "faction-v2_3", // 3905062885
+    0xe8cc786a: "17_zqus1_lucian_wavecomplete", // 3905714282
     0xe8d34111: "factionv2_19", // 3906158865
     0xe8d5a298: "1126_0101_stonecoldsecrets_success", // 3906314904
     0xe8f3f990: "99b_msq_05_yonasretreatprox_interact", // 3908303248
@@ -4872,6 +5020,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xec018a36: "17_iq_06_ritualcirclepuzzlestart", // 3959523894
     0xec13745a: "defendobject_sampleencounter_completed", // 3960697946
     0xec1e746b: "catacombskillevent_extraction_rafflebones", // 3961418859
+    0xec22ea12: "17_zqbs3_kidnaplost_footprints1_interact", // 3961711122
     0xec2b1dfe: "c10a_s9r_success", // 3962248702
     0xec2ce3ec: "mb_msq2_inspectstatue_tablet_interact", // 3962364908
     0xec2d9765: "1524_doubloonb_interact", // 3962410853
@@ -4885,6 +5034,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xec7a0d62: "gather_lostmemory_86", // 3967421794
     0xec7c1d14: "faction+v2_24", // 3967556884
     0xec7f8760: "pvp_factiontokensmedium_20", // 3967780704
+    0xec80cd67: "17_zqbru4_statue_16_interact", // 3967864167
     0xec831645: "1624_0401_orcuspoold_interact", // 3968013893
     0xec8aad9c: "1525_1520_rations_success", // 3968511388
     0xec9d811d: "95_s04_06_collectfirstrune_hint", // 3969745181
@@ -4981,6 +5131,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf1349189: "craft_cookingt5", // 4046754185
     0xf138c503: "award_skin_gloves_wurmhunter_box", // 4047029507
     0xf140712b: "1305_1315_singedbranches_quest_success", // 4047532331
+    0xf146657c: "17_zquru3_ssg_p5_01_interact", // 4047922556
     0xf14cd7e7: "gypsumgreenevent", // 4048345063
     0xf1575600: "reekwateruplevelchest_rare_gatherevent", // 4049032704
     0xf157f341: "16_side_18_cookfesenjan_success", // 4049072961
@@ -5019,12 +5170,15 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf307e9f5: "factionintro_marauders_recruitment_success", // 4077382133
     0xf31b0a05: "1625_0701_challengingpharaoh_success", // 4078635525
     0xf31e50ed: "io_99d_msq_barricadesdamage3_interact", // 4078850285
+    0xf32aa43c: "17_zqbru5_algarotcagedoor_interact", // 4079658044
     0xf3314eaf: "0503_0201_excisingtheblightedroot_success", // 4080094895
+    0xf33baaae: "17_zqbs4_pylon5_interact", // 4080773806
     0xf35ed172: "award_skin_chest_maraff2025_box", // 4083077490
     0xf364b2c4: "95_s04_01_mordredtracks3_interact", // 4083462852
     0xf36d0693: "06a_ww_voicedlorenote_03_interact", // 4084008595
     0xf3736def: "99g_msq_sm_bidfarewell_success_swordsman", // 4084428271
     0xf37f4fd8: "craft_jewelcraftinggemt5", // 4085207000
+    0xf3801335: "17_zqu_s1_success", // 4085257013
     0xf38105c7: "standinggrantwindsward", // 4085319111
     0xf3a1647d: "io_99c_msq2_ritualobject2_interact", // 4087440509
     0xf3ab807b: "gather_skinningt1", // 4088103035
@@ -5048,6 +5202,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf4bb5c56: "9926_0103_lostscarecrow_success", // 4105919574
     0xf4c64462: "gather_skinningt5", // 4106634338
     0xf4d50af6: "kill_player", // 4107602678
+    0xf4debc42: "17_zqus4_getfeastsupplies_interact", // 4108237890
     0xf4f5f354: "04a_side05_03_laundry_interact", // 4109759316
     0xf50d2573: "pvp_factiontokensmedium3_50", // 4111279475
     0xf50db559: "95a_s02_voicesofthedesert_success", // 4111316313
@@ -5073,6 +5228,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf59808fa: "0404_msq_allthatremainsgather5_success", // 4120381690
     0xf59fb1e3: "0831_0105_lastargument_perfection_success", // 4120883683
     0xf5a67370: "17_msq_20_success", // 4121326448
+    0xf5b3b541: "17_zquru3_ssg_p5_03_interact", // 4122195265
     0xf5c87a59: "99a_msq_10_ezraanvil_interact", // 4123556441
     0xf5e0f61b: "0902_0101_hearthandhome_success", // 4125160987
     0xf5e48cd2: "0319_0508_prsevensuccess", // 4125396178
@@ -5094,6 +5250,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf6eb2e38: "12a_side_15_collectresources_success", // 4142607928
     0xf700b8f3: "1624_0303_ancientscrolls_interact", // 4144019699
     0xf71773a0: "cmission_success_kill_boar_med", // 4145509280
+    0xf7450569: "17_zquru3_everard_wavecomplete", // 4148495721
     0xf751ce43: "0905_0306_brightazothflame_success", // 4149333571
     0xf75d65c2: "s_campandtools_success", // 4150093250
     0xf760a7e2: "pvpfactionv2_50", // 4150306786
@@ -5110,6 +5267,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf7c63032: "award_skin_covenantlight_box", // 4156960818
     0xf7cbf4d0: "95_s01_08_temp_hotonthetrail_success", // 4157338832
     0xf7dfa837: "17dw_underworld_coin_unlocked_07", // 4158629943
+    0xf7e123cf: "17_zqbs5_moonscaledoorexittd_interact", // 4158727119
     0xf7e3ddc8: "99g_morgaine_voicedlorenote_sm_01_whisper", // 4158905800
     0xf7e5bc4c: "io_99c_msq2_glowingorbsb_interact", // 4159028300
     0xf7eb80d0: "io_99d_msq_barricadesdamage1_interact", // 4159406288
@@ -5135,6 +5293,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf89d9c93: "0717_0101_mykgardarena_success", // 4171078803
     0xf8a99d19: "cmission_success_quest_edengrove_14", // 4171865369
     0xf8ab8cfb: "95a_s02_precariousposition_success", // 4171992315
+    0xf8adc506: "17_zquru3_ssg_p5_05_interact", // 4172137734
     0xf8d882e7: "pvp_factiontokenssmall1_200", // 4174938855
     0xf9031175: "95_s04_03_round1_selectrook_interact", // 4177727861
     0xf90476a4: "95_s04_01_searchring_success", // 4177819300
@@ -5152,6 +5311,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xf9b517a6: "pvpfaction-v2_59", // 4189394854
     0xf9bb2fd0: "pvpfactionv2_58", // 4189794256
     0xf9bdf3cb: "c10a_q4_success", // 4189975499
+    0xf9c0f372: "17_zqbs2_telescopecontrol_interact", // 4190172018
     0xf9c5dd7b: "1432_0103_lostdog_success", // 4190494075
     0xf9c75fbe: "mission_success_bounty_t2", // 4190592958
     0xf9d04f69: "0719_0101_reflectionsmountainheart_success", // 4191178601
@@ -5176,6 +5336,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xfa774746: "95_s01_03_interviews_se_interact", // 4202121030
     0xfa79e61f: "1426_0101_burnforge_interact", // 4202292767
     0xfa9bc7fb: "factionv2_6", // 4204513275
+    0xfad00ad4: "17_zqbs4_pylon1_interact", // 4207938260
     0xfad06778: "categoricalprogressionrankup", // 4207961976
     0xfadf85b7: "faction++v2_53", // 4208952759
     0xfaf6e756: "legacyofcrassus_boss", // 4210485078
@@ -5189,6 +5350,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xfb321a5c: "dailytrialadianareward", // 4214364764
     0xfb36d589: "pvp_factiontokenslarge1_15", // 4214674825
     0xfb3b6971: "1625_0101_legiongearc_interact", // 4214974833
+    0xfb43c91c: "17_zqus5_placeredgem_interact", // 4215523612
     0xfb4e2638: "award_skin_hands_marauderlegatust5_box", // 4216202808
     0xfb540efc: "pvp_coinmedium1_15", // 4216590076
     0xfb5d0c3c: "gather_lostmemory_79", // 4217179196
@@ -5205,6 +5367,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xfc4d999e: "1126_0102_thelastmystery_success", // 4232944030
     0xfc4e4363: "arena_swampbeast_reekwater", // 4232987491
     0xfc54c41f: "0906_cargosupplies_interact", // 4233413663
+    0xfc58153b: "17_zquru3_ssg_p5_07_interact", // 4233631035
     0xfc6ea460: "musicreward_great_buff_07", // 4235109472
     0xfc839b5c: "99d_msq_09_outpost_success_soldier", // 4236483420
     0xfca2626e: "95_s04_02_getdaichi_success", // 4238500462
@@ -5230,9 +5393,11 @@ var hashGameEventDataEventID = map[uint32]string{
     0xfdd4a36a: "99a_isabellawhisper_08_interact", // 4258571114
     0xfde79099: "pvp_coinmedium2_50", // 4259811481
     0xfdf603e2: "factionv2_2", // 4260758498
+    0xfe0a45e9: "17_zqbru5_challengedoortd_interact", // 4262086121
     0xfe0b8299: "9902_0052_saboteur_solo_success", // 4262167193
     0xfe15942b: "gather_harvestingt5", // 4262827051
     0xfe21bd79: "mission_failure_procurer_t2", // 4263624057
+    0xfe25dae9: "17_zqbs4_pylon3_interact", // 4263893737
     0xfe28f3c6: "1225_0501_mandatoryimprovements_success", // 4264096710
     0xfe302367: "98_marauders_03_explosiveplacementb_interact", // 4264567655
     0xfe440e0f: "99e_msq_04_prox_blightenc_interact", // 4265872911
@@ -5247,6 +5412,7 @@ var hashGameEventDataEventID = map[uint32]string{
     0xfe911d27: "award_owb_masterlootscarab", // 4270923047
     0xfe9ac446: "95_s04_04_magedoor3_interact", // 4271555654
     0xfe9c43d8: "craft_arcanat2", // 4271653848
+    0xfeb721a8: "17_zqbs2_corneliusstash_interact", // 4273414568
     0xfec75a1d: "event_myrkgardkeyfragment1", // 4274477597
     0xfed31cf2: "09a_m6_breakbars_interact", // 4275248370
     0xfed6acb5: "pvpmission_success_r5_lg", // 4275481781
