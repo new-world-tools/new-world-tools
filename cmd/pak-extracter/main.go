@@ -396,7 +396,7 @@ func addTask(id int64, pakFile *pak.Pak, file *pak.File) {
 				}
 
 				fileName := filepath.ToSlash(path.Join(filepath.Dir(relFilePath), buildWemName(filepath.Base(relFilePath), i, wemCount, bf.FileID(i))))
-				wemPath := filepath.ToSlash(filepath.Clean(filepath.Join(outputDir, strings.ReplaceAll(filepath.Dir(pakFile.GetPath()), basePath, ""), fileName)))
+				wemPath := filepath.ToSlash(filepath.Clean(filepath.Join(outputDir, fileName)))
 
 				dest, err := os.Create(wemPath)
 				if err != nil {
