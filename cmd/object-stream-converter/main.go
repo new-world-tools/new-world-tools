@@ -176,7 +176,13 @@ func main() {
 
 	var id int64
 	err = filepath.Walk(inputDir, func(path string, info fs.FileInfo, err error) error {
+		if err != nil {
+			return err
+		}
 		if info.IsDir() {
+			if !match(path + string(os.PathSeparator)) {
+				return filepath.SkipDir
+			}
 			return nil
 		}
 
