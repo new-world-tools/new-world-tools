@@ -31,6 +31,8 @@ class Texture:
     faces: int
     sizes: list
     streamed: int
+    top_level_part: Path | None = None
+    missing_mips: tuple = ()
 
     @classmethod
     def read(cls, path):
@@ -69,7 +71,52 @@ class Texture:
                 blocks = ((mip_width + 3) // 4) * ((mip_height + 3) // 4)
                 sizes.append(blocks * BLOCK_BYTES[fmt])
         texture = cls(path, header, width, height, fmt, faces, sizes, streamed)
+        texture.detect_parent_numbered_alpha()
         return texture
+
+    def detect_parent_numbered_alpha(self):
+        """Recognize shipped A8 streams numbered against a BC4 parent's mips."""
+        if (self.format != 65 or self.faces != 1 or self.streamed < 3
+                or self.streamed != len(self.sizes) - 3
+                or not self.path.name.lower().endswith('.dds.a')):
+            return
+        longer, shorter = max(self.width, self.height), min(self.width, self.height)
+        if (longer & (longer - 1) or shorter & (shorter - 1)
+                or longer // shorter not in (1, 2, 4)
+                or len(self.sizes) != longer.bit_length()):
+            return
+        gap = 2 + longer.bit_length() - shorter.bit_length()
+        parent_path = self.path.with_name(self.path.name[:-2])
+        try:
+            parent = Texture.read(parent_path)
+        except (OSError, ValueError):
+            return
+        if (parent.format != 80 or parent.faces != 1
+                or (parent.width, parent.height) != (self.width, self.height)
+                or len(parent.sizes) != shorter.bit_length() - 2
+                or parent.streamed != len(parent.sizes) - 3
+                or len(parent.sizes) + gap != len(self.sizes)
+                or parent.streamed + gap != self.streamed
+                or not uint(parent.header, 36) & 0x400):
+            return
+        # A normal alpha chain must use its own numbering. Only accept this
+        # alternate layout when all higher-numbered parts are absent and
+        # every existing part exactly matches its parent-numbered resolution.
+        if any(self.part(n).exists() for n in range(parent.streamed + 1, self.streamed + 1)):
+            return
+        try:
+            for mip in range(parent.streamed):
+                if self.part(parent.streamed - mip).stat().st_size != self.sizes[mip]:
+                    return
+        except OSError:
+            return
+        # Recover the original top level only; never invent or concatenate
+        # across the omitted alpha mips between streamed and persistent data.
+        self.top_level_part = self.part(parent.streamed)
+        self.missing_mips = tuple(
+            f'{max(1, self.width >> mip)}x{max(1, self.height >> mip)}'
+            for mip in range(parent.streamed, self.streamed)
+        )
 
     def part(self, number):
         if self.path.name.lower().endswith('.dds.a'):
@@ -90,6 +137,10 @@ class Texture:
         header[116:128] = bytes(12)
         struct.pack_into('<I', header, 140, 1)
         struct.pack_into('<I', header, 28, len(self.sizes))
+        if self.top_level_part is not None:
+            struct.pack_into('<I', header, 28, 1)
+            struct.pack_into('<I', header, 8, uint(header, 8) & ~0x20000)
+            struct.pack_into('<I', header, 108, 0x1000)
         if self.format in PIXEL_BYTES:
             struct.pack_into('<I', header, 8, (uint(header, 8) | 8) & ~0x80000)
             struct.pack_into('<I', header, 20, self.width * PIXEL_BYTES[self.format])
@@ -107,6 +158,11 @@ class Texture:
         expected = HEADER_SIZE + persistent_size * self.faces
         if self.path.stat().st_size != expected:
             raise ValueError(f'Base size mismatch: expected {expected} bytes')
+        if self.top_level_part is not None:
+            data = self.top_level_part.read_bytes()
+            if len(data) != self.sizes[0]:
+                raise ValueError('Parent-numbered alpha top-level size changed')
+            return [data]
         raw = self.path.read_bytes()[HEADER_SIZE:]
         face_data = [bytearray() for _ in range(self.faces)]
         for mip, size in enumerate(self.sizes[:self.streamed]):

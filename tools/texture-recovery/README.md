@@ -124,3 +124,33 @@ previews; HDR faces are tone-mapped.
 The production journal records 119 completed cubemap sources: 117 BC6H HDR and
 two R32_FLOAT depth cubes. No new conversion or visual inspection was performed
 when packaging this extension for submission.
+
+## Parent-numbered A8 alpha streams
+
+Some shipped alpha headers declare mip levels that the PAK does not supply.
+Their numbered files follow the shorter BC4 parent chain instead. A narrowly
+guarded fallback preserves the original full-resolution pixels from these files
+without inventing the missing mip levels.
+
+Recognition requires power-of-two 1:1, 2:1, or 4:1 dimensions, a matching BC4
+parent, the exact corresponding difference in mip counts, three persistent
+levels, absent higher-numbered alpha parts, and the expected byte length of
+every supplied part. Other mismatches remain failures.
+
+The journal explicitly records `assembled_mip_levels: 1`, `top_level_part`,
+`missing_mip_dimensions`, and `recovery_note`. If retained, the normalized DDS
+also contains only that original top level. PNG pixels come directly from the
+full-resolution A8 stream; missing lower-resolution levels are not fabricated.
+
+The 2026-12-07 source inventory identified 85 affected textures among 94 A8
+sources: 71 square, ten 2:1, and four 4:1. Square examples omit 16 x 16 and
+8 x 8 alpha levels; rectangular examples have the corresponding three or four
+missing levels. Examples include `impact_environment_01_height.dds.a`,
+`jav_char_crackedrock_height.dds.a`, and
+`jav_struc_ruins_destruction_decal_d_height.dds.a`.
+
+PAK directory metadata matched the extracted names and sizes. The production
+retry recovered all 85 full-resolution images with explicit missing-mip records.
+With the ordinary 2D and cubemap support, the combined production total was
+53,739 recovered DDS sources. No new conversion runs or tests were performed
+when preparing this extension for submission.

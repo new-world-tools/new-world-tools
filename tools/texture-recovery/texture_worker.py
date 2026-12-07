@@ -30,6 +30,12 @@ def process_texture(texture, relative, output, keep_dds):
         record.update(status='completed', outputs=outputs, width=texture.width,
                       height=texture.height, dxgi_format=texture.format,
                       faces=texture.faces, streamed_mips=texture.streamed)
+        if texture.top_level_part is not None:
+            record.update(assembled_mip_levels=1, top_level_part=texture.top_level_part.name,
+                          missing_mip_dimensions=texture.missing_mips,
+                          recovery_note='Full-resolution A8 recovered from parent-numbered stream; '
+                                        f'missing {", ".join(texture.missing_mips)} source mips '
+                                        'were not fabricated')
     except ConverterFault as error:
         _fatal_error = str(error)
         record.update(status='fatal_converter', error=_fatal_error)

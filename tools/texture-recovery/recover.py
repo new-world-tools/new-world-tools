@@ -112,6 +112,8 @@ def record_result(report, counts, record):
     counts[record['status']] += 1
     if record.get('error'):
         print(f"{record['status'].upper()} {record['source']}: {record['error']}", flush=True)
+    if record.get('recovery_note'):
+        print(f"RECOVERED_TOP_LEVEL {record['source']}: {record['recovery_note']}", flush=True)
     if sum(counts.values()) % 100 == 0:
         print(json.dumps(dict(counts)), flush=True)
 
