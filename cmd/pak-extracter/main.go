@@ -1,17 +1,34 @@
 package main
 
 import (
+	"archive/zip"
+	"bufio"
+	"bytes"
+	"context"
+	"crypto/sha1"
 	"flag"
 	"fmt"
+	"io"
 	"log"
 	"os"
+	"path"
 	"path/filepath"
 	"regexp"
+	"runtime"
 	"sort"
+	"strings"
+	"sync"
+	"time"
 
+	"github.com/go-ole/go-ole"
+	"github.com/new-world-tools/new-world-tools/dds"
 	"github.com/new-world-tools/new-world-tools/hash"
 	"github.com/new-world-tools/new-world-tools/pak"
 	"github.com/new-world-tools/new-world-tools/profiler"
+	"github.com/new-world-tools/new-world-tools/reader"
+	"github.com/new-world-tools/new-world-tools/reader/azcs"
+	"github.com/xypwn/filediver/wwise"
+	"github.com/zelenin/go-texconv"
 	workerpool "github.com/zelenin/go-worker-pool"
 )
 
@@ -258,4 +275,401 @@ func match(fileName string) bool {
 	} else {
 		return !excludeRe.MatchString(fileName) && includeRe.MatchString(fileName)
 	}
+}
+
+var luacSig = []byte{0x04, 0x00, 0x1b, 0x4c, 0x75, 0x61}
+
+type TaskError struct {
+	Pak  string
+	Path string
+	Err  error
+}
+
+func (err *TaskError) Error() string {
+	return fmt.Sprintf("[%s:/%s] %s", err.Pak, err.Path, err.Err)
+}
+
+func newTaskError(pak string, path string, err error) *TaskError {
+	return &TaskError{
+		Pak:  pak,
+		Path: path,
+		Err:  err,
+	}
+}
+
+var wemSig = []byte("RIFF")
+
+func addTask(id int64, pakFile *pak.Pak, file *pak.File) {
+	pool.AddTask(func(ctx context.Context) error {
+		var err error
+
+		relFilePath := relativeFilePath(pakFile.GetPath(), file.Name)
+		fullFilePath := filepath.ToSlash(filepath.Clean(filepath.Join(outputDir, relFilePath)))
+		err = os.MkdirAll(filepath.Dir(fullFilePath), 0755)
+		if err != nil {
+			return newTaskError(pakFile.GetPath(), file.Name, err)
+		}
+
+		dest, err := os.Create(fullFilePath)
+		if err != nil {
+			return newTaskError(pakFile.GetPath(), file.Name, err)
+		}
+
+		decompressReader, err := file.Decompress()
+		if err != nil {
+			return newTaskError(pakFile.GetPath(), file.Name, err)
+		}
+		defer decompressReader.Close()
+
+		var r io.Reader
+
+		bufReader := bufio.NewReaderSize(decompressReader, 1024*1024)
+
+		sigData, err := bufReader.Peek(8)
+		if err != nil && err != io.EOF {
+			return newTaskError(pakFile.GetPath(), file.Name, err)
+		}
+
+		r = bufReader
+
+		if decompressAzcs {
+			if bytes.Equal(azcs.Signature, sigData[:len(azcs.Signature)]) {
+				r, err = azcs.NewReader(r)
+				if err != nil {
+					return newTaskError(pakFile.GetPath(), file.Name, err)
+				}
+			}
+		}
+
+		if fixLuac {
+			if bytes.Equal(luacSig, sigData[:len(luacSig)]) {
+				err = reader.SkipBytes(r, 2)
+				if err != nil {
+					return newTaskError(pakFile.GetPath(), file.Name, err)
+				}
+			}
+		}
+
+		if hashSumFile == "" {
+			_, err = io.Copy(dest, r)
+			if err != nil {
+				return newTaskError(pakFile.GetPath(), file.Name, err)
+			}
+		} else {
+			hasher := sha1.New()
+			reader := io.TeeReader(r, hasher)
+
+			_, err = io.Copy(dest, reader)
+			if err != nil {
+				return newTaskError(pakFile.GetPath(), file.Name, err)
+			}
+
+			hashRegistry.Add(relFilePath, hasher.Sum(nil))
+		}
+
+		if err := dest.Close(); err != nil {
+			return err
+		}
+
+		err = os.Chtimes(fullFilePath, time.Now(), file.GetModifiedTime())
+		if err != nil {
+			return err
+		}
+
+		rememberTexture(fullFilePath, relFilePath)
+
+		if extractWem && filepath.Ext(file.Name) == ".bnk" {
+			f, err := os.Open(fullFilePath)
+			if err != nil {
+				return err
+			}
+
+			bf, err := wwise.OpenBnk(f, nil)
+			if err != nil {
+				return err
+			}
+
+			wemCount := bf.NumFiles()
+			for i := range wemCount {
+				rs, err := bf.OpenFile(i)
+				if err != nil {
+					return err
+				}
+
+				buf := bufio.NewReaderSize(rs, 1024*1024)
+				sample, err := buf.Peek(4)
+				if err != nil {
+					return err
+				}
+
+				if !bytes.Equal(wemSig, sample) {
+					continue
+				}
+
+				fileName := filepath.ToSlash(path.Join(filepath.Dir(relFilePath), buildWemName(filepath.Base(relFilePath), i, wemCount, bf.FileID(i))))
+				wemPath := filepath.ToSlash(filepath.Clean(filepath.Join(outputDir, fileName)))
+
+				dest, err := os.Create(wemPath)
+				if err != nil {
+					return err
+				}
+
+				if hashSumFile == "" {
+					_, err = io.Copy(dest, buf)
+					if err != nil {
+						return newTaskError(pakFile.GetPath(), fileName, err)
+					}
+				} else {
+					hasher := sha1.New()
+					reader := io.TeeReader(buf, hasher)
+
+					_, err = io.Copy(dest, reader)
+					if err != nil {
+						return newTaskError(pakFile.GetPath(), fileName, err)
+					}
+
+					hashRegistry.Add(fileName, hasher.Sum(nil))
+				}
+
+				dest.Close()
+			}
+
+			f.Close()
+
+			if wemCount > 0 {
+				os.Remove(fullFilePath)
+				if hashSumFile != "" {
+					hashRegistry.Remove(relFilePath)
+				}
+			}
+		}
+
+		return nil
+	})
+}
+
+func buildWemName(fileName string, index int, maxIndex int, wemId uint32) string {
+	width := len(fmt.Sprint(maxIndex))
+	if width < 2 {
+		width = 2
+	}
+	return fmt.Sprintf("%s-%0*d-%d.wem", strings.TrimSuffix(fileName, filepath.Ext(fileName)), width, index+1, wemId)
+}
+
+func relativeFilePath(pakPath, name string) string {
+	basePath := inputPath
+	if rePak.MatchString(inputPath) {
+		basePath = filepath.Dir(inputPath)
+	}
+	return filepath.ToSlash(filepath.Join(strings.ReplaceAll(filepath.Dir(pakPath), basePath, ""), name))
+}
+
+// Filters choose texture families when conversion is enabled. Discover their
+// names before extracting, since a header and its parts may live in later PAKs.
+func selectTextureFamilies(archives []*pak.Pak) (map[string]bool, error) {
+	selected := make(map[string]bool)
+	if convertDdsTo == "" {
+		return selected, nil
+	}
+	for _, archive := range archives {
+		catalog, err := zip.OpenReader(archive.GetPath())
+		if err != nil {
+			return nil, err
+		}
+		for _, file := range catalog.File {
+			if !match(file.Name) {
+				continue
+			}
+			if family := textureFamily(relativeFilePath(archive.GetPath(), file.Name)); family != "" {
+				selected[family] = true
+			}
+		}
+		if err := catalog.Close(); err != nil {
+			return nil, fmt.Errorf("close PAK catalog: %w", err)
+		}
+	}
+	return selected, nil
+}
+
+func textureFamily(path string) string {
+	match := textureNames.FindStringIndex(path)
+	if match == nil {
+		return ""
+	}
+	return filepath.Clean(path[:match[0]+4])
+}
+
+var textureNames = regexp.MustCompile(`(?i)\.dds(?:\.a|\.[0-9]+a?)?$`)
+var textureParts = regexp.MustCompile(`(?i)\.dds\.([0-9]+)(a?)$`)
+var textureInputs = struct {
+	sync.Mutex
+	paths map[string]string
+}{paths: make(map[string]string)}
+
+func rememberTexture(fullPath, relativePath string) {
+	if convertDdsTo == "" || !textureNames.MatchString(fullPath) {
+		return
+	}
+	textureInputs.Lock()
+	defer textureInputs.Unlock()
+	textureInputs.paths[filepath.Clean(fullPath)] = relativePath
+}
+
+// Conversion runs only after every extraction task has finished. Parent and
+// attached-alpha inputs survive until both conversions and hashes succeed.
+func convertTextures() int {
+	finish, err := beginTextureConversion()
+	if err != nil {
+		log.Printf("Texture conversion: %s", err)
+		return 1
+	}
+	defer finish()
+	groups := make(map[string][]string)
+	missing := make(map[string]bool)
+	for path := range textureInputs.paths {
+		lower := strings.ToLower(path)
+		if strings.HasSuffix(lower, ".dds") || strings.HasSuffix(lower, ".dds.a") {
+			key := path
+			if strings.HasSuffix(lower, ".a") {
+				key = path[:len(path)-2]
+			}
+			groups[key] = append(groups[key], path)
+			continue
+		}
+		match := textureParts.FindStringSubmatchIndex(path)
+		if match == nil {
+			continue
+		}
+		header := path[:match[0]+4]
+		if match[4] != match[5] {
+			header += ".a"
+		}
+		if _, ok := textureInputs.paths[header]; !ok {
+			missing[header] = true
+		}
+	}
+	failures := len(missing)
+	for header := range missing {
+		log.Printf("Missing selected DDS header: %s", header)
+	}
+	keys := make([]string, 0, len(groups))
+	for key := range groups {
+		keys = append(keys, key)
+	}
+	sort.Strings(keys)
+	for _, key := range keys {
+		sort.Strings(groups[key])
+		if err := convertTextureGroup(groups[key], missing[key+".a"]); err != nil {
+			log.Printf("Texture %s: %s", key, err)
+			failures++
+		}
+	}
+	return failures
+}
+
+func convertTextureGroup(paths []string, keepSources bool) error {
+	var sources []string
+	var firstError error
+	for _, path := range paths {
+		log.Printf("Converting: %s", textureInputs.paths[path])
+		result, err := dds.Convert(path, convertDdsTo, func(args []string) (int, error) {
+			return texconv.Texconv(args, false, false, true)
+		})
+		if err != nil {
+			log.Printf("DDS %s: %s", path, err)
+			if firstError == nil {
+				firstError = err
+			}
+		}
+		if result == nil {
+			continue
+		}
+		if result.Notice != "" {
+			log.Printf("DDS %s: %s", path, result.Notice)
+		}
+		for _, output := range result.Outputs {
+			if err := hashTextureOutput(path, output); err != nil {
+				if firstError == nil {
+					firstError = err
+				}
+			}
+		}
+		sources = append(sources, result.Sources...)
+	}
+	if firstError != nil {
+		return firstError
+	}
+	if keepSources {
+		log.Printf("Keeping parent sources for orphan attached-alpha streams")
+		return nil
+	}
+	// An unselected attached alpha still needs the parent header for recovery.
+	for _, path := range paths {
+		if strings.HasSuffix(strings.ToLower(path), ".dds") {
+			alpha := path + ".a"
+			if _, selected := textureInputs.paths[alpha]; !selected {
+				if _, err := os.Stat(alpha); err == nil {
+					log.Printf("Keeping DDS sources: attached alpha was not selected: %s", alpha)
+					return nil
+				} else if !os.IsNotExist(err) {
+					return err
+				}
+			}
+		}
+	}
+	for _, source := range sources {
+		// Only clean files extracted in this pass; never remove an old sidecar.
+		name, selected := textureInputs.paths[filepath.Clean(source)]
+		if !selected {
+			continue
+		}
+		if err := os.Remove(source); err != nil {
+			return fmt.Errorf("remove source: %w", err)
+		}
+		if hashSumFile != "" {
+			for hashRegistry.Remove(name) {
+			}
+		}
+	}
+	return nil
+}
+
+func hashTextureOutput(source, output string) error {
+	if hashSumFile == "" {
+		return nil
+	}
+	f, err := os.Open(output)
+	if err != nil {
+		return err
+	}
+	defer f.Close()
+	hasher := sha1.New()
+	if _, err := io.Copy(hasher, f); err != nil {
+		return err
+	}
+	relative := filepath.Join(filepath.Dir(textureInputs.paths[source]), filepath.Base(output))
+	name := filepath.ToSlash(relative)
+	for hashRegistry.Remove(name) {
+	}
+	hashRegistry.Add(name, hasher.Sum(nil))
+	return nil
+}
+
+func beginTextureConversion() (func(), error) {
+	if runtime.GOOS != "windows" {
+		return func() {}, nil
+	}
+	// Keep WIC's cached factory and every texconv call on one initialized thread.
+	runtime.LockOSThread()
+	err := ole.CoInitializeEx(0, ole.COINIT_MULTITHREADED)
+	if err != nil {
+		if status, ok := err.(*ole.OleError); !ok || status.Code() != 1 {
+			runtime.UnlockOSThread()
+			return nil, err
+		}
+	}
+	return func() {
+		ole.CoUninitialize()
+		runtime.UnlockOSThread()
+	}, nil
 }
