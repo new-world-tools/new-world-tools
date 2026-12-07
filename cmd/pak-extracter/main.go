@@ -427,7 +427,9 @@ func addTask(id int64, pakFile *pak.Pak, file *pak.File) {
 
 			if wemCount > 0 {
 				os.Remove(fullFilePath)
-				hashRegistry.Remove(relFilePath)
+				if hashSumFile != "" {
+					hashRegistry.Remove(relFilePath)
+				}
 			}
 		}
 
