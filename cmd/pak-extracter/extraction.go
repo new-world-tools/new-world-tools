@@ -45,12 +45,7 @@ func addTask(id int64, pakFile *pak.Pak, file *pak.File) {
 	pool.AddTask(func(ctx context.Context) error {
 		var err error
 
-		basePath := inputPath
-		if rePak.MatchString(inputPath) {
-			basePath = filepath.Dir(inputPath)
-		}
-
-		relFilePath := filepath.ToSlash(filepath.Join(strings.ReplaceAll(filepath.Dir(pakFile.GetPath()), basePath, ""), file.Name))
+		relFilePath := relativeFilePath(pakFile.GetPath(), file.Name)
 		fullFilePath := filepath.ToSlash(filepath.Clean(filepath.Join(outputDir, relFilePath)))
 		err = os.MkdirAll(filepath.Dir(fullFilePath), 0755)
 		if err != nil {
@@ -201,4 +196,12 @@ func buildWemName(fileName string, index int, maxIndex int, wemId uint32) string
 		width = 2
 	}
 	return fmt.Sprintf("%s-%0*d-%d.wem", strings.TrimSuffix(fileName, filepath.Ext(fileName)), width, index+1, wemId)
+}
+
+func relativeFilePath(pakPath, name string) string {
+	basePath := inputPath
+	if rePak.MatchString(inputPath) {
+		basePath = filepath.Dir(inputPath)
+	}
+	return filepath.ToSlash(filepath.Join(strings.ReplaceAll(filepath.Dir(pakPath), basePath, ""), name))
 }
