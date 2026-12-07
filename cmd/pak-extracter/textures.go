@@ -101,6 +101,9 @@ func convertTextureGroup(paths []string, keepSources bool) error {
 		if result == nil {
 			continue
 		}
+		if result.Notice != "" {
+			log.Printf("DDS %s: %s", path, result.Notice)
+		}
 		for _, output := range result.Outputs {
 			if err := hashTextureOutput(path, output); err != nil {
 				if firstError == nil {

@@ -22,6 +22,9 @@ var blockBytes = map[uint32]int64{
 var pixelBytes = map[uint32]int64{28: 4, 29: 4, 41: 4, 65: 1}
 
 type texture struct {
+	topLevelPart          string
+	alphaParts            int
+	missingMips           []string
 	faces                 int
 	path                  string
 	header                [headerSize]byte
@@ -98,6 +101,7 @@ func readTexture(path string) (*texture, error) {
 		}
 		t.sizes = append(t.sizes, size)
 	}
+	t.detectParentNumberedAlpha()
 	return t, nil
 }
 
@@ -115,6 +119,11 @@ func (t *texture) normalized(preview, singleFace bool) []byte {
 	if pixels := pixelBytes[t.format]; pixels != 0 {
 		put(8, (t.get(8)|8)&^0x80000)
 		put(20, t.width*uint32(pixels))
+	}
+	if t.topLevelPart != "" {
+		put(28, 1)
+		put(8, binary.LittleEndian.Uint32(header[8:])&^0x20000)
+		put(108, 0x1000)
 	}
 	if preview && t.format == 65 {
 		put(128, 61)
