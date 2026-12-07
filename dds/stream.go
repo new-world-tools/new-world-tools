@@ -16,7 +16,11 @@ func (t *texture) part(number int) string {
 
 func (t *texture) sources() []string {
 	paths := []string{t.path}
-	for n := 1; n <= t.streamed; n++ {
+	parts := t.streamed
+	if t.topLevelPart != "" {
+		parts = t.alphaParts
+	}
+	for n := 1; n <= parts; n++ {
 		paths = append(paths, t.part(n))
 	}
 	return paths
@@ -33,6 +37,14 @@ func (t *texture) persistentSize() int64 {
 func (t *texture) validate() error {
 	if err := exactSize(t.path, headerSize+t.persistentSize()*int64(t.faces)); err != nil {
 		return err
+	}
+	if t.topLevelPart != "" {
+		for mip := 0; mip < t.alphaParts; mip++ {
+			if err := exactSize(t.part(t.alphaParts-mip), t.sizes[mip]); err != nil {
+				return err
+			}
+		}
+		return nil
 	}
 	for mip, size := range t.sizes[:t.streamed] {
 		if err := exactSize(t.part(t.streamed-mip), size*int64(t.faces)); err != nil {
@@ -71,6 +83,12 @@ func (t *texture) write(path string, face int, preview bool) error {
 	defer f.Close()
 	if _, err := f.Write(t.normalized(preview, face >= 0)); err != nil {
 		return err
+	}
+	if t.topLevelPart != "" {
+		if err := copyRange(f, t.topLevelPart, 0, t.sizes[0]); err != nil {
+			return err
+		}
+		return f.Close()
 	}
 	first, count := 0, t.faces
 	if face >= 0 {

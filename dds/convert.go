@@ -16,6 +16,7 @@ type ImageConverter func(args []string) (int, error)
 // Result identifies published derivatives and source files eligible for cleanup.
 // The caller must wait for attached-alpha conversion before deleting a parent DDS.
 type Result struct {
+	Notice  string
 	Outputs []string
 	Sources []string
 }
@@ -58,6 +59,10 @@ func Convert(source, format string, converter ImageConverter) (*Result, error) {
 		}
 	} else {
 		result.Sources = t.sources()
+		if t.topLevelPart != "" {
+			result.Notice = fmt.Sprintf("Recovered original full-resolution A8 from %s; only one mip emitted; missing %s source mips were not fabricated",
+				filepath.Base(t.topLevelPart), strings.Join(t.missingMips, ", "))
+		}
 		if t.retain() || t.faces == 1 {
 			if err := t.write(full, -1, !t.retain()); err != nil {
 				return nil, err

@@ -67,3 +67,18 @@ and depth cubes retain their complete original-precision DDS as well as all
 six previews. Other arrays are never treated as single cubes.
 
 See Microsoft's [DX10 header specification](https://learn.microsoft.com/en-us/windows/win32/direct3ddds/dds-header-dxt10).
+
+## Parent-numbered attached alpha
+
+Some shipped A8 `.dds.a` headers declare a full mip chain but use a shorter
+BC4 parent's part numbering. For power-of-two 1:1, 2:1 and 4:1 layouts, recovery
+requires the matching parent dimensions, mip counts, attached-alpha flag,
+absent higher-numbered parts and exact sizes for every supplied alpha part.
+
+Only the original full-resolution alpha is recovered in this case. Missing
+intermediate mip levels are never synthesized or concatenated across. The
+extractor logs the source part, the one-mip result and every omitted dimension.
+The original alpha base and its supplied parts are cleaned up only after the
+parent/alpha group succeeds. Missing parents and inconsistent layouts remain
+errors with their sources preserved. These checks do not guess relationships
+between similarly named files in other directories.
