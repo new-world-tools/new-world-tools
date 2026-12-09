@@ -28,9 +28,11 @@ func Convert(source, format string, converter ImageConverter) (*Result, error) {
 	if converter == nil {
 		return nil, fmt.Errorf("image converter is required")
 	}
+
 	if format != "png" && format != "jpg" {
 		return nil, fmt.Errorf("unsupported output format %q", format)
 	}
+
 	t, err := readTexture(source)
 	legacy := errors.Is(err, errLegacy)
 	if err != nil && !legacy {
@@ -110,6 +112,12 @@ func preview(path, format string, t *texture, converter ImageConverter) (string,
 			target += "_SRGB"
 		}
 	}
+
+	// formats without explicitly specifying sRGB produce incorrect colors. if this turns out to cause color distortions, reconsider this decision
+	if !strings.HasSuffix(target, "_SRGB") {
+		target += "_SRGB"
+	}
+
 	input := path
 	if runtime.GOOS == "linux" { // The existing wrapper does not accept absolute Linux paths.
 		cwd, err := os.Getwd()
