@@ -1,10 +1,10 @@
 module github.com/new-world-tools/new-world-tools
 
-go 1.25.0
+go 1.27.4
 
 require (
-	github.com/go-ole/go-ole v1.3.0
 	github.com/expr-lang/expr v1.16.3
+	github.com/go-ole/go-ole v1.3.0
 	github.com/goccy/go-json v0.10.2
 	github.com/goccy/go-yaml v1.11.0
 	github.com/gofrs/uuid v4.3.0+incompatible

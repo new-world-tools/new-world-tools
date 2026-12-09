@@ -11,13 +11,13 @@ type Hash struct {
 }
 
 type Registry struct {
-	hashes []*Hash
 	mu     sync.Mutex
+	hashes map[string][]byte
 }
 
 func NewRegistry() *Registry {
 	return &Registry{
-		hashes: []*Hash{},
+		hashes: map[string][]byte{},
 	}
 }
 
@@ -25,37 +25,39 @@ func (registry *Registry) Add(fileName string, hash []byte) {
 	registry.mu.Lock()
 	defer registry.mu.Unlock()
 
-	registry.hashes = append(registry.hashes, &Hash{
-		FileName: fileName,
-		Hash:     hash,
-	})
+	registry.hashes[fileName] = hash
 }
 
 func (registry *Registry) Remove(fileName string) bool {
 	registry.mu.Lock()
 	defer registry.mu.Unlock()
 
-	for i, h := range registry.hashes {
-		if h.FileName == fileName {
-			last := len(registry.hashes) - 1
-			registry.hashes[i] = registry.hashes[last]
-			registry.hashes[last] = nil
-			registry.hashes = registry.hashes[:last]
-
-			return true
-		}
+	_, ok := registry.hashes[fileName]
+	if ok {
+		delete(registry.hashes, fileName)
 	}
 
-	return false
+	return ok
 }
 
 func (registry *Registry) Hashes() []*Hash {
 	registry.mu.Lock()
 	defer registry.mu.Unlock()
 
-	sort.Slice(registry.hashes, func(i, j int) bool {
-		return registry.hashes[i].FileName < registry.hashes[j].FileName
+	hashes := make([]*Hash, len(registry.hashes))
+
+	var i int
+	for k, v := range registry.hashes {
+		hashes[i] = &Hash{
+			FileName: k,
+			Hash:     v,
+		}
+		i++
+	}
+
+	sort.Slice(hashes, func(i, j int) bool {
+		return hashes[i].FileName < hashes[j].FileName
 	})
 
-	return registry.hashes
+	return hashes
 }

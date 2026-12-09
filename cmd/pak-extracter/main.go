@@ -203,10 +203,11 @@ func main() {
 
 	pool.Wait()
 	<-errorsDone
+
 	textureErrors := 0
 	if convertDdsTo != "" {
 		if extractionErrors == 0 {
-			textureErrors = convertTextures()
+			textureErrors = convertTextures(threads)
 		} else {
 			log.Printf("Skipping DDS conversion because extraction failed")
 		}
@@ -216,9 +217,6 @@ func main() {
 		log.Printf("Writing %s", hashSumFile)
 
 		hashes := hashRegistry.Hashes()
-		sort.Slice(hashes, func(i, j int) bool {
-			return hashes[i].FileName < hashes[j].FileName
-		})
 
 		hashSumsFile, err := os.Create(hashSumFile)
 		if err != nil {
@@ -501,29 +499,35 @@ func textureFamily(path string) string {
 
 var textureNames = regexp.MustCompile(`(?i)\.dds(?:\.a|\.[0-9]+a?)?$`)
 var textureParts = regexp.MustCompile(`(?i)\.dds\.([0-9]+)(a?)$`)
+
 var textureInputs = struct {
 	sync.Mutex
 	paths map[string]string
-}{paths: make(map[string]string)}
+}{
+	paths: make(map[string]string),
+}
 
 func rememberTexture(fullPath, relativePath string) {
 	if convertDdsTo == "" || !textureNames.MatchString(fullPath) {
 		return
 	}
+
 	textureInputs.Lock()
 	defer textureInputs.Unlock()
+
 	textureInputs.paths[filepath.Clean(fullPath)] = relativePath
 }
 
 // Conversion runs only after every extraction task has finished. Parent and
 // attached-alpha inputs survive until both conversions and hashes succeed.
-func convertTextures() int {
+func convertTextures(threads int64) int {
 	finish, err := beginTextureConversion()
 	if err != nil {
 		log.Printf("Texture conversion: %s", err)
 		return 1
 	}
 	defer finish()
+
 	groups := make(map[string][]string)
 	missing := make(map[string]bool)
 	for path := range textureInputs.paths {
@@ -536,34 +540,63 @@ func convertTextures() int {
 			groups[key] = append(groups[key], path)
 			continue
 		}
+
 		match := textureParts.FindStringSubmatchIndex(path)
 		if match == nil {
 			continue
 		}
+
 		header := path[:match[0]+4]
 		if match[4] != match[5] {
 			header += ".a"
 		}
+
 		if _, ok := textureInputs.paths[header]; !ok {
 			missing[header] = true
 		}
 	}
+
 	failures := len(missing)
 	for header := range missing {
 		log.Printf("Missing selected DDS header: %s", header)
 	}
+
 	keys := make([]string, 0, len(groups))
 	for key := range groups {
 		keys = append(keys, key)
 	}
 	sort.Strings(keys)
+
+	pool = workerpool.NewPool(threads, 1000)
+
+	go func() {
+		errorChan := pool.Errors()
+
+		for {
+			err, ok := <-errorChan
+			if !ok {
+				break
+			}
+
+			failures++
+			log.Printf("err: %s", err)
+		}
+	}()
+
 	for _, key := range keys {
 		sort.Strings(groups[key])
-		if err := convertTextureGroup(groups[key], missing[key+".a"]); err != nil {
-			log.Printf("Texture %s: %s", key, err)
-			failures++
-		}
+
+		pool.AddTask(func(ctx context.Context) error {
+			if err := convertTextureGroup(groups[key], missing[key+".a"]); err != nil {
+				return fmt.Errorf("Texture %s: %w", key, err)
+			}
+
+			return nil
+		})
 	}
+
+	pool.Wait()
+
 	return failures
 }
 
@@ -572,6 +605,7 @@ func convertTextureGroup(paths []string, keepSources bool) error {
 	var firstError error
 	for _, path := range paths {
 		log.Printf("Converting: %s", textureInputs.paths[path])
+
 		result, err := dds.Convert(path, convertDdsTo, func(args []string) (int, error) {
 			return texconv.Texconv(args, false, false, true)
 		})
@@ -587,6 +621,7 @@ func convertTextureGroup(paths []string, keepSources bool) error {
 		if result.Notice != "" {
 			log.Printf("DDS %s: %s", path, result.Notice)
 		}
+
 		for _, output := range result.Outputs {
 			if err := hashTextureOutput(path, output); err != nil {
 				if firstError == nil {
@@ -594,6 +629,7 @@ func convertTextureGroup(paths []string, keepSources bool) error {
 				}
 			}
 		}
+
 		sources = append(sources, result.Sources...)
 	}
 	if firstError != nil {
@@ -617,6 +653,7 @@ func convertTextureGroup(paths []string, keepSources bool) error {
 			}
 		}
 	}
+
 	for _, source := range sources {
 		// Only clean files extracted in this pass; never remove an old sidecar.
 		name, selected := textureInputs.paths[filepath.Clean(source)]
@@ -627,10 +664,10 @@ func convertTextureGroup(paths []string, keepSources bool) error {
 			return fmt.Errorf("remove source: %w", err)
 		}
 		if hashSumFile != "" {
-			for hashRegistry.Remove(name) {
-			}
+			hashRegistry.Remove(name)
 		}
 	}
+
 	return nil
 }
 
@@ -638,20 +675,24 @@ func hashTextureOutput(source, output string) error {
 	if hashSumFile == "" {
 		return nil
 	}
+
 	f, err := os.Open(output)
 	if err != nil {
 		return err
 	}
 	defer f.Close()
+
 	hasher := sha1.New()
 	if _, err := io.Copy(hasher, f); err != nil {
 		return err
 	}
+
 	relative := filepath.Join(filepath.Dir(textureInputs.paths[source]), filepath.Base(output))
 	name := filepath.ToSlash(relative)
-	for hashRegistry.Remove(name) {
-	}
+
+	hashRegistry.Remove(name)
 	hashRegistry.Add(name, hasher.Sum(nil))
+
 	return nil
 }
 
@@ -659,7 +700,7 @@ func beginTextureConversion() (func(), error) {
 	if runtime.GOOS != "windows" {
 		return func() {}, nil
 	}
-	// Keep WIC's cached factory and every texconv call on one initialized thread.
+
 	runtime.LockOSThread()
 	err := ole.CoInitializeEx(0, ole.COINIT_MULTITHREADED)
 	if err != nil {
@@ -668,6 +709,7 @@ func beginTextureConversion() (func(), error) {
 			return nil, err
 		}
 	}
+
 	return func() {
 		ole.CoUninitialize()
 		runtime.UnlockOSThread()
