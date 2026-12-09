@@ -99,23 +99,62 @@ func Convert(source, format string, converter ImageConverter) (*Result, error) {
 	return result, nil
 }
 
+// DXGI_FORMAT_BC3_UNORM_SRGB      56468
+// DXGI_FORMAT_BC1_UNORM_SRGB      22056
+// DXGI_FORMAT_BC4_UNORM           13317
+// DXGI_FORMAT_BC5_SNORM           10402
+// DXGI_FORMAT_BC2_UNORM           5734
+// DXGI_FORMAT_BC7_UNORM           505
+// DXGI_FORMAT_BC7_UNORM_SRGB      339
+// DXGI_FORMAT_R8G8B8A8_UNORM      132
+// DXGI_FORMAT_BC6H_UF16           122
+// DXGI_FORMAT_A8_UNORM            94
+// DXGI_FORMAT_R8G8B8A8_UNORM_SRGB 87
+// legacy                          54
+// DXGI_FORMAT_BC1_UNORM           5
+// DXGI_FORMAT_R32_FLOAT           2
+// DXGI_FORMAT_BC3_UNORM           1
 func preview(path, format string, t *texture, converter ImageConverter) (string, error) {
-	target := "R8G8B8A8_UNORM"
-	if t == nil {
-		target += "_SRGB"
-	} // Preserve legacy converter behavior.
+	target := "R8G8B8A8_UNORM_SRGB"
 	if t != nil {
-		switch t.format {
-		case 65:
-			target = "R8_UNORM"
-		case 29, 72, 75, 78, 99, 95, 96:
-			target += "_SRGB"
-		}
-	}
+		switch DXGI_FORMAT(t.format) {
+		case DXGI_FORMAT_R8G8B8A8_UNORM:
+			target = "R8G8B8A8_UNORM"
+			// for some reason, images from this directory are converted with darker colors
+			if strings.Contains(filepath.ToSlash(path), "lyshineui/images/") {
+				target = "R8G8B8A8_UNORM_SRGB"
+			}
+			
+		case
+			DXGI_FORMAT_BC2_UNORM,
+			DXGI_FORMAT_BC7_UNORM,
+			DXGI_FORMAT_BC1_UNORM,
+			DXGI_FORMAT_BC3_UNORM:
+			target = "R8G8B8A8_UNORM"
 
-	// formats without explicitly specifying sRGB produce incorrect colors. if this turns out to cause color distortions, reconsider this decision
-	if !strings.HasSuffix(target, "_SRGB") {
-		target += "_SRGB"
+		case
+			DXGI_FORMAT_BC3_UNORM_SRGB,
+			DXGI_FORMAT_BC1_UNORM_SRGB,
+			DXGI_FORMAT_BC7_UNORM_SRGB,
+			DXGI_FORMAT_R8G8B8A8_UNORM_SRGB:
+			target = "R8G8B8A8_UNORM_SRGB"
+
+		case DXGI_FORMAT_BC4_UNORM:
+			target = "R8_UNORM"
+
+		case DXGI_FORMAT_BC5_SNORM:
+			// target = "R8G8_SNORM"
+			target = "R8G8B8A8_UNORM"
+
+		case DXGI_FORMAT_BC6H_UF16:
+			target = "R16G16B16A16_FLOAT"
+
+		case DXGI_FORMAT_A8_UNORM:
+			target = "A8_UNORM"
+
+		case DXGI_FORMAT_R32_FLOAT:
+			target = "R32_FLOAT"
+		}
 	}
 
 	input := path
